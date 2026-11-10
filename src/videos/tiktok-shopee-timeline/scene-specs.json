@@ -1,0 +1,165 @@
+{
+  "hook": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "TRỤC THỜI GIAN THỊ PHẦN",
+    "headline": [
+      "HÀNH TRÌNH ÁP SÁT",
+      "NGÔI VƯƠNG CỦA SHOPEE"
+    ],
+    "events": [
+      {
+        "date": "QUÝ 3/2025",
+        "title": "SHOPEE BỎ XA",
+        "detail": "Chênh lệch thị phần 2 sàn còn rất lớn",
+        "stat": "14,3%"
+      },
+      {
+        "date": "9 THÁNG 2026",
+        "title": "BÁM ĐUỔI SÁT NÚT",
+        "detail": "Shopee vẫn giữ vị trí số 1 đa ngành",
+        "stat": "TOP 1"
+      },
+      {
+        "date": "QUÝ 3/2026",
+        "title": "THẾ CÂN BẰNG",
+        "detail": "Khoảng cách thu hẹp không đáng kể",
+        "stat": "1,7%",
+        "highlight": true
+      }
+    ],
+    "source": "Nguồn: Dữ liệu lịch sử YouNet ECI & Metric"
+  },
+  "gmv-bars": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "DIỄN BIẾN DOANH SỐ QUÝ 3/2026",
+    "headline": [
+      "TỐC ĐỘ TĂNG TRƯỞNG",
+      "8% SO VỚI 60%"
+    ],
+    "events": [
+      {
+        "date": "SHOPEE Q3",
+        "title": "TĂNG ỔN ĐỊNH +8%",
+        "detail": "Duy trì ngôi đầu bán lẻ đa ngành",
+        "stat": "74.400 TỶ"
+      },
+      {
+        "date": "TIKTOK SHOP Q3",
+        "title": "BỨT TỐC +60%",
+        "detail": "Tăng trưởng gấp 7,5 lần tốc độ Shopee",
+        "stat": "70.100 TỶ",
+        "highlight": true
+      },
+      {
+        "date": "CHÊNH LỆCH",
+        "title": "THU HẸP KỶ LỤC",
+        "detail": "Khoảng cách GMV giữa 2 sàn",
+        "stat": "4.300 TỶ"
+      }
+    ],
+    "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+  },
+  "gap-strike": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "CÚ RƠI CHÊNH LỆCH THỊ PHẦN",
+    "headline": [
+      "12 THÁNG XÓA BỎ",
+      "KHOẢNG CÁCH HAI SÀN"
+    ],
+    "events": [
+      {
+        "date": "Q3/2025",
+        "title": "KHOẢNG CÁCH CŨ",
+        "detail": "Shopee dẫn trước bỏ xa TikTok Shop",
+        "stat": "14,3%"
+      },
+      {
+        "date": "Q1-Q2/2026",
+        "title": "TĂNG TỐC VIDEO",
+        "detail": "Livestream & Creator thúc đẩy đơn hàng",
+        "stat": "THU HẸP"
+      },
+      {
+        "date": "Q3/2026",
+        "title": "CÂN BẰNG QUY MÔ",
+        "detail": "Mức chênh lệch xem như không đáng kể",
+        "stat": "1,7%",
+        "highlight": true
+      }
+    ],
+    "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+  },
+  "category-grid": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "PHÂN CHIA 10 NGÀNH HÀNG LỚN NHẤT",
+    "headline": [
+      "BẢN ĐỒ LỢI THẾ",
+      "THEO NHÓM NGÀNH"
+    ],
+    "events": [
+      {
+        "date": "TIKTOK SHOP",
+        "title": "THỜI TRANG & LÀM ĐẸP",
+        "detail": "Thống trị 6/10 ngành doanh số cao nhất",
+        "stat": "6/10 NGÀNH",
+        "highlight": true
+      },
+      {
+        "date": "SHOPEE",
+        "title": "GIA DỤNG & ĐIỆN TỬ",
+        "detail": "Giữ vững 4/10 ngành giá trị cao",
+        "stat": "4/10 NGÀNH"
+      },
+      {
+        "date": "NHÓM FMCG",
+        "title": "HÀNG TIÊU DÙNG NHANH",
+        "detail": "Shopee 15.900 tỷ vs TikTok 12.500 tỷ",
+        "stat": "15.900 TỶ"
+      }
+    ],
+    "source": "Nguồn: Metric & YouNet ECI · Quý 3/2026"
+  },
+  "sea-ring": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tiktok-shopee/content-commerce.png",
+    "kicker": "XU HƯỚNG ĐÔNG NAM Á 2025-2027",
+    "headline": [
+      "THƯƠNG MẠI NỘI DUNG",
+      "TRỞ THÀNH TRỤ CỘT"
+    ],
+    "events": [
+      {
+        "date": "TRƯỚC ĐÂY",
+        "title": "THƯƠNG MẠI TÌM KIẾM",
+        "detail": "Có sẵn nhu cầu mới lên sàn gõ tìm mua",
+        "stat": "SEARCH"
+      },
+      {
+        "date": "HIỆN TẠI",
+        "title": "THƯƠNG MẠI KHÁM PHÁ",
+        "detail": "Lướt xem video/livestream phát sinh đơn",
+        "stat": "49,7 TỶ $",
+        "highlight": true
+      },
+      {
+        "date": "TỶ TRỌNG",
+        "title": "TOÀN ĐÔNG NAM Á",
+        "detail": "Chiếm gần 1/3 tổng GMV các sàn",
+        "stat": "32% GMV"
+      }
+    ],
+    "source": "Nguồn: Momentum Works (Singapore)"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "TIMELINE NEWS",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Nắm trọn dòng chảy sự kiện kinh tế theo trục thời gian",
+    "tag": "TIMELINE",
+    "badgeText": "TIME"
+  }
+}

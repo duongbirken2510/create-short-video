@@ -1,0 +1,1479 @@
+{
+  "hash": "333d0efbd8f6d918",
+  "engine": "vieneu:Dương Birken",
+  "duration": 61.55,
+  "audio": "audio/001-cam-nang-day-an-toan/voice.mp3",
+  "words": [
+    {
+      "text": "Bước",
+      "start": 0,
+      "end": 0.237,
+      "line": 0
+    },
+    {
+      "text": "lên",
+      "start": 0.258,
+      "end": 0.455,
+      "line": 0
+    },
+    {
+      "text": "taxi",
+      "start": 0.472,
+      "end": 0.709,
+      "line": 0
+    },
+    {
+      "text": "hay",
+      "start": 0.73,
+      "end": 0.927,
+      "line": 0
+    },
+    {
+      "text": "ngồi",
+      "start": 0.944,
+      "end": 1.181,
+      "line": 0
+    },
+    {
+      "text": "hàng",
+      "start": 1.202,
+      "end": 1.439,
+      "line": 0
+    },
+    {
+      "text": "ghế",
+      "start": 1.459,
+      "end": 1.657,
+      "line": 0
+    },
+    {
+      "text": "sau",
+      "start": 1.674,
+      "end": 1.872,
+      "line": 0
+    },
+    {
+      "text": "ô",
+      "start": 1.889,
+      "end": 2.007,
+      "line": 0
+    },
+    {
+      "text": "tô",
+      "start": 2.017,
+      "end": 2.254,
+      "line": 0,
+      "brk": "clause"
+    },
+    {
+      "text": "phần",
+      "start": 2.275,
+      "end": 2.512,
+      "line": 0
+    },
+    {
+      "text": "lớn",
+      "start": 2.533,
+      "end": 2.73,
+      "line": 0
+    },
+    {
+      "text": "hành",
+      "start": 2.747,
+      "end": 2.984,
+      "line": 0
+    },
+    {
+      "text": "khách",
+      "start": 3.005,
+      "end": 3.281,
+      "line": 0
+    },
+    {
+      "text": "đều",
+      "start": 3.305,
+      "end": 3.503,
+      "line": 0
+    },
+    {
+      "text": "bỏ",
+      "start": 3.52,
+      "end": 3.678,
+      "line": 0
+    },
+    {
+      "text": "qua",
+      "start": 3.692,
+      "end": 3.889,
+      "line": 0
+    },
+    {
+      "text": "dây",
+      "start": 3.906,
+      "end": 4.104,
+      "line": 0
+    },
+    {
+      "text": "an",
+      "start": 4.121,
+      "end": 4.279,
+      "line": 0
+    },
+    {
+      "text": "toàn",
+      "start": 4.293,
+      "end": 4.529,
+      "line": 0
+    },
+    {
+      "text": "vì",
+      "start": 4.55,
+      "end": 4.708,
+      "line": 0
+    },
+    {
+      "text": "nghĩ",
+      "start": 4.722,
+      "end": 4.959,
+      "line": 0
+    },
+    {
+      "text": "ghế",
+      "start": 4.979,
+      "end": 5.177,
+      "line": 0
+    },
+    {
+      "text": "trước",
+      "start": 5.194,
+      "end": 5.47,
+      "line": 0
+    },
+    {
+      "text": "đã",
+      "start": 5.494,
+      "end": 5.652,
+      "line": 0
+    },
+    {
+      "text": "che",
+      "start": 5.666,
+      "end": 5.864,
+      "line": 0
+    },
+    {
+      "text": "chắn",
+      "start": 5.881,
+      "end": 6.276,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Nhưng",
+      "start": 6.71,
+      "end": 7.003,
+      "line": 1
+    },
+    {
+      "text": "báo",
+      "start": 7.028,
+      "end": 7.237,
+      "line": 1
+    },
+    {
+      "text": "cáo",
+      "start": 7.255,
+      "end": 7.464,
+      "line": 1
+    },
+    {
+      "text": "an",
+      "start": 7.482,
+      "end": 7.65,
+      "line": 1
+    },
+    {
+      "text": "toàn",
+      "start": 7.664,
+      "end": 7.915,
+      "line": 1
+    },
+    {
+      "text": "giao",
+      "start": 7.937,
+      "end": 8.187,
+      "line": 1
+    },
+    {
+      "text": "thông",
+      "start": 8.209,
+      "end": 8.502,
+      "line": 1
+    },
+    {
+      "text": "tại",
+      "start": 8.527,
+      "end": 8.736,
+      "line": 1
+    },
+    {
+      "text": "Mỹ",
+      "start": 8.755,
+      "end": 8.922,
+      "line": 1
+    },
+    {
+      "text": "chỉ",
+      "start": 8.936,
+      "end": 9.145,
+      "line": 1
+    },
+    {
+      "text": "ra",
+      "start": 9.163,
+      "end": 9.331,
+      "line": 1
+    },
+    {
+      "text": "rằng",
+      "start": 9.345,
+      "end": 9.596,
+      "line": 1
+    },
+    {
+      "text": "trong",
+      "start": 9.618,
+      "end": 9.91,
+      "line": 1
+    },
+    {
+      "text": "nhóm",
+      "start": 9.936,
+      "end": 10.187,
+      "line": 1
+    },
+    {
+      "text": "hành",
+      "start": 10.208,
+      "end": 10.459,
+      "line": 1
+    },
+    {
+      "text": "khách",
+      "start": 10.481,
+      "end": 10.774,
+      "line": 1
+    },
+    {
+      "text": "không",
+      "start": 10.799,
+      "end": 11.092,
+      "line": 1
+    },
+    {
+      "text": "qua",
+      "start": 11.117,
+      "end": 11.326,
+      "line": 1
+    },
+    {
+      "text": "khỏi",
+      "start": 11.344,
+      "end": 11.595,
+      "line": 1
+    },
+    {
+      "text": "ở",
+      "start": 11.617,
+      "end": 11.742,
+      "line": 1
+    },
+    {
+      "text": "hàng",
+      "start": 11.753,
+      "end": 12.004,
+      "line": 1
+    },
+    {
+      "text": "ghế",
+      "start": 12.026,
+      "end": 12.235,
+      "line": 1
+    },
+    {
+      "text": "thứ",
+      "start": 12.253,
+      "end": 12.462,
+      "line": 1
+    },
+    {
+      "text": "hai",
+      "start": 12.48,
+      "end": 12.773,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "có",
+      "start": 12.798,
+      "end": 12.965,
+      "line": 1
+    },
+    {
+      "text": "tới",
+      "start": 12.98,
+      "end": 13.189,
+      "line": 1
+    },
+    {
+      "text": "60%",
+      "start": 13.207,
+      "end": 13.416,
+      "line": 1
+    },
+    {
+      "text": "là",
+      "start": 13.434,
+      "end": 13.601,
+      "line": 1
+    },
+    {
+      "text": "không",
+      "start": 13.616,
+      "end": 13.908,
+      "line": 1
+    },
+    {
+      "text": "cài",
+      "start": 13.934,
+      "end": 14.143,
+      "line": 1
+    },
+    {
+      "text": "dây",
+      "start": 14.161,
+      "end": 14.537,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "Theo",
+      "start": 15.32,
+      "end": 15.561,
+      "line": 2
+    },
+    {
+      "text": "ước",
+      "start": 15.582,
+      "end": 15.784,
+      "line": 2
+    },
+    {
+      "text": "tính",
+      "start": 15.801,
+      "end": 16.042,
+      "line": 2
+    },
+    {
+      "text": "của",
+      "start": 16.063,
+      "end": 16.265,
+      "line": 2
+    },
+    {
+      "text": "Cơ",
+      "start": 16.282,
+      "end": 16.443,
+      "line": 2
+    },
+    {
+      "text": "quan",
+      "start": 16.457,
+      "end": 16.699,
+      "line": 2
+    },
+    {
+      "text": "An",
+      "start": 16.719,
+      "end": 16.88,
+      "line": 2
+    },
+    {
+      "text": "toàn",
+      "start": 16.894,
+      "end": 17.136,
+      "line": 2
+    },
+    {
+      "text": "Giao",
+      "start": 17.157,
+      "end": 17.398,
+      "line": 2
+    },
+    {
+      "text": "thông",
+      "start": 17.419,
+      "end": 17.701,
+      "line": 2
+    },
+    {
+      "text": "Mỹ",
+      "start": 17.725,
+      "end": 17.967,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "sợi",
+      "start": 17.988,
+      "end": 18.189,
+      "line": 2
+    },
+    {
+      "text": "dây",
+      "start": 18.206,
+      "end": 18.408,
+      "line": 2
+    },
+    {
+      "text": "vắt",
+      "start": 18.425,
+      "end": 18.626,
+      "line": 2
+    },
+    {
+      "text": "ngang",
+      "start": 18.644,
+      "end": 18.925,
+      "line": 2
+    },
+    {
+      "text": "ngực",
+      "start": 18.95,
+      "end": 19.191,
+      "line": 2
+    },
+    {
+      "text": "giúp",
+      "start": 19.212,
+      "end": 19.454,
+      "line": 2
+    },
+    {
+      "text": "giảm",
+      "start": 19.475,
+      "end": 19.716,
+      "line": 2
+    },
+    {
+      "text": "45%",
+      "start": 19.737,
+      "end": 19.938,
+      "line": 2
+    },
+    {
+      "text": "rủi",
+      "start": 19.956,
+      "end": 20.157,
+      "line": 2
+    },
+    {
+      "text": "ro",
+      "start": 20.174,
+      "end": 20.335,
+      "line": 2
+    },
+    {
+      "text": "nguy",
+      "start": 20.349,
+      "end": 20.591,
+      "line": 2
+    },
+    {
+      "text": "hiểm",
+      "start": 20.612,
+      "end": 20.853,
+      "line": 2
+    },
+    {
+      "text": "tính",
+      "start": 20.874,
+      "end": 21.116,
+      "line": 2
+    },
+    {
+      "text": "mạng",
+      "start": 21.137,
+      "end": 21.378,
+      "line": 2
+    },
+    {
+      "text": "trên",
+      "start": 21.399,
+      "end": 21.64,
+      "line": 2
+    },
+    {
+      "text": "xe",
+      "start": 21.661,
+      "end": 21.822,
+      "line": 2
+    },
+    {
+      "text": "con",
+      "start": 21.836,
+      "end": 22.199,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "Với",
+      "start": 22.63,
+      "end": 22.882,
+      "line": 3
+    },
+    {
+      "text": "dòng",
+      "start": 22.904,
+      "end": 23.207,
+      "line": 3
+    },
+    {
+      "text": "xe",
+      "start": 23.234,
+      "end": 23.436,
+      "line": 3
+    },
+    {
+      "text": "bán",
+      "start": 23.453,
+      "end": 23.706,
+      "line": 3
+    },
+    {
+      "text": "tải",
+      "start": 23.728,
+      "end": 23.98,
+      "line": 3
+    },
+    {
+      "text": "nhẹ",
+      "start": 24.002,
+      "end": 24.355,
+      "line": 3,
+      "brk": "clause"
+    },
+    {
+      "text": "hiệu",
+      "start": 24.386,
+      "end": 24.689,
+      "line": 3
+    },
+    {
+      "text": "quả",
+      "start": 24.715,
+      "end": 24.968,
+      "line": 3
+    },
+    {
+      "text": "bảo",
+      "start": 24.99,
+      "end": 25.242,
+      "line": 3
+    },
+    {
+      "text": "vệ",
+      "start": 25.264,
+      "end": 25.466,
+      "line": 3
+    },
+    {
+      "text": "còn",
+      "start": 25.484,
+      "end": 25.736,
+      "line": 3
+    },
+    {
+      "text": "tăng",
+      "start": 25.758,
+      "end": 26.061,
+      "line": 3
+    },
+    {
+      "text": "lên",
+      "start": 26.087,
+      "end": 26.34,
+      "line": 3
+    },
+    {
+      "text": "tới",
+      "start": 26.362,
+      "end": 26.614,
+      "line": 3
+    },
+    {
+      "text": "60%",
+      "start": 26.636,
+      "end": 27.09,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "Riêng",
+      "start": 27.88,
+      "end": 28.264,
+      "line": 4
+    },
+    {
+      "text": "tại",
+      "start": 28.297,
+      "end": 28.572,
+      "line": 4
+    },
+    {
+      "text": "Việt",
+      "start": 28.596,
+      "end": 28.925,
+      "line": 4
+    },
+    {
+      "text": "Nam",
+      "start": 28.953,
+      "end": 29.228,
+      "line": 4
+    },
+    {
+      "text": "năm",
+      "start": 29.251,
+      "end": 29.526,
+      "line": 4
+    },
+    {
+      "text": "2025",
+      "start": 29.55,
+      "end": 29.988,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "cả",
+      "start": 30.027,
+      "end": 30.246,
+      "line": 4
+    },
+    {
+      "text": "nước",
+      "start": 30.265,
+      "end": 30.594,
+      "line": 4
+    },
+    {
+      "text": "xảy",
+      "start": 30.623,
+      "end": 30.897,
+      "line": 4
+    },
+    {
+      "text": "ra",
+      "start": 30.921,
+      "end": 31.14,
+      "line": 4
+    },
+    {
+      "text": "18.615",
+      "start": 31.159,
+      "end": 31.598,
+      "line": 4
+    },
+    {
+      "text": "vụ",
+      "start": 31.636,
+      "end": 31.856,
+      "line": 4
+    },
+    {
+      "text": "va",
+      "start": 31.875,
+      "end": 32.094,
+      "line": 4
+    },
+    {
+      "text": "chạm",
+      "start": 32.114,
+      "end": 32.443,
+      "line": 4
+    },
+    {
+      "text": "giao",
+      "start": 32.471,
+      "end": 32.8,
+      "line": 4
+    },
+    {
+      "text": "thông",
+      "start": 32.829,
+      "end": 33.323,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "làm",
+      "start": 33.366,
+      "end": 33.64,
+      "line": 4
+    },
+    {
+      "text": "10.527",
+      "start": 33.664,
+      "end": 34.103,
+      "line": 4
+    },
+    {
+      "text": "người",
+      "start": 34.141,
+      "end": 34.525,
+      "line": 4
+    },
+    {
+      "text": "không",
+      "start": 34.558,
+      "end": 34.942,
+      "line": 4
+    },
+    {
+      "text": "qua",
+      "start": 34.976,
+      "end": 35.25,
+      "line": 4
+    },
+    {
+      "text": "khỏi",
+      "start": 35.274,
+      "end": 35.822,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Luật",
+      "start": 36.62,
+      "end": 36.841,
+      "line": 5
+    },
+    {
+      "text": "Trật",
+      "start": 36.86,
+      "end": 37.081,
+      "line": 5
+    },
+    {
+      "text": "tự",
+      "start": 37.101,
+      "end": 37.248,
+      "line": 5
+    },
+    {
+      "text": "an",
+      "start": 37.261,
+      "end": 37.408,
+      "line": 5
+    },
+    {
+      "text": "toàn",
+      "start": 37.421,
+      "end": 37.642,
+      "line": 5
+    },
+    {
+      "text": "giao",
+      "start": 37.662,
+      "end": 37.883,
+      "line": 5
+    },
+    {
+      "text": "thông",
+      "start": 37.902,
+      "end": 38.16,
+      "line": 5
+    },
+    {
+      "text": "đường",
+      "start": 38.182,
+      "end": 38.44,
+      "line": 5
+    },
+    {
+      "text": "bộ",
+      "start": 38.463,
+      "end": 38.61,
+      "line": 5
+    },
+    {
+      "text": "hiện",
+      "start": 38.623,
+      "end": 38.844,
+      "line": 5
+    },
+    {
+      "text": "hành",
+      "start": 38.863,
+      "end": 39.084,
+      "line": 5
+    },
+    {
+      "text": "bắt",
+      "start": 39.104,
+      "end": 39.288,
+      "line": 5
+    },
+    {
+      "text": "buộc",
+      "start": 39.304,
+      "end": 39.525,
+      "line": 5
+    },
+    {
+      "text": "mọi",
+      "start": 39.544,
+      "end": 39.729,
+      "line": 5
+    },
+    {
+      "text": "vị",
+      "start": 39.745,
+      "end": 39.892,
+      "line": 5
+    },
+    {
+      "text": "trí",
+      "start": 39.905,
+      "end": 40.089,
+      "line": 5
+    },
+    {
+      "text": "có",
+      "start": 40.105,
+      "end": 40.252,
+      "line": 5
+    },
+    {
+      "text": "dây",
+      "start": 40.265,
+      "end": 40.45,
+      "line": 5
+    },
+    {
+      "text": "đai",
+      "start": 40.466,
+      "end": 40.65,
+      "line": 5
+    },
+    {
+      "text": "trên",
+      "start": 40.666,
+      "end": 40.887,
+      "line": 5
+    },
+    {
+      "text": "ô",
+      "start": 40.906,
+      "end": 41.017,
+      "line": 5
+    },
+    {
+      "text": "tô",
+      "start": 41.026,
+      "end": 41.174,
+      "line": 5
+    },
+    {
+      "text": "đều",
+      "start": 41.187,
+      "end": 41.371,
+      "line": 5
+    },
+    {
+      "text": "phải",
+      "start": 41.387,
+      "end": 41.608,
+      "line": 5
+    },
+    {
+      "text": "cài",
+      "start": 41.627,
+      "end": 41.812,
+      "line": 5
+    },
+    {
+      "text": "dây",
+      "start": 41.828,
+      "end": 42.086,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "kể",
+      "start": 42.108,
+      "end": 42.255,
+      "line": 5
+    },
+    {
+      "text": "cả",
+      "start": 42.268,
+      "end": 42.416,
+      "line": 5
+    },
+    {
+      "text": "người",
+      "start": 42.428,
+      "end": 42.686,
+      "line": 5
+    },
+    {
+      "text": "ngồi",
+      "start": 42.709,
+      "end": 42.93,
+      "line": 5
+    },
+    {
+      "text": "ghế",
+      "start": 42.949,
+      "end": 43.133,
+      "line": 5
+    },
+    {
+      "text": "sau",
+      "start": 43.149,
+      "end": 43.481,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Quên",
+      "start": 43.91,
+      "end": 44.163,
+      "line": 6
+    },
+    {
+      "text": "một",
+      "start": 44.184,
+      "end": 44.395,
+      "line": 6
+    },
+    {
+      "text": "thao",
+      "start": 44.413,
+      "end": 44.666,
+      "line": 6
+    },
+    {
+      "text": "tác",
+      "start": 44.688,
+      "end": 44.898,
+      "line": 6
+    },
+    {
+      "text": "nhỏ",
+      "start": 44.916,
+      "end": 45.127,
+      "line": 6
+    },
+    {
+      "text": "này",
+      "start": 45.145,
+      "end": 45.44,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "mức",
+      "start": 45.465,
+      "end": 45.676,
+      "line": 6
+    },
+    {
+      "text": "phạt",
+      "start": 45.694,
+      "end": 45.947,
+      "line": 6
+    },
+    {
+      "text": "đã",
+      "start": 45.969,
+      "end": 46.137,
+      "line": 6
+    },
+    {
+      "text": "lên",
+      "start": 46.151,
+      "end": 46.362,
+      "line": 6
+    },
+    {
+      "text": "tới",
+      "start": 46.38,
+      "end": 46.591,
+      "line": 6
+    },
+    {
+      "text": "từ",
+      "start": 46.609,
+      "end": 46.777,
+      "line": 6
+    },
+    {
+      "text": "800.000đ",
+      "start": 46.792,
+      "end": 47.213,
+      "line": 6
+    },
+    {
+      "text": "đến",
+      "start": 47.249,
+      "end": 47.46,
+      "line": 6
+    },
+    {
+      "text": "1.000.000đ",
+      "start": 47.478,
+      "end": 48.151,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "Không",
+      "start": 48.96,
+      "end": 49.21,
+      "line": 7
+    },
+    {
+      "text": "tốn",
+      "start": 49.232,
+      "end": 49.411,
+      "line": 7
+    },
+    {
+      "text": "một",
+      "start": 49.426,
+      "end": 49.605,
+      "line": 7
+    },
+    {
+      "text": "đồng",
+      "start": 49.621,
+      "end": 49.835,
+      "line": 7
+    },
+    {
+      "text": "nào",
+      "start": 49.854,
+      "end": 50.032,
+      "line": 7
+    },
+    {
+      "text": "và",
+      "start": 50.048,
+      "end": 50.191,
+      "line": 7
+    },
+    {
+      "text": "chỉ",
+      "start": 50.203,
+      "end": 50.382,
+      "line": 7
+    },
+    {
+      "text": "mất",
+      "start": 50.398,
+      "end": 50.576,
+      "line": 7
+    },
+    {
+      "text": "đúng",
+      "start": 50.592,
+      "end": 50.806,
+      "line": 7
+    },
+    {
+      "text": "2",
+      "start": 50.825,
+      "end": 50.932,
+      "line": 7
+    },
+    {
+      "text": "giây",
+      "start": 50.942,
+      "end": 51.156,
+      "line": 7
+    },
+    {
+      "text": "mỗi",
+      "start": 51.175,
+      "end": 51.353,
+      "line": 7
+    },
+    {
+      "text": "lần",
+      "start": 51.369,
+      "end": 51.548,
+      "line": 7
+    },
+    {
+      "text": "lên",
+      "start": 51.563,
+      "end": 51.742,
+      "line": 7
+    },
+    {
+      "text": "xe",
+      "start": 51.758,
+      "end": 51.972,
+      "line": 7,
+      "brk": "clause"
+    },
+    {
+      "text": "đây",
+      "start": 51.991,
+      "end": 52.169,
+      "line": 7
+    },
+    {
+      "text": "là",
+      "start": 52.185,
+      "end": 52.328,
+      "line": 7
+    },
+    {
+      "text": "khoản",
+      "start": 52.34,
+      "end": 52.591,
+      "line": 7
+    },
+    {
+      "text": "bảo",
+      "start": 52.612,
+      "end": 52.791,
+      "line": 7
+    },
+    {
+      "text": "hiểm",
+      "start": 52.807,
+      "end": 53.021,
+      "line": 7
+    },
+    {
+      "text": "tính",
+      "start": 53.04,
+      "end": 53.254,
+      "line": 7
+    },
+    {
+      "text": "mạng",
+      "start": 53.273,
+      "end": 53.487,
+      "line": 7
+    },
+    {
+      "text": "có",
+      "start": 53.506,
+      "end": 53.649,
+      "line": 7
+    },
+    {
+      "text": "tỷ",
+      "start": 53.661,
+      "end": 53.804,
+      "line": 7
+    },
+    {
+      "text": "suất",
+      "start": 53.817,
+      "end": 54.031,
+      "line": 7
+    },
+    {
+      "text": "sinh",
+      "start": 54.05,
+      "end": 54.264,
+      "line": 7
+    },
+    {
+      "text": "lời",
+      "start": 54.283,
+      "end": 54.462,
+      "line": 7
+    },
+    {
+      "text": "cao",
+      "start": 54.477,
+      "end": 54.656,
+      "line": 7
+    },
+    {
+      "text": "nhất",
+      "start": 54.672,
+      "end": 54.886,
+      "line": 7
+    },
+    {
+      "text": "mà",
+      "start": 54.905,
+      "end": 55.048,
+      "line": 7
+    },
+    {
+      "text": "ai",
+      "start": 55.06,
+      "end": 55.203,
+      "line": 7
+    },
+    {
+      "text": "cũng",
+      "start": 55.216,
+      "end": 55.43,
+      "line": 7
+    },
+    {
+      "text": "tự",
+      "start": 55.449,
+      "end": 55.592,
+      "line": 7
+    },
+    {
+      "text": "trang",
+      "start": 55.604,
+      "end": 55.854,
+      "line": 7
+    },
+    {
+      "text": "bị",
+      "start": 55.876,
+      "end": 56.019,
+      "line": 7
+    },
+    {
+      "text": "được",
+      "start": 56.031,
+      "end": 56.389,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "Hãy",
+      "start": 57.17,
+      "end": 57.357,
+      "line": 8
+    },
+    {
+      "text": "gửi",
+      "start": 57.373,
+      "end": 57.559,
+      "line": 8
+    },
+    {
+      "text": "ngay",
+      "start": 57.576,
+      "end": 57.799,
+      "line": 8
+    },
+    {
+      "text": "đoạn",
+      "start": 57.819,
+      "end": 58.043,
+      "line": 8
+    },
+    {
+      "text": "phim",
+      "start": 58.062,
+      "end": 58.286,
+      "line": 8
+    },
+    {
+      "text": "này",
+      "start": 58.306,
+      "end": 58.492,
+      "line": 8
+    },
+    {
+      "text": "cho",
+      "start": 58.508,
+      "end": 58.695,
+      "line": 8
+    },
+    {
+      "text": "người",
+      "start": 58.711,
+      "end": 58.972,
+      "line": 8
+    },
+    {
+      "text": "thân",
+      "start": 58.995,
+      "end": 59.219,
+      "line": 8
+    },
+    {
+      "text": "vẫn",
+      "start": 59.238,
+      "end": 59.425,
+      "line": 8
+    },
+    {
+      "text": "hay",
+      "start": 59.441,
+      "end": 59.628,
+      "line": 8
+    },
+    {
+      "text": "ngồi",
+      "start": 59.644,
+      "end": 59.868,
+      "line": 8
+    },
+    {
+      "text": "ghế",
+      "start": 59.887,
+      "end": 60.074,
+      "line": 8
+    },
+    {
+      "text": "sau",
+      "start": 60.09,
+      "end": 60.277,
+      "line": 8
+    },
+    {
+      "text": "ô",
+      "start": 60.293,
+      "end": 60.405,
+      "line": 8
+    },
+    {
+      "text": "tô",
+      "start": 60.414,
+      "end": 60.564,
+      "line": 8
+    },
+    {
+      "text": "mà",
+      "start": 60.577,
+      "end": 60.726,
+      "line": 8
+    },
+    {
+      "text": "quên",
+      "start": 60.739,
+      "end": 60.963,
+      "line": 8
+    },
+    {
+      "text": "cài",
+      "start": 60.982,
+      "end": 61.169,
+      "line": 8
+    },
+    {
+      "text": "dây",
+      "start": 61.185,
+      "end": 61.521,
+      "line": 8,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "Bước lên taxi hay ngồi hàng ghế sau ô tô, phần lớn hành khách đều bỏ qua dây an toàn vì nghĩ ghế trước đã che chắn.",
+      "start": 0,
+      "end": 6.31
+    },
+    {
+      "scene": "hook",
+      "index": 1,
+      "text": "Nhưng báo cáo an toàn giao thông tại Mỹ chỉ ra rằng trong nhóm hành khách không qua khỏi ở hàng ghế thứ hai, có tới 60% là không cài dây.",
+      "start": 6.71,
+      "end": 14.57
+    },
+    {
+      "scene": "impact-bars",
+      "index": 0,
+      "text": "Theo ước tính của Cơ quan An toàn Giao thông Mỹ, sợi dây vắt ngang ngực giúp giảm 45% rủi ro nguy hiểm tính mạng trên xe con.",
+      "start": 15.32,
+      "end": 22.23
+    },
+    {
+      "scene": "impact-bars",
+      "index": 1,
+      "text": "Với dòng xe bán tải nhẹ, hiệu quả bảo vệ còn tăng lên tới 60%.",
+      "start": 22.63,
+      "end": 27.13
+    },
+    {
+      "scene": "vietnam-scale",
+      "index": 0,
+      "text": "Riêng tại Việt Nam năm 2025, cả nước xảy ra 18.615 vụ va chạm giao thông, làm 10.527 người không qua khỏi.",
+      "start": 27.88,
+      "end": 35.87
+    },
+    {
+      "scene": "law-archive",
+      "index": 0,
+      "text": "Luật Trật tự an toàn giao thông đường bộ hiện hành bắt buộc mọi vị trí có dây đai trên ô tô đều phải cài dây, kể cả người ngồi ghế sau.",
+      "start": 36.62,
+      "end": 43.51
+    },
+    {
+      "scene": "law-archive",
+      "index": 1,
+      "text": "Quên một thao tác nhỏ này, mức phạt đã lên tới từ 800.000đ đến 1.000.000đ.",
+      "start": 43.91,
+      "end": 48.21
+    },
+    {
+      "scene": "payoff",
+      "index": 0,
+      "text": "Không tốn một đồng nào và chỉ mất đúng 2 giây mỗi lần lên xe, đây là khoản bảo hiểm tính mạng có tỷ suất sinh lời cao nhất mà ai cũng tự trang bị được.",
+      "start": 48.96,
+      "end": 56.42
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Hãy gửi ngay đoạn phim này cho người thân vẫn hay ngồi ghế sau ô tô mà quên cài dây.",
+      "start": 57.17,
+      "end": 61.55
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 14.57
+    },
+    {
+      "id": "impact-bars",
+      "start": 15.32,
+      "end": 27.13
+    },
+    {
+      "id": "vietnam-scale",
+      "start": 27.88,
+      "end": 35.87
+    },
+    {
+      "id": "law-archive",
+      "start": 36.62,
+      "end": 48.21
+    },
+    {
+      "id": "payoff",
+      "start": 48.96,
+      "end": 56.42
+    },
+    {
+      "id": "share",
+      "start": 57.17,
+      "end": 61.55
+    }
+  ]
+}

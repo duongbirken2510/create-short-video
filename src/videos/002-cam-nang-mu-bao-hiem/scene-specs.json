@@ -1,0 +1,83 @@
+{
+  "hook": {
+    "kind": "kinetic-type",
+    "kicker": "MỤC #02 · CẨM NANG SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "LUÔN ĐỘI MŨ BẢO HIỂM",
+      "KHI ĐI XE MÁY!"
+    ],
+    "mode": "slam",
+    "slamWord": "3 LỖI",
+    "illustrationSrc": "img/002-cam-nang-mu-bao-hiem/hook-helmet-strap.jpg",
+    "subtitle": "Đội mũ thời trang hoặc quên cài quai: 3 lỗ hổng đắt giá",
+    "source": "Mục #2 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn)"
+  },
+  "hole1": {
+    "kind": "split-compare",
+    "kicker": "LỖ HỔNG #1 · CÓ VỎ RỖNG RUỘT",
+    "headline": [
+      "MŨ THỜI TRANG VỎ MỎNG",
+      "VS MŨ CHUẨN HỢP QUY CR"
+    ],
+    "compareImgSrc": "img/002-cam-nang-mu-bao-hiem/shell-vs-eps-foam.jpg",
+    "leftTitle": "MŨ VỎ NHỰA MỎNG",
+    "leftPoints": [
+      "Chỉ có lớp nhựa mỏng che nắng",
+      "Không có lõi xốp hấp thụ xung lực",
+      "Bảo vệ vùng đầu gần như bằng 0"
+    ],
+    "rightTitle": "MŨ CHUẨN TEM CR",
+    "rightPoints": [
+      "Lõi xốp đặc triệt tiêu va đập",
+      "Đạt chuẩn QCVN 2:2021/BKHCN",
+      "Giảm 69% chấn thương vùng đầu"
+    ],
+    "source": "Nguồn: Tổng quan hệ thống Cochrane (Liu BC et al., 2008)"
+  },
+  "hole2": {
+    "kind": "archive-doc",
+    "kicker": "LỖ HỔNG #2 · ĐỘI ĐỐI PHÓ",
+    "headline": [
+      "ĐỘI HỜ KHÔNG CÀI QUAI",
+      "VẪN BỊ PHẠT NHƯ KHÔNG ĐỘI"
+    ],
+    "docTitle": "ĐIỀU 33 LUẬT TTATGT 2024",
+    "chartSrc": "img/002-cam-nang-mu-bao-hiem/chin-strap-check.jpg",
+    "quote": "Người điều khiển, người được chở trên xe mô tô, xe gắn máy, xe đạp máy phải đội mũ bảo hiểm đạt chuẩn và cài quai đúng quy cách.",
+    "docSource": "Nghị định 168/2024/NĐ-CP",
+    "stampText": "400K – 600K"
+  },
+  "hole3": {
+    "kind": "progress-ring",
+    "kicker": "LỖ HỔNG #3 · CHỦ QUAN ĐI GẦN",
+    "headline": [
+      "MỨC GIẢM RỦI RO",
+      "THƯƠNG TÍCH NGHIÊM TRỌNG"
+    ],
+    "value": 42,
+    "decimals": 0,
+    "label": "Giảm 42% nguy cơ biến cố nặng nhất (OR 0,58 · Cochrane)",
+    "source": "Cơ chế bảo vệ vùng đầu tương đương cho mô tô & xe đạp điện"
+  },
+  "payoff": {
+    "kind": "strike-replace",
+    "kicker": "KẾT LUẬN · SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "250K – 750K CHO LÕI XỐP CR",
+      "ĐỔI LẤY -69% CHẤN THƯƠNG ĐẦU"
+    ],
+    "from": "MŨ ĐỐI PHÓ",
+    "to": "TEM CR · 5 GIÂY",
+    "illustrationSrc": "img/002-cam-nang-mu-bao-hiem/chin-strap-check.jpg",
+    "source": "Tóm tắt 3 lỗi: Vỏ rỗng ruột · Quên cài quai · Chủ quan đi gần"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "logoSrc": "img/brand/duong-birken-logo.jpg",
+    "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+    "title": "THEO DÕI @DUONGBIRKEN",
+    "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+    "tag": "#HOWTOLIVEBETTER · MỤC #02 / 785",
+    "badgeText": "CR"
+  }
+}

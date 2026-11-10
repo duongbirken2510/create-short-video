@@ -7,9 +7,10 @@ description: Writes or edits the spoken script of a short in src/videos/<id>/nar
 
 **Announce:** "Using sk-narration for <id>."
 
-Rules: §1, §3, §3b, §3c (`docs/soul/01-voice-and-structure.md`), §4
-(`docs/soul/02-narration-engine.md`), the flow file in `docs/flows/`, numbers in
-`docs/soul/thresholds.json`. The § wins over this file.
+Rules: §1, §1c, §1d, §3, §3b, §3c (`docs/soul/01-voice-and-structure.md`), §4
+(`docs/soul/02-narration-engine.md`), the flow file in `docs/flows/`, numbers,
+hook caps (`hookFirstSentenceMaxWords`, `hookMaxWords`, `hookMaxSeconds`) and
+`fypSuppressedWords` in `docs/soul/thresholds.json`. The § wins over this file.
 
 ## Where to edit
 
@@ -40,12 +41,17 @@ There is no script to write: the lines come from the recording.
 1. **Read the flow file** for this video's `flow`: its beats become scenes, its
    "Traps" are mistakes already made once.
 2. **Write scene by scene.** Each line is one idea; a line stating a fact carries
-   `"fact": "f-xxxx"`. Hook: a number or claim in the first seconds, without
-   giving away the final answer (§3c). Last line of each scene pulls into the
-   next. End on the turn that negates what the viewer believed, then a share line
-   tied to the content, not a logo or "follow for more" (§1).
-3. **Read §3c (tension) before TTS**, not after. Re-recording costs more than
-   re-reading.
+   `"fact": "f-xxxx"`. **Razor hook (§1d):** first sentence ≤ `hookFirstSentenceMaxWords`
+   display words, total `hook` ≤ `hookMaxWords` / `hookMaxSeconds` (~3–5.5 s), zero
+   throat-clearing or source names (`hookOnlyPhrases`), using the 2-beat `Headline Advice +
+   Twist` signature (Beat 1: direct advice from Ebook title; Beat 2: *"Nhưng/Vì..."* +
+   blindspot or shock stat) or one of the 5 archetypes in §1d without spoiling the final
+   answer (§3c). Last line of each scene pulls into the next. End on the turn that negates
+   what the viewer believed, then a share line tied to the content, not a logo or "follow
+   for more" (§1).
+3. **Read §1c (FYP/OCR suppression) and §3c (tension) before TTS**, not after.
+   Replace mortality, gore, self-harm, miracle-cure or scam triggers (`fypSuppressedWords`)
+   with accurate institutional wording (§1c table) before spending a TTS call.
 4. **Write for the engine (§4).**
    - Pauses come from **full stops**. Commas, colons and dashes are nearly silent
      to TTS engines; where the viewer needs a breath, end the sentence.
@@ -55,7 +61,8 @@ There is no script to write: the lines come from the recording.
      not from punctuation tricks.
 5. **Engine default by language** (§4, "Pick the engine by language"): when the
    user has not chosen an engine, use English → `edge`, Vietnamese → `vieneu`, and
-   say which one you used. It is a default, not a rule: an engine the user picked
+   say which one you used. **For the *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)*
+   series on `@duongbirken`, the locked default voice is `"Exim"` (`{"engine": "vieneu", "voice": "Exim", "tempo": 1}`, enrolled in `public/voices/voices_v3_turbo.json`).** It is a default, not a rule: an engine or voice the user picked
    stays. If `vieneu` is not installed, give them the setup commands from the README.
 6. **Generate the voice:**
    ```bash

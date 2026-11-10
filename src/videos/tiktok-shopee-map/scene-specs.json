@@ -1,0 +1,169 @@
+{
+  "hook": {
+    "kind": "vietnam-map",
+    "kicker": "BẢN ĐỒ TMĐT VIỆT NAM · QUÝ 3",
+    "headline": [
+      "CUỘC ĐUA SONG MÃ",
+      "SHOPEE VS TIKTOK SHOP"
+    ],
+    "routeCities": [
+      "Hà Nội",
+      "Huế",
+      "Đà Nẵng",
+      "TP. Hồ Chí Minh"
+    ],
+    "pins": [
+      {
+        "city": "Hà Nội",
+        "label": "Hà Nội",
+        "sub": "Tâm điểm phía Bắc",
+        "side": "left"
+      },
+      {
+        "city": "TP. Hồ Chí Minh",
+        "label": "TP.HCM",
+        "sub": "Tâm điểm phía Nam",
+        "side": "left"
+      }
+    ],
+    "statBadge": "CHÊNH LỆCH CHỈ 4.300 TỶ",
+    "source": "Nguồn: YouNet ECI & Metric · Bản đồ Natural Earth"
+  },
+  "gmv-bars": {
+    "kind": "vietnam-map",
+    "kicker": "DOANH SỐ GMV TOÀN QUỐC",
+    "headline": [
+      "SHOPEE: 74.400 TỶ (+8%)",
+      "TIKTOK: 70.100 TỶ (+60%)"
+    ],
+    "routeCities": [
+      "Hà Nội",
+      "Vinh",
+      "Đà Nẵng",
+      "Nha Trang",
+      "TP. Hồ Chí Minh"
+    ],
+    "pins": [
+      {
+        "city": "Hà Nội",
+        "label": "Shopee",
+        "sub": "74.400 tỷ (+8%)",
+        "side": "left"
+      },
+      {
+        "city": "Đà Nẵng",
+        "label": "Đà Nẵng",
+        "sub": "Trung tâm miền Trung",
+        "side": "right"
+      },
+      {
+        "city": "TP. Hồ Chí Minh",
+        "label": "TikTok Shop",
+        "sub": "70.100 tỷ (+60%)",
+        "side": "left"
+      }
+    ],
+    "statBadge": "TIKTOK TĂNG TRƯỞNG +60%",
+    "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+  },
+  "gap-strike": {
+    "kind": "vietnam-map",
+    "kicker": "CHÊNH LỆCH THỊ PHẦN HAI SÀN",
+    "headline": [
+      "TỪ 14,3% THU HẸP",
+      "XUỐNG CHỈ CÒN 1,7%"
+    ],
+    "routeCities": [
+      "Hà Nội",
+      "TP. Hồ Chí Minh",
+      "Cần Thơ"
+    ],
+    "pins": [
+      {
+        "city": "Hà Nội",
+        "label": "Q3/2025",
+        "sub": "Chênh lệch 14,3%",
+        "side": "left"
+      },
+      {
+        "city": "TP. Hồ Chí Minh",
+        "label": "Q3/2026",
+        "sub": "Chỉ còn 1,7%",
+        "side": "left"
+      }
+    ],
+    "statBadge": "THẾ CÂN BẰNG MỚI",
+    "source": "Nguồn: Metric · Phân tích thị phần Q3/2026"
+  },
+  "category-grid": {
+    "kind": "vietnam-map",
+    "kicker": "PHÂN BỔ 10 NGÀNH HÀNG TOP ĐẦU",
+    "headline": [
+      "TIKTOK THẮNG 6/10 NGÀNH",
+      "SHOPEE GIỮ 4/10 NGÀNH"
+    ],
+    "routeCities": [
+      "Hà Nội",
+      "Đà Nẵng",
+      "TP. Hồ Chí Minh"
+    ],
+    "pins": [
+      {
+        "city": "Hà Nội",
+        "label": "TikTok 6/10",
+        "sub": "Thời trang · Làm đẹp",
+        "side": "left"
+      },
+      {
+        "city": "TP. Hồ Chí Minh",
+        "label": "Shopee 4/10",
+        "sub": "Gia dụng · Điện tử",
+        "side": "left"
+      }
+    ],
+    "statBadge": "6/10 NGÀNH DOANH SỐ LỚN NHẤT",
+    "source": "Nguồn: Metric · Top 10 ngành hàng Q3/2026"
+  },
+  "sea-ring": {
+    "kind": "vietnam-map",
+    "kicker": "LAN TỎA TOÀN ĐÔNG NAM Á",
+    "headline": [
+      "CONTENT COMMERCE",
+      "ĐẠT 49,7 TỶ USD (32%)"
+    ],
+    "routeCities": [
+      "Hà Nội",
+      "Đà Nẵng",
+      "TP. Hồ Chí Minh",
+      "Cần Thơ"
+    ],
+    "highlightNeighbours": [
+      "LAO",
+      "KHM"
+    ],
+    "pins": [
+      {
+        "city": "TP. Hồ Chí Minh",
+        "label": "49,7 tỷ USD",
+        "sub": "32% GMV Đông Nam Á",
+        "side": "left"
+      },
+      {
+        "city": "Cần Thơ",
+        "label": "Mekong Hub",
+        "sub": "Thương mại khám phá",
+        "side": "bottom"
+      }
+    ],
+    "statBadge": "CHIẾM 32% GMV KHU VỰC",
+    "source": "Nguồn: Momentum Works (Singapore)"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "MAP INSIGHTS",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Giải mã thị trường trên bản đồ địa lý & dữ liệu trực quan",
+    "tag": "GEO NEWS",
+    "badgeText": "GEO"
+  }
+}

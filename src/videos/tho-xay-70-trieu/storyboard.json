@@ -1,0 +1,88 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Trả tới 70 triệu đồng một tháng để hút thợ xây lành nghề, gấp hơn hai lần mặt bằng 30 triệu, nhưng nhiều nhà thầu vẫn bất lực nhìn thợ nòng cốt rời đi.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Trả tới 70 triệu đồng một tháng để hút thợ xây lành nghề, gấp hơn hai lầ...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Sau một thập kỷ, cán cân đã đảo chiều hoàn toàn: khi 1,75 triệu tỷ đồng vốn đầu tư công năm 2027 được bơm ra, việc thì ngập đầu nhưng công trường lại thiếu quân.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Sau một thập kỷ, cán cân đã đảo chiều hoàn toàn: khi 1,75 triệu tỷ đồng ...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Điểm nghẽn chí mạng nằm ở chỗ định mức trên giấy chỉ tính 357.000đ một ngày công, trong khi giá thuê thợ thực chiến đã vọt lên 1.000.000đ mỗi ngày.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Điểm nghẽn chí mạng nằm ở chỗ định mức trên giấy chỉ tính 357.000đ một n...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Đơn giá thực tế gấp ba lần dự toán, lại phải ứng vốn trước mà chỉ được thanh toán 80% theo khối lượng, khiến việc trúng thầu đồng nghĩa với một khoản lỗ định trước.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Đơn giá thực tế gấp ba lần dự toán, lại phải ứng vốn trước mà chỉ được t...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Nhìn rộng ra doanh nghiệp vừa và nhỏ, đây là lúc phải giữ người bằng máy móc và thu nhập ổn định, xóa bỏ ngay định mức báo giá cũ, và bản lĩnh từ chối những đơn hàng lỗ định trước.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Nhìn rộng ra doanh nghiệp vừa và nhỏ, đây là lúc phải giữ người bằng máy...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s06",
+      "line": 5,
+      "lineText": "Trong ngành của anh em hiện tại, chi phí nhân sự thực tế đã vênh bao nhiêu phần trăm so với định mức cũ, hãy để lại bình luận và theo dõi kênh nhé.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Trong ngành của anh em hiện tại, chi phí nhân sự thực tế đã vênh bao nhi...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

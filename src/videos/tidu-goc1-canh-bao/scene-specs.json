@@ -1,0 +1,82 @@
+{
+  "hook": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "darkScrim": true,
+    "kicker": "CẢNH BÁO Y KHOA · BÀN CHÂN TIỂU ĐƯỜNG",
+    "headline": [
+      "ĐỪNG NGÂM CHÂN BỐ MẸ",
+      "BẰNG NƯỚC GỪNG NÓNG!"
+    ],
+    "headlineTone": "light",
+    "stamp": "NGUY CƠ BỎNG SÂU CẤP CỨU"
+  },
+  "ada-stat": {
+    "kind": "unit-grid",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "kicker": "THỐNG KÊ ADA HOA KỲ 2024",
+    "headline": [
+      "50% NGƯỜI BỆNH TRÊN 5 NĂM",
+      "MẤT DẦN CẢM GIÁC NHIỆT"
+    ],
+    "total": 10,
+    "count": 5,
+    "shape": "person",
+    "label": "5/10 cô chú tiểu đường lâu năm bị tê bì & suy giảm nhận biết nóng lạnh (hội chứng LOPS)",
+    "source": "Nguồn: Hiệp hội Đái tháo đường Hoa Kỳ (ADA 2024)"
+  },
+  "burn-mechanism": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "kicker": "CƠ CHẾ GÂY BỎNG WAGNER ĐỘ 1 - ĐỘ 2",
+    "headline": [
+      "THẤY ẤM DỄ CHỊU",
+      "NHƯNG DA ĐANG BỊ BỎNG"
+    ],
+    "docTitle": "CẢNH BÁO CHUYÊN KHOA NỘI TIẾT",
+    "chartSrc": "img/tidu/water-temp-chart.png",
+    "quote": "Nước 45 - 50°C làm người mất cảm giác bảo vệ (LOPS) bị phồng rộp Wagner Độ 1 - 2 mà không hề thấy rát.",
+    "docSource": "Tham chiếu ADA 2024 & IWGDF 2023 · giaytieuduong.com",
+    "stampText": "CẤM > 40°C"
+  },
+  "safe-rule": {
+    "kind": "strike-replace",
+    "mediaSrc": "img/tidu/blog-5ways.jpg",
+    "kicker": "QUY TẮC VÀNG CỦA BỘ Y TẾ (QĐ 5481)",
+    "headline": [
+      "THAY THÓI QUEN NGÂM NÓNG",
+      "BẰNG RỬA ẤM AN TOÀN"
+    ],
+    "from": "NGÂM NÓNG 50°C",
+    "to": "DƯỚI 37°C (<5 PHÚT)",
+    "source": "Bắt buộc thử nước bằng khuỷu tay (cùi chỏ) & thấm khô kẽ ngón bằng khăn trắng"
+  },
+  "day-protection": {
+    "kind": "split-compare",
+    "kicker": "BẢO VỆ CHÂN TÊ BÌ SUỐT BAN NGÀY",
+    "headline": [
+      "GIẢI PHÓNG CHÈN ÉP",
+      "ĐỂ ĐÊM KHÔNG ĐAU RÁT"
+    ],
+    "compareImgSrc": "img/tidu/tidu01-wide-toe.jpg",
+    "leftTitle": "GIÀY MŨI HẸP",
+    "leftPoints": [
+      "Ép chặt dây thần kinh ngón út",
+      "Chỉ may gồ cọ trầy da âm thầm"
+    ],
+    "rightTitle": "GIÀY Y KHOA TIDU01",
+    "rightPoints": [
+      "Hộp mũi rộng +30% thoáng ngón",
+      "Lòng liền mạch giảm 95% cọ xát"
+    ],
+    "source": "Tham chiếu tiêu chuẩn giảm áp lực cơ học IWGDF 2023"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "CẨM NANG Y KHOA · GIAYTIEUDUONG.COM",
+    "title": "CHIA SẺ CHO GIA ĐÌNH",
+    "subtitle": "Nhắn nhận miễn phí Sổ Tay Thoát Khỏi Tê Bì (bản chữ to cho bố mẹ)!",
+    "tag": "GIÀY Y KHOA TIDU",
+    "logoSrc": "img/tidu/logo.png"
+  }
+}

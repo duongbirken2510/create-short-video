@@ -1,0 +1,201 @@
+[
+  {
+    "id": "001-cam-nang-day-an-toan",
+    "title": "Ngồi ghế sau taxi hay ô tô đã có ghế trước che chắn thì có cần cài dây an toàn?",
+    "theme": "editorial",
+    "flow": "D",
+    "visual": ["text-as-image", "archive-plate"],
+    "language": "vi",
+    "channelBadge": {
+      "logoSrc": "img/brand/duong-birken-logo.jpg",
+      "handle": "@duongbirken",
+      "hashtag": "#howtolivebetter"
+    },
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Dương Birken",
+      "tempo": 1
+    },
+    "pronounce": {},
+    "spelling": {
+      "sáu mươi phần trăm": "60%",
+      "bốn mươi lăm phần trăm": "45%",
+      "hai nghìn không trăm hai mươi lăm": "2025",
+      "mười tám nghìn sáu trăm mười lăm vụ": "18.615 vụ",
+      "mười nghìn năm trăm hai mươi bảy": "10.527",
+      "tám trăm nghìn": "800.000đ",
+      "một triệu đồng": "1.000.000đ",
+      "hai giây": "2 giây"
+    },
+    "source": {
+      "id": "s-0012",
+      "title": "Cẩm nang Sống Đáng Giá — Mục 1: Thắt dây an toàn, cả ghế trước lẫn ghế sau (dẫn NHTSA Kahane 2015, dữ liệu tử vong Mỹ 2022, WHO, Bộ Công an VN 2025, Luật TTATGT 2024 & NĐ 168/2024/NĐ-CP)",
+      "url": "https://duongbirken.deta.vn/cam-nang",
+      "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp NHTSA, WHO, Bộ Công an, Văn bản QPPL Việt Nam)",
+      "licence": "First-party ebook (duongbirken.deta.vn) & public government statistical / statutory records",
+      "accessed": "2026-11-10"
+    },
+    "facts": [
+      {
+        "id": "f-0022",
+        "claim": "Theo thống kê tai nạn năm 2022 tại Mỹ của NHTSA, trong số người tử vong xác định được tình trạng dây an toàn, 50% trên xe con nói chung và tới 60% ở hàng ghế thứ hai là không thắt dây.",
+        "value": "60% ca không qua khỏi ở hàng ghế thứ hai không cài dây an toàn (NHTSA 2022)"
+      },
+      {
+        "id": "f-0023",
+        "claim": "NHTSA ước tính từ cơ sở dữ liệu tai nạn (Kahane 2015, không phải thử nghiệm ngẫu nhiên) rằng thắt dây an toàn giảm 45% nguy cơ thương tích chí mạng cho người ngồi ghế trước xe con và 60% với xe bán tải nhẹ; WHO ước tính mức giảm tối đa 50%.",
+        "value": "Giảm 45% rủi ro trên xe con, 60% trên xe bán tải nhẹ (ước tính NHTSA)"
+      },
+      {
+        "id": "f-0024",
+        "claim": "Theo số liệu sơ bộ của Bộ Công an giai đoạn 15/12/2024–14/12/2025, cả nước có 18.615 vụ tai nạn giao thông làm chết 10.527 người (-6,03% so với 2024); ước tính của WHO và WB cao gấp khoảng 3 lần do tính cả ca tử vong trong 30 ngày sau tai nạn và ngoài báo cáo hành chính.",
+        "value": "Việt Nam 2025: 18.615 vụ va chạm giao thông, 10.527 người không qua khỏi (sơ bộ Bộ Công an)"
+      },
+      {
+        "id": "f-0025",
+        "claim": "Khoản 2 Điều 10 Luật Trật tự, an toàn giao thông đường bộ 2024 buộc người lái và người được chở trên ô tô phải thắt dây đai an toàn tại những chỗ có trang bị dây đai; vi phạm bị phạt 800.000–1.000.000 đồng theo Nghị định 168/2024/NĐ-CP.",
+        "value": "Luật TTATGT 2024 & NĐ 168/2024: Phạt 800.000–1.000.000đ nếu không thắt dây (kể cả ghế sau)"
+      },
+      {
+        "id": "f-0026",
+        "claim": "Thắt dây an toàn không tốn chi phí tài chính (0 đồng) và mỗi lần lên xe chỉ mất khoảng 2 giây thao tác.",
+        "value": "Chi phí 0 đồng · Thời gian 2 giây mỗi lần lên xe"
+      }
+    ],
+    "cover": {
+      "kicker": "CẨM NANG SỐNG ĐÁNG GIÁ · #01",
+      "headline": ["NGỒI GHẾ SAU Ô TÔ", "CÓ CẦN CÀI DÂY?"],
+      "stat": "60%",
+      "stamp": "DỮ LIỆU NHTSA · CHỈ MẤT 2 GIÂY"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Bước lên taxi hay ngồi hàng ghế sau ô tô, phần lớn hành khách đều bỏ qua dây an toàn vì nghĩ ghế trước đã che chắn.",
+            "fact": "f-0022"
+          },
+          {
+            "text": "Nhưng báo cáo an toàn giao thông tại Mỹ chỉ ra rằng trong nhóm hành khách không qua khỏi ở hàng ghế thứ hai, có tới sáu mươi phần trăm là không cài dây.",
+            "fact": "f-0022"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "NGỘ NHẬN ĐẮT GIÁ · HÀNG GHẾ SAU",
+          "headline": ["KHÔNG QUA KHỎI Ở GHẾ SAU", "DO BỎ QUA DÂY AN TOÀN"],
+          "mode": "slam",
+          "slamWord": "60%",
+          "subtitle": "Trong nhóm xác định được tình trạng dây · Ghế trước cũng chiếm 50%",
+          "source": "Nguồn: Báo cáo dữ liệu an toàn NHTSA (Hoa Kỳ, 2022)"
+        }
+      },
+      {
+        "id": "impact-bars",
+        "lines": [
+          {
+            "text": "Theo ước tính của Cơ quan An toàn Giao thông Mỹ, sợi dây vắt ngang ngực giúp giảm bốn mươi lăm phần trăm rủi ro nguy hiểm tính mạng trên xe con.",
+            "fact": "f-0023"
+          },
+          {
+            "text": "Với dòng xe bán tải nhẹ, hiệu quả bảo vệ còn tăng lên tới sáu mươi phần trăm.",
+            "fact": "f-0023"
+          }
+        ],
+        "visualSpec": {
+          "kind": "compare-bars",
+          "kicker": "HIỆU QUẢ BẢO VỆ THỰC CHỨNG",
+          "headline": ["MỨC GIẢM RỦI RO", "NGUY HIỂM TÍNH MẠNG"],
+          "bars": [
+            {"label": "Ghế trước xe con (NHTSA)", "value": 45, "color": "#1E7A4C"},
+            {"label": "Mức giảm tối đa (WHO)", "value": 50, "color": "#141414"},
+            {"label": "Xe bán tải nhẹ (NHTSA)", "value": 60, "color": "#D94126"}
+          ],
+          "unit": "%",
+          "focus": 2,
+          "source": "Ước tính từ CSDL va chạm NHTSA (Kahane 2015) & WHO · Không phải RCT"
+        }
+      },
+      {
+        "id": "vietnam-scale",
+        "lines": [
+          {
+            "text": "Riêng tại Việt Nam năm hai nghìn không trăm hai mươi lăm, cả nước xảy ra mười tám nghìn sáu trăm mười lăm vụ va chạm giao thông, làm mười nghìn năm trăm hai mươi bảy người không qua khỏi.",
+            "fact": "f-0024"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "kicker": "AN TOÀN GIAO THÔNG VIỆT NAM · 2025",
+          "headline": ["THỐNG KÊ BỘ CÔNG AN", "& CÁCH TÍNH CỦA WHO"],
+          "events": [
+            {"date": "SỐ VỤ CẢ NƯỚC", "title": "VA CHẠM GIAO THÔNG", "detail": "Giảm 6,03% so với năm 2024 (sơ bộ Bộ Công an)", "stat": "18.615"},
+            {"date": "HẬU QUẢ ĐÁNG TIẾC", "title": "CA KHÔNG QUA KHỎI", "detail": "Giai đoạn 15/12/2024 đến 14/12/2025", "stat": "10.527", "highlight": true},
+            {"date": "ĐỐI CHIẾU QUỐC TẾ", "title": "ƯỚC TÍNH WHO & WB", "detail": "Tính cả ca nặng trong 30 ngày & ngoài báo cáo", "stat": "GẤP ~3×"}
+          ],
+          "source": "Nguồn: Số liệu sơ bộ Bộ Công an & Ghi chú phương pháp WHO/WB"
+        }
+      },
+      {
+        "id": "law-archive",
+        "lines": [
+          {
+            "text": "Luật Trật tự an toàn giao thông đường bộ hiện hành bắt buộc mọi vị trí có dây đai trên ô tô đều phải cài dây, kể cả người ngồi ghế sau.",
+            "fact": "f-0025"
+          },
+          {
+            "text": "Quên một thao tác nhỏ này, mức phạt đã lên tới từ tám trăm nghìn đến một triệu đồng.",
+            "fact": "f-0025"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "kicker": "QUY ĐỊNH PHÁP LUẬT VIỆT NAM",
+          "headline": ["GHẾ SAU CÓ DÂY MÀ BỎ QUA", "VẪN BỊ XỬ PHẠT HÀNH CHÍNH"],
+          "docTitle": "LUẬT TTATGT 2024 · KHOẢN 2 ĐIỀU 10",
+          "quote": "Người lái xe và người được chở trên xe ô tô phải thắt dây đai an toàn tại những chỗ có trang bị dây đai an toàn khi tham gia giao thông đường bộ.",
+          "docSource": "Mức phạt: 800.000đ – 1.000.000đ · Nghị định 168/2024/NĐ-CP",
+          "stampText": "800K – 1 TRIỆU"
+        }
+      },
+      {
+        "id": "payoff",
+        "lines": [
+          {
+            "text": "Không tốn một đồng nào và chỉ mất đúng hai giây mỗi lần lên xe, đây là khoản bảo hiểm tính mạng có tỷ suất sinh lời cao nhất mà ai cũng tự trang bị được.",
+            "fact": "f-0026"
+          }
+        ],
+        "visualSpec": {
+          "kind": "strike-replace",
+          "kicker": "BÀI TOÁN ROI · SỐNG ĐÁNG GIÁ",
+          "headline": ["GIẢM 45–60% RỦI RO", "NGUY HIỂM TÍNH MẠNG"],
+          "from": "BỎ DÂY GHẾ SAU",
+          "to": "2 GIÂY · 0 ĐỒNG",
+          "source": "Mục #1 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn/cam-nang)"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Hãy gửi ngay đoạn phim này cho người thân vẫn hay ngồi ghế sau ô tô mà quên cài dây.",
+            "fact": "f-0022"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "logoSrc": "img/brand/duong-birken-logo.jpg",
+          "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+          "title": "THEO DÕI @DUONGBIRKEN",
+          "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+          "tag": "#HOWTOLIVEBETTER · MỤC #01 / 785",
+          "badgeText": "ROI"
+        }
+      }
+    ],
+    "caption": "Báo cáo dữ liệu an toàn giao thông năm 2022 tại Mỹ (NHTSA) cho thấy trong nhóm hành khách không qua khỏi ở hàng ghế thứ hai xác định được tình trạng dây đai, có tới 60% đã bỏ qua dây an toàn. Tại Việt Nam, Khoản 2 Điều 10 Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 168/2024/NĐ-CP quy định phạt từ 800.000đ đến 1.000.000đ ngay cả với người ngồi ghế sau có trang bị dây đai mà không cài.\n\nLưu ý về phương pháp đo lường: Mức giảm rủi ro 45% (xe con) và 60% (xe bán tải nhẹ) là ước tính từ cơ sở dữ liệu va chạm của NHTSA (dẫn Kahane 2015), không phải thử nghiệm chia nhóm ngẫu nhiên. Con số 18.615 vụ và 10.527 ca không qua khỏi là số liệu sơ bộ của Bộ Công an giai đoạn 15/12/2024 đến 14/12/2025; ước tính của WHO và Ngân hàng Thế giới thường cao gấp khoảng 3 lần do tính cả các ca biến chuyển nặng trong vòng 30 ngày và các ca ngoài báo cáo hành chính.",
+    "hashtags": ["#howtolivebetter", "#duongbirken", "#songdanggia", "#antoangiaothong", "#nghidinh168"]
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "003-cam-nang-bao-khoi-khi-co",
+    "title": "Hãy lắp đầu báo khói, báo cháy cho nhà bạn: Vì sao khói đêm và khí CO không đánh thức bạn dậy?",
+    "theme": "editorial",
+    "flow": "H",
+    "visual": ["text-as-image", "archive-plate"],
+    "language": "vi",
+    "channelBadge": {
+      "logoSrc": "img/brand/duong-birken-logo.jpg",
+      "handle": "@duongbirken",
+      "hashtag": "#howtolivebetter"
+    },
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Exim",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Carolina": "ca rô li na",
+      "CO": "xê ô"
+    },
+    "spelling": {
+      "bốn mươi mốt phần trăm": "41%",
+      "hai nghìn không trăm hai mươi lăm": "2025",
+      "ba nghìn một trăm năm mươi mốt vụ": "3.151 vụ",
+      "sáu mươi phần trăm": "60%",
+      "hai trăm năm mươi nghìn đồng": "250.000đ",
+      "một lần": "1 lần"
+    },
+    "source": {
+      "id": "s-0015",
+      "title": "Cẩm nang Sống Đáng Giá — Mục 3: Lắp đầu báo khói và đầu báo CO khi cần; không chạy máy phát điện hay đốt than trong nhà (dẫn Marshall SW 1998 JAMA, USFA 2018–2020, Bộ Công an 2025, BV Bạch Mai & CDC)",
+      "url": "https://duongbirken.deta.vn/cam-nang",
+      "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp JAMA, USFA, Bộ Công an VN, Bệnh viện Bạch Mai, CDC)",
+      "licence": "First-party ebook (duongbirken.deta.vn) & public government / medical-guideline records",
+      "accessed": "2026-11-10"
+    },
+    "facts": [
+      {
+        "id": "f-0032",
+        "claim": "Nghiên cứu hồi cứu tại Bắc Carolina (Marshall SW và cộng sự, 1998, JAMA) đối chiếu các vụ cháy nhà ở cho thấy nhà có đầu báo khói đang hoạt động giảm khoảng 60% nguy cơ thiệt mạng (OR 0,39; 95% CI 0,18–0,83).",
+        "value": "Đầu báo khói đang hoạt động giảm khoảng 60% nguy cơ không qua khỏi (JAMA 1998)"
+      },
+      {
+        "id": "f-0033",
+        "claim": "Báo cáo của Cơ quan Cứu hỏa Hoa Kỳ USFA (2022, giai đoạn 2018–2020) ghi nhận trong các vụ cháy nhà ở nghiêm trọng nhất, 41% xảy ra khi nạn nhân đang ngủ và 24% là nhà không lắp đầu báo khói.",
+        "value": "41% sự cố cháy nhà nghiêm trọng xảy ra lúc đang ngủ, 24% nhà thiếu báo khói (USFA)"
+      },
+      {
+        "id": "f-0034",
+        "claim": "Theo báo cáo của Bộ Công an Việt Nam về tình hình cháy nổ năm 2025, cả nước xảy ra 3.151 vụ cháy, làm 90 người không qua khỏi và 101 người bị thương; khi có cháy gọi 114, cần cấp cứu gọi 115.",
+        "value": "Việt Nam năm 2025: 3.151 vụ cháy · Gọi 114 cứu hỏa, 115 cấp cứu (Bộ Công an)"
+      },
+      {
+        "id": "f-0035",
+        "claim": "Trung tâm Chống độc Bệnh viện Bạch Mai ghi nhận các ca ngộ độc khí CO vào mùa lạnh chủ yếu do đốt than củi, than tổ ong sưởi ấm trong phòng kín; khí CO không màu, không mùi, không vị nên rất khó tự nhận biết.",
+        "value": "Khí CO từ đốt than phòng kín không màu, không mùi, không vị (BV Bạch Mai)"
+      },
+      {
+        "id": "f-0036",
+        "claim": "CDC Hoa Kỳ hướng dẫn tuyệt đối không chạy máy phát điện trong nhà hoặc garage kể cả khi mở cửa; đầu báo CO chỉ giúp cảnh báo khí độc chứ không làm việc chạy máy phát trong nhà trở nên an toàn, máy phải đặt ngoài trời cách xa cửa và lỗ thông gió.",
+        "value": "CDC: Không chạy máy phát điện trong nhà/garage kể cả mở cửa; đặt hẳn ngoài trời"
+      },
+      {
+        "id": "f-0037",
+        "claim": "Một đầu báo khói độc lập cho nhà ở có giá khoảng 250.000 đến 800.000 đồng, đầu báo khí CO khoảng 1 đến 2 triệu đồng, lắp xong mỗi năm kiểm tra và thay pin một lần.",
+        "value": "Đầu báo khói 250.000–800.000đ, đầu báo CO 1–2 triệu đồng · Thay pin 1 lần/năm"
+      }
+    ],
+    "cover": {
+      "kicker": "CẨM NANG SỐNG ĐÁNG GIÁ · #03",
+      "headline": ["HÃY LẮP ĐẦU BÁO KHÓI", "BÁO CHÁY CHO NHÀ BẠN!"],
+      "stat": "-60%",
+      "stamp": "BÁO KHÓI 250K · ĐỪNG ĐỐT THAN KÍN",
+      "polaroid": {
+        "src": "img/003-cam-nang-bao-khoi-khi-co/hook-smoke-alarm.jpg",
+        "caption": "ĐẦU BÁO KHÓI ĐỘC LẬP · HÚ CÒI TRƯỚC KHI KHÓI ĐẶC"
+      }
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Hãy lắp đầu báo khói, báo cháy cho nhà bạn.",
+            "fact": "f-0032"
+          },
+          {
+            "text": "Vì khi cháy đêm, mùi khói không đánh thức bạn dậy như bạn nghĩ.",
+            "fact": "f-0033"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "MỤC #03 · CẨM NANG SỐNG ĐÁNG GIÁ",
+          "headline": ["HÃY LẮP ĐẦU BÁO KHÓI", "BÁO CHÁY CHO NHÀ BẠN!"],
+          "mode": "slam",
+          "slamWord": "0 MÙI",
+          "illustrationSrc": "img/003-cam-nang-bao-khoi-khi-co/hook-smoke-alarm.jpg",
+          "subtitle": "Khi cháy đêm hay rò khí CO, khứu giác không kịp đánh thức bạn",
+          "source": "Mục #3 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn)"
+        }
+      },
+      {
+        "id": "problem",
+        "lines": [
+          {
+            "text": "Dữ liệu hỏa hoạn nhà ở tại Mỹ ghi nhận bốn mươi mốt phần trăm sự cố nghiêm trọng nhất xảy ra đúng lúc nạn nhân đang ngủ.",
+            "fact": "f-0033"
+          },
+          {
+            "text": "Riêng tại Việt Nam năm hai nghìn không trăm hai mươi lăm đã xảy ra ba nghìn một trăm năm mươi mốt vụ cháy trên cả nước.",
+            "fact": "f-0034"
+          }
+        ],
+        "visualSpec": {
+          "kind": "unit-grid",
+          "kicker": "KHI CẢ NHÀ ĐANG NGỦ SAY",
+          "headline": ["41% SỰ CỐ CHÁY NẶNG NHẤT", "XẢY RA LÚC ĐANG NGỦ"],
+          "total": 100,
+          "count": 41,
+          "shape": "dot",
+          "label": "24% nhà gặp nạn không lắp báo khói · VN 2025: 3.151 vụ cháy",
+          "source": "Nguồn: USFA (2018–2020) & Báo cáo Bộ Công an Việt Nam (2025)"
+        }
+      },
+      {
+        "id": "layer1",
+        "lines": [
+          {
+            "text": "Đối chiếu từng ngôi nhà gặp hỏa hoạn tại Bắc Carolina cho thấy chỉ một đầu báo khói đang hoạt động đã giúp giảm khoảng sáu mươi phần trăm nguy cơ không qua khỏi.",
+            "fact": "f-0032"
+          }
+        ],
+        "visualSpec": {
+          "kind": "big-stat",
+          "kicker": "HIỆU QUẢ ĐẦU BÁO KHÓI ĐỘC LẬP",
+          "value": 60,
+          "fromValue": 0,
+          "decimals": 0,
+          "prefix": "-",
+          "suffix": "%",
+          "subtitle": "Giảm rủi ro không qua khỏi khi cháy nhà (OR 0,39 · JAMA 1998)",
+          "stamp": "CÒI HÚ TRƯỚC KHI KHÓI ĐẶC"
+        }
+      },
+      {
+        "id": "layer2",
+        "lines": [
+          {
+            "text": "Vào mùa lạnh hay ngày mất điện, Trung tâm Chống độc Bệnh viện Bạch Mai liên tục tiếp nhận các ca ngộ độc khí CO do đốt than củi sưởi ấm trong phòng kín.",
+            "fact": "f-0035"
+          },
+          {
+            "text": "Loại khí này không màu, không mùi và không vị nên cơ thể lịm dần mà không hề có phản xạ cảnh báo.",
+            "fact": "f-0035"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "kicker": "CẢNH BÁO TỪ BỆNH VIỆN BẠCH MAI",
+          "headline": ["ĐỐT THAN CỦI SƯỞI PHÒNG KÍN", "SINH KHÍ ĐỘC TÀNG HÌNH"],
+          "docTitle": "TT CHỐNG ĐỘC · BV BẠCH MAI",
+          "chartSrc": "img/003-cam-nang-bao-khoi-khi-co/charcoal-closed-room.jpg",
+          "quote": "Khi đốt than củi, than tổ ong trong khu vực kín cửa, nhiên liệu cháy không hết sinh ra khí CO không màu, không mùi vị nên rất khó nhận biết.",
+          "docSource": "Bệnh viện Bạch Mai",
+          "stampText": "KHÔNG MÙI"
+        }
+      },
+      {
+        "id": "hardest",
+        "lines": [
+          {
+            "text": "Sai lầm nguy hiểm nhất là tưởng mở cửa nhà để xe hoặc gắn thêm đầu báo khí CO thì vẫn chạy máy phát điện trong nhà an toàn.",
+            "fact": "f-0036"
+          },
+          {
+            "text": "Cơ quan Phòng ngừa Dịch bệnh Mỹ khẳng định đầu báo chỉ để hú còi cảnh báo, còn máy phát bắt buộc phải đặt hẳn ngoài trời, cách xa cửa.",
+            "fact": "f-0036"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "kicker": "NGỘ NHẬN NGUY HIỂM NHẤT · CDC",
+          "headline": ["MỞ CỬA CHẠY MÁY TRONG NHÀ", "VS ĐẶT HẲN NGOÀI TRỜI"],
+          "compareImgSrc": "img/003-cam-nang-bao-khoi-khi-co/generator-outside.jpg",
+          "leftTitle": "TRONG NHÀ / GARAGE",
+          "leftPoints": [
+            "Mở toang cửa khí CO vẫn tích tụ",
+            "Đầu báo CO không triệt tiêu khí độc",
+            "Tuyệt đối không đốt than trong phòng"
+          ],
+          "rightTitle": "NGUYÊN TẮC CHUẨN CDC",
+          "rightPoints": [
+            "Đặt máy phát hẳn ngoài trời thoáng",
+            "Cách xa cửa sổ và lỗ thông gió",
+            "Gắn thêm đầu báo CO (1–2 triệu)"
+          ],
+          "source": "Nguồn: Hướng dẫn phòng ngừa ngộ độc khí CO của CDC Hoa Kỳ"
+        }
+      },
+      {
+        "id": "payoff",
+        "lines": [
+          {
+            "text": "Từ hai trăm năm mươi nghìn đồng cho một đầu báo khói độc lập và mỗi năm thay pin một lần, bạn giao việc canh giấc ngủ cho cảm biến thay vì đánh cược vào khứu giác.",
+            "fact": "f-0037"
+          }
+        ],
+        "visualSpec": {
+          "kind": "strike-replace",
+          "kicker": "NGUYÊN TẮC SỐNG ĐÁNG GIÁ",
+          "headline": ["250K – 800K LẮP BÁO KHÓI", "MỖI NĂM THAY PIN 1 LẦN"],
+          "from": "TIN VÀO MŨI NGỬI",
+          "to": "CẢM BIẾN · 250K",
+          "illustrationSrc": "img/003-cam-nang-bao-khoi-khi-co/hook-smoke-alarm.jpg",
+          "source": "Gọi 114 khi có cháy · 115 khi cần cấp cứu · Máy phát đặt ngoài trời"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Gửi ngay đoạn clip này cho gia đình đang trữ máy phát điện dự phòng hoặc đốt than sưởi ấm mùa lạnh.",
+            "fact": "f-0036"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "logoSrc": "img/brand/duong-birken-logo.jpg",
+          "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+          "title": "THEO DÕI @DUONGBIRKEN",
+          "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+          "tag": "#HOWTOLIVEBETTER · MỤC #03 / 785",
+          "badgeText": "114"
+        }
+      }
+    ],
+    "caption": "Nghiên cứu hồi cứu tại Bắc Carolina (Marshall SW và cộng sự, 1998, JAMA) cho thấy nhà ở có đầu báo khói đang hoạt động giảm khoảng 60% nguy cơ không qua khỏi khi xảy ra cháy (OR 0,39). Tại Mỹ giai đoạn 2018–2020 (USFA), 41% sự cố cháy nhà nghiêm trọng nhất xảy ra lúc nạn nhân đang ngủ và 24% rơi vào nhà không có đầu báo khói; riêng Việt Nam năm 2025 xảy ra 3.151 vụ cháy (làm 90 người không qua khỏi, 101 người bị thương). Với khí độc CO không màu, không mùi từ đốt than sưởi kín hoặc chạy máy phát điện, CDC khẳng định mở cửa nhà/garage vẫn không an toàn — máy phát bắt buộc đặt hẳn ngoài trời, cách xa cửa.\n\nLưu ý về mức độ bằng chứng: Con số giảm 60% của đầu báo khói dựa trên nghiên cứu quan sát hồi cứu, không phải thử nghiệm ngẫu nhiên; đầu báo CO (giá khoảng 1–2 triệu đồng) chưa có nghiên cứu đo trực tiếp tỷ lệ giảm ca nặng mà dựa trên chuỗi ca lâm sàng tại Bệnh viện Bạch Mai và hướng dẫn kỹ thuật của CDC (Việt Nam hiện chưa có thống kê toàn quốc riêng về ngộ độc CO). Khi xảy ra cháy gọi ngay 114, cần cấp cứu y tế gọi 115.",
+    "hashtags": ["#howtolivebetter", "#duongbirken", "#songdanggia", "#phongchaychuachay", "#antoangiadinh"]
+  }
+]

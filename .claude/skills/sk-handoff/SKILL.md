@@ -7,8 +7,9 @@ description: Prepares the upload-ready hand-off for a finished short in out/<id>
 
 **Announce:** "Using sk-handoff for <id>."
 
-Rules: §10 cover and §11 encode, description template, hand-off files, manual
-upload notes (`docs/soul/08-cover-and-handoff.md`); §9 for credits. The § wins.
+Rules: §1c (`fypSuppressedWords` OCR/caption check), §10 cover and §11 encode,
+description template, hand-off files, manual upload notes
+(`docs/soul/08-cover-and-handoff.md`); §9 for credits. The § wins.
 
 **Core principle: the render is not the upload.** A finished mp4 can still have
 the wrong pixel format, no cover, and an unmet licence obligation. Each is silent.
@@ -36,9 +37,13 @@ Two constraints you cannot see while designing at full size:
 
 Content: one large number (the most absurd figure in the video), a short negation
 ("Not X"), a small kicker for the topic. **Do not reveal the answer**, or there is
-no reason to tap. No logo. Cover text must stand on its own: shortening a
+no reason to tap. Cover text must stand on its own: shortening a
 verified sentence for the cover (dropping the subject or a qualifier) creates an
-unverified claim on the most-seen surface.
+unverified claim on the most-seen surface. For the *Cẩm nang Sống Đáng Giá (`NNN-cam-nang-<slug>`)*
+series (§10), include `<EditorialChannelBadge variant="cover" top={810} ... />` and a lower-half
+`<EditorialPolaroid src="img/<id>/..." caption="..." left={84} top={950} width={832} imageHeight={380} rotate={-1.1} at={-30} />`
+(or `cover.polaroid` in `briefs/<id>.json`), keeping the top headline 100% high-contrast on cream
+paper and stopping at `y ≈ 1412` (clear of TikTok's bottom-left view-count overlay `y > 1420`).
 
 **Prove it at real size** and look at the result:
 
@@ -99,7 +104,8 @@ on Discord (https://discord.knowns.dev) and Facebook
 
 ## Verify
 
-- [ ] cover is its own composition; thumbtest at 200 px opened and readable
+- [ ] cover is its own composition; thumbtest at 200 px opened and readable; bottom-left corner clear of view-count overlay
+- [ ] cover, on-frame text, spoken script and `caption.txt` pass `bun run lint <id>` with zero `fypSuppressedWords` (§1c)
 - [ ] cover does not reveal the answer and makes no claim the ledger lacks
 - [ ] upload mp4 passed ffprobe (yuv420p, tv range, bt709 ×3, 48 kHz, faststart)
 - [ ] caption first line invites an argument; contested facts pre-empted

@@ -1,0 +1,88 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Nhiều người con thương bố mẹ bị tiểu đường nên mua giày thể thao thật êm, nhưng không ngờ phom mũi hẹp lại chính là thủ phạm làm chân ông bà tê buốt hơn.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Nhiều người con thương bố mẹ bị tiểu đường nên mua giày thể thao thật êm...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Như câu chuyện của cô Lan 64 tuổi tại Bình Thạnh, bị tê bì chân 4 năm, cứ đi bộ sáng về là ngón út đỏ rát vì chiều tối chân sưng bè lệch nhau nửa cỡ.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Như câu chuyện của cô Lan 64 tuổi tại Bình Thạnh, bị tê bì chân 4 năm, c...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Khi bàn chân đã giảm cảm giác đau, đường chỉ may gồ bên trong giày thường rất dễ cọ trầy da âm thầm, còn giày y khoa TIDU không đường may giúp giảm 95% cọ xát.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Khi bàn chân đã giảm cảm giác đau, đường chỉ may gồ bên trong giày thườn...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Thiết kế hộp mũi mở rộng thêm 30% cùng quai dán linh hoạt giúp các đầu dây thần kinh ngón chân được giải phóng hoàn toàn khỏi áp lực chèn ép.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Thiết kế hộp mũi mở rộng thêm 30% cùng quai dán linh hoạt giúp các đầu d...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Nhờ đặc quyền giao hai cỡ giày liền kề về tận nhà thử miễn phí và chỉ thanh toán một đôi vừa nhất, cô Lan đã chọn được đúng đôi êm chân giúp tối ngủ ngon hơn hẳn.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Nhờ đặc quyền giao hai cỡ giày liền kề về tận nhà thử miễn phí và chỉ th...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s06",
+      "line": 5,
+      "lineText": "Anh chị đang tìm giày y khoa chuẩn quốc tế cho bố mẹ hãy nhấn theo dõi kênh và nhắn ngay để được gửi hai cỡ thử tận nhà nhé.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Anh chị đang tìm giày y khoa chuẩn quốc tế cho bố mẹ hãy nhấn theo dõi k...",
+      "text": null,
+      "visual": "archive-plate",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

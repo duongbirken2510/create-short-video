@@ -32,6 +32,13 @@ internal key and a publishing slug coexist; it could never merge them again with
 mass renames, every script had to map between them, and a lookup by the wrong one
 returned an empty credit list that read as "no attribution needed". Pick the slug
 once, at `bun run new`, and use it everywhere.
+- **Series numbering (`Cẩm nang Sống Đáng Giá` — 785 entries):** Every video in the
+  *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)* series MUST start with its 3-digit
+  zero-padded entry number (`001-cam-nang-<slug>` .. `785-cam-nang-<slug>`, e.g.
+  `001-cam-nang-day-an-toan`, `002-cam-nang-mu-bao-hiem`,
+  `003-cam-nang-bao-khoi-khi-co`, `004-cam-nang-an-toan-bep-gas`) so folders and
+  exported `.mp4`/`.png` deliverables sort in exact chronological order at the top of
+  `out/` and `src/videos/`.
 
 ### Consequences, each of which happened once
 

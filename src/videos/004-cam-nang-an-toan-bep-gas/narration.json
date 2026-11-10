@@ -1,0 +1,115 @@
+{
+  "id": "004-cam-nang-an-toan-bep-gas",
+  "flow": "A",
+  "visual": [
+    "text-as-image",
+    "archive-plate"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "gas": "ga"
+  },
+  "spelling": {
+    "khoản mười Điều ba mươi hai": "Khoản 10 Điều 32",
+    "Nghị định tám mươi bảy": "NĐ 87/2018/NĐ-CP",
+    "mười hai ký": "12 kg",
+    "Khoản chín Điều ba mươi hai": "Khoản 9 Điều 32",
+    "Điều hai mươi": "Điều 20",
+    "một một bốn": "114"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Hãy thay dây dẫn gas trước khi nó nứt.",
+          "fact": "f-0038"
+        },
+        {
+          "text": "Vì khi rò gas, thói quen bật quạt thông gió lại phát ra tia lửa điện.",
+          "fact": "f-0041"
+        }
+      ]
+    },
+    {
+      "id": "reason1",
+      "lines": [
+        {
+          "text": "Nguyên tắc số một nằm ở sợi dây dẫn khuất sau tủ bếp, nơi cao su dễ nứt cứng hoặc bị chuột cắn.",
+          "fact": "f-0038"
+        },
+        {
+          "text": "Khoản mười Điều ba mươi hai Nghị định tám mươi bảy về kinh doanh khí quy định ống mềm bắt buộc phải chống được loài gặm nhấm.",
+          "fact": "f-0039"
+        }
+      ]
+    },
+    {
+      "id": "reason2",
+      "lines": [
+        {
+          "text": "Nguyên tắc số hai là không dùng bình mini sang chiết lại và từ chối bình mười hai ký nếu đã mất màng niêm phong.",
+          "fact": "f-0040"
+        },
+        {
+          "text": "Khoản chín Điều ba mươi hai buộc người giao bình phải thử độ kín của van và dây dẫn trước mặt bạn rồi mới ký biên bản.",
+          "fact": "f-0040"
+        }
+      ]
+    },
+    {
+      "id": "reason3",
+      "lines": [
+        {
+          "text": "Nguyên tắc số ba là không tự tháo van hay tự siết lại đường ống mà phải gọi thợ chuyên môn của đại lý.",
+          "fact": "f-0042"
+        },
+        {
+          "text": "Điều hai mươi Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ yêu cầu bố trí bếp an toàn, tránh xa các vật dễ bắt lửa.",
+          "fact": "f-0042"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "lines": [
+        {
+          "text": "Nguy hiểm nhất là phản xạ bấm công tắc đèn hoặc bật quạt ngay khi ngửi thấy mùi gas trong nhà.",
+          "fact": "f-0041"
+        },
+        {
+          "text": "Hãy khóa ngay van bình, mở cửa thông gió tự nhiên, tuyệt đối không chạm vào công tắc điện rồi ra ngoài gọi một một bốn.",
+          "fact": "f-0041"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "Chỉ từ vài chục nghìn đồng thay dây chống chuột cắn và bắt thợ thử kín mỗi lần đổi bình, bạn đã chặn đứng rủi ro rò khí từ gốc.",
+          "fact": "f-0038"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Hãy gửi ngay video này cho người thân ở nhà thường nhận bình gas mà quên bắt thợ kiểm tra độ kín của van.",
+          "fact": "f-0040"
+        }
+      ]
+    }
+  ]
+}

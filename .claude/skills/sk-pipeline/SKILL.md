@@ -7,9 +7,11 @@ description: Orchestrates one narrated vertical short (TikTok, YouTube Shorts, R
 
 **Announce:** "Using sk-pipeline for <id>."
 
-## Route first: short or promo?
+## Route first: short, article-to-video, or promo?
 
-This skill is for narrated knowledge shorts. If the user wants an **ad, TVC,
+This skill is for narrated knowledge shorts from scratch.
+- If the user provides **a pre-written article, Facebook/LinkedIn post, or analytical essay + cited source URLs ("bài viết + nguồn")**, invoke **`sk-article`** (`.claude/skills/sk-article/SKILL.md`) to scrape real news photos from the cited links, build zoom-safe composite plates, apply top-left `duongbirken` branding, and run the 6-scene `Combo Mix Nhóm A` batch pipeline.
+- If the user wants an **ad, TVC,
 commercial, product or launch video, teaser, or any landscape (16:9) video**, use
 `sk-promo` instead; it has its own rules (`docs/promo/README.md`). A short can still be
 scaffolded with `--format landscape`, but then say plainly that SOUL's rules were

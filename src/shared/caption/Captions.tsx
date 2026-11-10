@@ -90,19 +90,29 @@ export const Captions: React.FC<{
 }> = ({
   voice,
   palette,
-  uppercase = true,
-  size = 66,
+  uppercase = false,
+  size = 56,
   bottom: bottomProp,
   maxWidth: maxWidthProp,
   secondLanguage = true,
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const {h: H, safe} = useFormat();
-  const bottom = bottomProp ?? safe.captionBottom;
-  const maxWidth = maxWidthProp ?? safe.captionMaxW;
+  const {h: H, orientation, safe} = useFormat();
+  const rawBottom = bottomProp ?? safe.captionBottom;
+  // Lock vertical portrait captions strictly inside TikTok/Reels safe zone (at least 465px above bottom edge, y <= 1455px)
+  const bottom = orientation === "landscape" ? rawBottom : Math.max(465, rawBottom);
   const PANEL_LEFT = safe.panelLeft;
   const PANEL_MAX_W = safe.panelMaxW;
+  const maxWidth =
+    orientation === "landscape"
+      ? (maxWidthProp ?? safe.captionMaxW)
+      : Math.min(maxWidthProp ?? safe.captionMaxW, 740);
+  // Shift slightly left of the 927px right button rail on portrait (x = 105..845px)
+  const captionLeft =
+    orientation === "landscape"
+      ? PANEL_LEFT + (PANEL_MAX_W - maxWidth) / 2
+      : Math.min(105, PANEL_LEFT);
   const t = frame / fps;
   const chunks = useMemo(() => chunkWords(voice.words), [voice.words]);
 
@@ -115,6 +125,13 @@ export const Captions: React.FC<{
   const line = voice.lines[chunk ? chunk.line : -1];
   const second = secondLanguage && line?.caption && t <= line.end + TAIL_SECONDS ? line.caption : undefined;
   const pop = chunk ? interpolate(t, [chunk.start, chunk.start + 0.12], [0.92, 1], {...clamp, easing: easeOut}) : 1;
+  const isLightTheme =
+    palette.bg.toUpperCase() === "#EAE3D2" ||
+    palette.bg.toUpperCase() === "#F4F7F5" ||
+    palette.text === "#141414" ||
+    palette.text === "#111827";
+  const effectiveUppercase = uppercase;
+  const effectiveSize = isLightTheme && size > 54 ? 52 : size;
 
   return (
     <>
@@ -122,29 +139,30 @@ export const Captions: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: PANEL_LEFT + (PANEL_MAX_W - maxWidth) / 2,
+            left: captionLeft,
             width: maxWidth,
             bottom,
             textAlign: "center",
             transform: `scale(${pop})`,
             transformOrigin: "50% 100%",
             fontFamily: FONT.sans,
-            fontWeight: 900,
-            fontSize: size,
-            lineHeight: 1.08,
-            letterSpacing: -0.5,
-            textTransform: uppercase ? "uppercase" : "none",
-            WebkitTextStroke: "10px #000",
+            fontWeight: isLightTheme ? 800 : 900,
+            fontSize: effectiveSize,
+            lineHeight: 1.24,
+            letterSpacing: -0.3,
+            textTransform: effectiveUppercase ? "uppercase" : "none",
+            WebkitTextStroke: isLightTheme ? "6px rgba(255,255,255,0.92)" : "10px #000",
             paintOrder: "stroke fill",
-            textShadow: "0 6px 18px rgba(0,0,0,0.6)",
+            textShadow: isLightTheme ? "0 2px 10px rgba(255,255,255,0.65)" : "0 6px 18px rgba(0,0,0,0.6)",
             pointerEvents: "none",
           }}
         >
           {chunk.words.map((w, i) => {
             const next = chunk.words[i + 1];
-            const speaking = t >= w.start && (next ? t < next.start : true);
+            const speaking = isLightTheme ? t >= w.start : t >= w.start && (next ? t < next.start : true);
+            const wordColor = isLightTheme ? (speaking ? palette.accent : palette.muted) : speaking ? palette.accent : palette.text;
             return (
-              <span key={`${w.start}-${i}`} style={{color: speaking ? palette.accent : palette.text}}>
+              <span key={`${w.start}-${i}`} style={{color: wordColor}}>
                 {w.text}
                 {i < chunk.words.length - 1 ? " " : ""}
               </span>

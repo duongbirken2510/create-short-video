@@ -1,0 +1,84 @@
+{
+  "id": "tidu-goc1-canh-bao",
+  "flow": "D",
+  "visual": [
+    "news-photo",
+    "archive-plate",
+    "text-as-image"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Mai Anh",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {
+    "năm mươi phần trăm": "50%",
+    "năm năm": "5 năm",
+    "năm mươi độ": "50°C",
+    "năm phút": "5 phút",
+    "ba mươi bảy độ": "37°C"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Thấy bố mẹ tiểu đường tê buốt bàn chân lúc nửa đêm, tuyệt đối đừng đun nước muối gừng thật nóng cho ông bà ngâm.",
+          "fact": "f-0018"
+        }
+      ]
+    },
+    {
+      "id": "ada-stat",
+      "lines": [
+        {
+          "text": "Theo Hiệp hội Đái tháo đường Hoa Kỳ, có tới năm mươi phần trăm người bệnh trên năm năm bị châm chích như kiến bò và mất dần cảm giác nhiệt ở bàn chân.",
+          "fact": "f-0017"
+        }
+      ]
+    },
+    {
+      "id": "burn-mechanism",
+      "lines": [
+        {
+          "text": "Nước nóng năm mươi độ vốn làm người thường giật mình rút chân ra ngay, nhưng người tiểu đường lại chỉ thấy ấm nhẹ trong khi da đang bị bỏng sâu gây phồng rộp.",
+          "fact": "f-0018"
+        }
+      ]
+    },
+    {
+      "id": "safe-rule",
+      "lines": [
+        {
+          "text": "Chuẩn an toàn của Bộ Y tế là chỉ rửa chân nhanh dưới năm phút bằng nước ấm dưới ba mươi bảy độ, bắt buộc thử nhiệt độ trước bằng cùi chỏ tay.",
+          "fact": "f-0018"
+        }
+      ]
+    },
+    {
+      "id": "day-protection",
+      "lines": [
+        {
+          "text": "Ban ngày, bố mẹ cũng cần mang giày y khoa lòng liền mạch và mũi rộng để không ép dây thần kinh hay cọ trầy da lúc đi bộ.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Anh chị hãy chia sẻ ngay video này cho người thân và nhắn nhận miễn phí Sổ tay thoát khỏi tê bì bản chữ to cho bố mẹ nhé.",
+          "fact": "f-0018"
+        }
+      ]
+    }
+  ]
+}

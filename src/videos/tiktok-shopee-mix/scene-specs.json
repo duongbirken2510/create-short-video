@@ -1,0 +1,133 @@
+{
+  "hook": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "CẢNH 1 · STYLE HỒ SƠ BÁO CHÍ",
+    "headline": [
+      "TIKTOK SHOP ÁP SÁT",
+      "NGÔI VƯƠNG CỦA SHOPEE"
+    ],
+    "docTitle": "VNEXPRESS & METRIC Q3/2026",
+    "chartSrc": "img/tiktok-shopee/vnexpress-chart.png",
+    "quote": "Shopee và TikTok Shop đã đạt thế cân bằng nhau về quy mô thị phần vào quý III/2026.",
+    "docSource": "VnExpress Kinh doanh · 09/11/2026",
+    "stampText": "CÂN BẰNG"
+  },
+  "gmv-bars": {
+    "kind": "compare-bars",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "CẢNH 2 · STYLE BIỂU ĐỒ CỘT ĐUA",
+    "headline": [
+      "SHOPEE TĂNG 8%",
+      "TIKTOK SHOP BỨT TỐC 60%"
+    ],
+    "bars": [
+      {
+        "label": "Shopee (+8% YoY)",
+        "value": 74.4,
+        "color": "#FFC83D"
+      },
+      {
+        "label": "TikTok Shop (+60% YoY)",
+        "value": 70.1,
+        "color": "#3FD0FF"
+      }
+    ],
+    "unit": "k tỷ",
+    "focus": 1,
+    "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+  },
+  "gap-strike": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "CẢNH 3 · STYLE TRỤC THỜI GIAN",
+    "headline": [
+      "HÀNH TRÌNH XÓA BỎ",
+      "KHOẢNG CÁCH THỊ PHẦN"
+    ],
+    "events": [
+      {
+        "date": "QUÝ 3/2025",
+        "title": "SHOPEE BỎ XA",
+        "detail": "Chênh lệch thị phần còn rất lớn",
+        "stat": "14,3%"
+      },
+      {
+        "date": "ĐẦU NĂM 2026",
+        "title": "TĂNG TỐC LIVESTREAM",
+        "detail": "TikTok Shop bứt phá nhờ Content Creator",
+        "stat": "+60%"
+      },
+      {
+        "date": "QUÝ 3/2026",
+        "title": "THẾ CÂN BẰNG MỚI",
+        "detail": "Khoảng cách thu hẹp không đáng kể",
+        "stat": "1,7%",
+        "highlight": true
+      }
+    ],
+    "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+  },
+  "category-grid": {
+    "kind": "kinetic-type",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "CẢNH 4 · STYLE ĐẠI TỰ KINETIC",
+    "headline": [
+      "TIKTOK SHOP THỐNG TRỊ"
+    ],
+    "mode": "slot",
+    "slotLead": "Dẫn đầu Thời trang & Làm đẹp",
+    "slotWords": [
+      "2 / 10 NGÀNH",
+      "4 / 10 NGÀNH",
+      "5 / 10 NGÀNH",
+      "6 / 10 NGÀNH"
+    ],
+    "subtitle": "Shopee giữ ưu thế ở 4/10 ngành Gia dụng, Điện tử & FMCG",
+    "source": "Nguồn: Metric · Top 10 ngành hàng Quý 3/2026"
+  },
+  "sea-ring": {
+    "kind": "globe-network",
+    "kicker": "CẢNH 5 · STYLE ĐỊA CẦU 3D GLOBE",
+    "headline": [
+      "CONTENT COMMERCE ĐÔNG NAM Á",
+      "ĐẠT 49,7 TỶ USD (32% GMV)"
+    ],
+    "fromLonLat": [
+      103.82,
+      1.35
+    ],
+    "toLonLat": [
+      105.85,
+      21.03
+    ],
+    "pins": [
+      {
+        "at": [
+          103.82,
+          1.35
+        ],
+        "label": "Đông Nam Á",
+        "sub": "49,7 tỷ USD (32% GMV)"
+      },
+      {
+        "at": [
+          105.85,
+          21.03
+        ],
+        "label": "Việt Nam",
+        "sub": "TikTok +60% YoY",
+        "haloKm": 360
+      }
+    ],
+    "statBadge": "32% GMV TOÀN ĐÔNG NAM Á"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "ALL-IN-ONE MIX",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Kết hợp Hồ sơ, Biểu đồ, Timeline, Kinetic & Địa cầu 3D",
+    "tag": "MASTER MIX",
+    "badgeText": "MIX"
+  }
+}

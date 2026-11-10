@@ -7,10 +7,11 @@ description: Builds and fixes the visuals of a short in Remotion inside its own 
 
 **Announce:** "Using sk-scene for <id>."
 
-Rules: §5 (`docs/soul/03-visuals.md`) and the files in `docs/visuals/` for each
-type in `visual`, §6 colour and type, §7 safe zones and captions
-(`docs/soul/05-caption.md`), §12 motion (`docs/soul/09-motion.md`), §13 files.
-The § wins over this file.
+Rules: §1c (`docs/soul/01-voice-and-structure.md` — no `fypSuppressedWords` in
+on-frame OCR text or `scene-specs.json`), §5 (`docs/soul/03-visuals.md`) and the
+files in `docs/visuals/` for each type in `visual`, §6 colour and type, §7 safe
+zones and captions (`docs/soul/05-captions.md`), §12 motion (`docs/soul/09-motion.md`),
+§13 files. The § wins over this file.
 
 ## Layout
 
@@ -62,6 +63,7 @@ portrait defaults only. Landscape promos: `docs/promo/README.md`.
    `GlobeReveal` (pull out from a scene to Earth). Rules: `docs/visuals/satellite-map.md`,
    `docs/visuals/globe.md`. Distances on frame come from `distanceKm`, not from a quote.
 4. **Build in the studio:** `bun run dev <id>`.
+   - **For *Cẩm nang Sống Đáng Giá (`NNN-cam-nang-<slug>`)* episodes (§5):** Always generate 3–4 custom 16:9 Editorial Vector Illustrations (`public/img/<id>/*.jpg`, warm cream `#F4EFE2`, terracotta `#D94126`, deep teal `#1E5B53`, bold `#141414` ink outlines, **zero embedded text** inside the image) and wire them into `scene-specs.json` across 3–5 scenes (`illustrationSrc` on `kinetic-type` and `strike-replace`, `chartSrc` on `archive-doc`, `compareImgSrc` on `split-compare`), plus `EditorialPolaroid` (`top = 950`) on `Cover.tsx`. Record the illustration set in `docs/facts/sources.json`.
 5. **Two motion rules (§12):** no shot stands still while the voice is speaking,
    and no shot is empty. On-frame text is a fact the ear cannot catch (a number, a
    name), never a copy of the caption, and at most `onFrameTextMaxSceneShare` of scenes.

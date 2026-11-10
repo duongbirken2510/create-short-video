@@ -30,6 +30,8 @@ export const ProgressRing: React.FC<{
   const v = Math.max(0, Math.min(100, value)) * k;
   const r = (size - stroke) / 2;
   const tone = color ?? palette.accent;
+  const isDark = palette.bg.startsWith("#0") || palette.bg.startsWith("#1");
+  const labelW = Math.max(size, 760);
   return (
     <div style={{position: "absolute", left: x - size / 2, top, width: size, opacity: show, fontFamily: FONT.sans, textAlign: "center"}}>
       <div style={{position: "relative", width: size, height: size}}>
@@ -66,7 +68,22 @@ export const ProgressRing: React.FC<{
           <span style={{fontSize: size * 0.13, marginLeft: 4, color: tone}}>%</span>
         </div>
       </div>
-      {label ? <div style={{marginTop: 26, fontSize: 40, fontWeight: 700, color: palette.text, textShadow: "0 2px 10px rgba(0,0,0,0.7)"}}>{label}</div> : null}
+      {label ? (
+        <div
+          style={{
+            marginTop: 22,
+            width: labelW,
+            marginLeft: (size - labelW) / 2,
+            fontSize: 34,
+            lineHeight: 1.32,
+            fontWeight: 800,
+            color: palette.text,
+            textShadow: isDark ? "0 2px 10px rgba(0,0,0,0.7)" : "none",
+          }}
+        >
+          {label}
+        </div>
+      ) : null}
     </div>
   );
 };

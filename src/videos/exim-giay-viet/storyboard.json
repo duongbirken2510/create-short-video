@@ -1,0 +1,102 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Giày dép Việt Nam vừa vượt Trung Quốc để trở thành nhà cung cấp lớn nhất tại thị trường Hoa Kỳ.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Giày dép Việt Nam vừa vượt Trung Quốc để trở thành nhà cung cấp lớn nhất...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Thế nhưng xuất khẩu giày dép của cả nước lại tăng rất chậm, chuyện nghịch lý này thực chất là thế nào?",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Thế nhưng xuất khẩu giày dép của cả nước lại tăng rất chậm, chuyện nghịc...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Trong ba tháng đầu năm 2026, giày dép Việt Nam chiếm bốn mươi phẩy hai mươi bốn phần trăm thị phần nhập khẩu vào Hoa Kỳ, tăng vọt từ mức ba mươi ba phẩy tám mươi bốn phần trăm.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Trong ba tháng đầu năm 2026, giày dép Việt Nam chiếm bốn mươi phẩy hai m...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Cùng kỳ đó, thị phần của Trung Quốc tại Mỹ rơi mạnh từ ba mươi ba phẩy chín mươi tư phần trăm xuống chỉ còn mười tám phẩy hai mươi bảy phần trăm.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Cùng kỳ đó, thị phần của Trung Quốc tại Mỹ rơi mạnh từ ba mươi ba phẩy c...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Trong khi đó theo Cục Thống kê, mười tháng năm 2026 cả nước xuất khẩu hơn hai mươi phẩy hai mươi tư tỷ USD giày dép, chỉ tăng một phẩy tám phần trăm.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Trong khi đó theo Cục Thống kê, mười tháng năm 2026 cả nước xuất khẩu hơ...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s06",
+      "line": 5,
+      "lineText": "Theo Hiệp hội Da giày, một thị trường tăng nhanh chưa chắc kéo cả ngành tăng nhanh, nên đọc số liệu phải nhìn cả thị trường lẫn cả nước.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Theo Hiệp hội Da giày, một thị trường tăng nhanh chưa chắc kéo cả ngành ...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s07",
+      "line": 6,
+      "lineText": "Theo dõi kênh để mỗi ngày đọc một câu chuyện xuất nhập khẩu bằng số liệu thật.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Theo dõi kênh để mỗi ngày đọc một câu chuyện xuất nhập khẩu bằng số liệu...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

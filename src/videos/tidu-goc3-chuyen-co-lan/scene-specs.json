@@ -1,0 +1,100 @@
+{
+  "hook": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "darkScrim": true,
+    "kicker": "SAI LẦM KHI MUA GIÀY TẶNG BỐ MẸ",
+    "headline": [
+      "VÌ SAO MANG GIÀY ÊM",
+      "ĐÊM VỀ VẪN TÊ BUỐT?"
+    ],
+    "headlineTone": "light",
+    "stamp": "THỦ PHẠM TỪ PHOM MŨI HẸP"
+  },
+  "story-lan": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tidu/blog-5ways.jpg",
+    "kicker": "HỒ SƠ TƯ VẤN THỰC TẾ · TP.HCM",
+    "headline": [
+      "CHÂN SƯNG PHÙ BUỔI CHIỀU",
+      "LỆCH NHAU NỬA SIZE"
+    ],
+    "docTitle": "CÔ LAN · 64 TUỔI · BÌNH THẠNH",
+    "chartSrc": "img/tidu/tidu01-wide-toe.jpg",
+    "quote": "Tiểu đường 4 năm, mang giày vải mềm đi bộ sáng về đầu ngón út vẫn đỏ rát; đo chân lúc 16h30 phát hiện chân phải bè hơn nửa size.",
+    "docSource": "Thực tế đo chân trên giấy A4 tại Giày Tiểu Đường TIDU",
+    "stampText": "LỆCH 0,5 SIZE"
+  },
+  "vs-sneaker": {
+    "kind": "split-compare",
+    "kicker": "ĐỐI CHIẾU CHUẨN Y KHOA IWGDF 2023",
+    "headline": [
+      "GIÀY THỂ THAO THƯỜNG",
+      "VS GIÀY Y KHOA TIDU01"
+    ],
+    "compareImgSrc": "img/tidu/tidu01-wide-toe.jpg",
+    "leftTitle": "GIÀY THỂ THAO THƯỜNG",
+    "leftPoints": [
+      "Mũi thuôn hẹp bó chặt 5 ngón",
+      "Đường may gồ cọ xước không biết đau",
+      "Cổ giày cứng khó xỏ khi sưng phù"
+    ],
+    "rightTitle": "GIÀY Y KHOA TIDU01",
+    "rightPoints": [
+      "Lòng liền mạch giảm 95% cọ xát",
+      "Hộp mũi siêu rộng +30% thoáng ngón",
+      "Quai dán điều chỉnh theo độ sưng"
+    ],
+    "source": "Theo Hướng dẫn Quốc tế về Bàn chân Đái tháo đường (IWGDF 2023)"
+  },
+  "wide-toe-bars": {
+    "kind": "compare-bars",
+    "mediaSrc": "img/tidu/tidu01-main.jpg",
+    "kicker": "GIẢM ÁP LỰC CƠ HỌC (OFFLOADING)",
+    "headline": [
+      "MỞ RỘNG KHÔNG GIAN",
+      "GIẢI PHÓNG DÂY THẦN KINH"
+    ],
+    "bars": [
+      {
+        "label": "Phom mũi giày thường ngoài thị trường",
+        "value": 100
+      },
+      {
+        "label": "Hộp mũi rộng Giày Y Khoa TIDU01",
+        "value": 130
+      }
+    ],
+    "unit": "%",
+    "focus": 1,
+    "source": "Trọng lượng siêu nhẹ ~280g/chiếc · Đế cao su y khoa bám sàn ướt"
+  },
+  "two-size-offer": {
+    "kind": "product-showcase",
+    "kicker": "GIẢI PHÁP MUA ONLINE KHÔNG SỢ CHẬT",
+    "headline": [
+      "THỬ 2 SIZE TẠI NHÀ",
+      "CHỌN 1 ĐÔI VỪA NHẤT"
+    ],
+    "productImgSrc": "img/tidu/tidu01-main.jpg",
+    "productName": "TIDU01K (KEM) & TIDU01D (ĐEN)",
+    "price": "779.000đ",
+    "oldPrice": "1.200.000đ",
+    "features": [
+      "Gửi 2 size liền kề thử tại nhà",
+      "Tặng kèm 01 đôi vớ êm chân",
+      "Miễn phí vận chuyển toàn quốc",
+      "Bảo hành 6 tháng · Đổi 1-1 7 ngày"
+    ],
+    "offerBadge": "ĐỒNG KIỂM & XỎ THỬ TRƯỚC KHI THANH TOÁN",
+    "source": "Website chính thức: giaytieuduong.com · Hỗ trợ đo chân giấy A4"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "GIÀY Y KHOA TIỂU ĐƯỜNG TIDU",
+    "title": "ĐẶT THỬ 2 SIZE TẠI NHÀ",
+    "subtitle": "Món quà hiếu thảo bảo vệ từng bước chân an toàn cho bố mẹ!",
+    "tag": "GIAYTIEUDUONG.COM",
+    "logoSrc": "img/tidu/logo.png"
+  }
+}

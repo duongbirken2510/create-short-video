@@ -16,13 +16,14 @@ const T = loadThresholds();
 const promo = isVoiceless(id);
 const I = (promo ? T.promoLoudnessLUFS : T.loudnessLUFS) as number;
 const TP = (promo ? T.promoTruePeakMaxDb : T.truePeakMaxDb) as number;
+const TPTarget = TP - 0.8;
 const LRA = 11;
 const rate = String(T.audioSampleRate ?? 48000);
 const src = join(outDir(id), `${id}.mp4`);
 const dst = join(outDir(id), `${id}-loud.mp4`);
 if (!existsSync(src)) die(`out/${id}/${id}.mp4 not found. Run \`bun run render ${id}\` first.`);
 
-const pass1 = await run("ffmpeg", ["-hide_banner", "-nostats", "-i", src, "-map", "0:a:0", "-af", `loudnorm=I=${I}:TP=${TP}:LRA=${LRA}:print_format=json`, "-f", "null", "-"], {
+const pass1 = await run("ffmpeg", ["-hide_banner", "-nostats", "-i", src, "-map", "0:a:0", "-af", `loudnorm=I=${I}:TP=${TPTarget}:LRA=${LRA}:print_format=json`, "-f", "null", "-"], {
   timeoutMs: 600_000,
 });
 if (pass1.code !== 0) die(`loudness measurement failed:\n${pass1.stderr.slice(-1500)}`);
@@ -36,13 +37,13 @@ try {
 console.log(`measured ${id}.mp4: I=${m!.input_i} LUFS, TP=${m!.input_tp} dBTP, LRA=${m!.input_lra} LU`);
 
 const filter = [
-  `loudnorm=I=${I}:TP=${TP}:LRA=${LRA}`,
+  `loudnorm=I=${I}:TP=${TPTarget}:LRA=${LRA}`,
   `measured_I=${m!.input_i}:measured_TP=${m!.input_tp}:measured_LRA=${m!.input_lra}`,
   `measured_thresh=${m!.input_thresh}:offset=${m!.target_offset}:linear=true:print_format=summary`,
 ].join(":");
 await must(
   "ffmpeg",
-  ["-hide_banner", "-loglevel", "error", "-y", "-i", src, "-map", "0:v:0", "-c:v", "copy", "-map", "0:a:0", "-af", filter, "-ar", rate, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", dst],
+  ["-hide_banner", "-loglevel", "error", "-y", "-i", src, "-map", "0:v:0", "-c:v", "copy", "-map", "0:a:0", "-af", filter, "-ar", rate, "-ac", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", dst],
   {timeoutMs: 600_000},
 );
 const after = await loudness(dst);

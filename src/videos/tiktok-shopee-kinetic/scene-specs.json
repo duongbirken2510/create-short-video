@@ -1,0 +1,80 @@
+{
+  "hook": {
+    "kind": "kinetic-type",
+    "kicker": "KINETIC TYPOGRAPHY · QUÝ 3",
+    "headline": [
+      "KHOẢNG CÁCH GIỮA",
+      "SHOPEE & TIKTOK SHOP"
+    ],
+    "mode": "slot",
+    "slotLead": "Chênh lệch GMV chỉ còn",
+    "slotWords": [
+      "25.000 TỶ",
+      "18.500 TỶ",
+      "11.200 TỶ",
+      "4.300 TỶ"
+    ],
+    "subtitle": "Hai gã khổng lồ tiến sát vạch cân bằng lịch sử",
+    "source": "Nguồn: YouNet ECI & VnExpress Kinh doanh"
+  },
+  "gmv-bars": {
+    "kind": "kinetic-type",
+    "kicker": "CÚ BỨT TỐC DOANH SỐ QUÝ 3",
+    "headline": [
+      "SHOPEE TĂNG 8%",
+      "CÒN TIKTOK SHOP TĂNG"
+    ],
+    "mode": "slam",
+    "slamWord": "+60%",
+    "subtitle": "Đạt 70.100 tỷ đồng so với 74.400 tỷ đồng của Shopee",
+    "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+  },
+  "gap-strike": {
+    "kind": "strike-replace",
+    "kicker": "ĐẢO CHIỀU THỊ PHẦN TRONG 1 NĂM",
+    "headline": [
+      "KHOẢNG CÁCH CŨ BỊ XÓA SỔ"
+    ],
+    "from": "CHÊNH 14,3%",
+    "to": "CHỈ CÒN 1,7%",
+    "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+  },
+  "category-grid": {
+    "kind": "kinetic-type",
+    "kicker": "10 NGÀNH HÀNG DOANH SỐ CAO NHẤT",
+    "headline": [
+      "TIKTOK SHOP CHIẾM LĨNH"
+    ],
+    "mode": "slot",
+    "slotLead": "Áp đảo thời trang & làm đẹp",
+    "slotWords": [
+      "2 / 10 NGÀNH",
+      "4 / 10 NGÀNH",
+      "5 / 10 NGÀNH",
+      "6 / 10 NGÀNH"
+    ],
+    "subtitle": "Shopee giữ ưu thế ở 4 ngành điện tử, gia dụng & FMCG",
+    "source": "Nguồn: Metric · Phân tích Top 10 ngành hàng Q3/2026"
+  },
+  "sea-ring": {
+    "kind": "kinetic-type",
+    "kicker": "THƯƠNG MẠI NỘI DUNG ĐÔNG NAM Á",
+    "headline": [
+      "QUY MÔ CONTENT COMMERCE",
+      "CÁN MỐC KỶ LỤC"
+    ],
+    "mode": "odometer",
+    "odometerFrom": 12,
+    "odometerTo": 50,
+    "subtitle": "49,7 tỷ USD — Chiếm 32% tổng GMV toàn khu vực Đông Nam Á",
+    "source": "Nguồn: Momentum Works (Singapore)"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "KINETIC NEWS",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Con số biết nói & đại tự chuyển động trực quan mỗi ngày",
+    "tag": "TYPOGRAPHY",
+    "badgeText": "TYPE"
+  }
+}

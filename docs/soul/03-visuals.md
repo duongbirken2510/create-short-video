@@ -43,6 +43,16 @@ topic is not buildable yet; do not write the script first.
 
 ### The thing being said must be on screen
 
+- **Editorial Vector Illustrations for *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)* [default]:**
+  Every episode in the series (`NNN-cam-nang-<slug>`) must generate and wire **3–4 custom
+  16:9 Editorial Vector Illustrations** (`public/img/<NNN-id>/*.jpg`, flat vector Vox /
+  New York Times / Kurzgesagt print aesthetic on warm cream `#F4EFE2`/`#EAE3D2`, terracotta
+  `#D94126`, deep teal `#1E5B53`, bold `#141414` ink outlines, **zero embedded text** inside
+  the image) across **3–5 scenes**:
+  - `kinetic-type` (`hook`) and `strike-replace` (`payoff`): pass `illustrationSrc: "img/<NNN-id>/<file>.jpg"`
+  - `archive-doc`: pass `chartSrc: "img/<NNN-id>/<file>.jpg"` (rendered `objectFit: "contain"` inside a `295 px` framed plate)
+  - `split-compare`: pass `compareImgSrc: "img/<NNN-id>/<file>.jpg"` (rendered `objectFit: "contain"` in a `265 px` top comparison banner)
+  Record the illustration pack in `docs/facts/sources.json` as a first-party original asset.
 - **Graphics are drawn ONTO the subject, not floated as cards.** Lines, arrows with
   measurements, a red X at the exact spot, a filled region, a dot with a real name.
   A stats card floating mid-screen is a different mood and proves nothing.

@@ -1,0 +1,88 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Cứ đặt lưng xuống giường lúc 10h đêm là hai bàn chân bố mẹ lại tê rần như kiến bò, đây là 5 bước an toàn giúp ông bà êm chân ngủ trọn giấc.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Cứ đặt lưng xuống giường lúc 10h đêm là hai bàn chân bố mẹ lại tê rần nh...",
+      "text": null,
+      "visual": "timeline",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Trước khi ngủ, hãy rửa chân dưới 5 phút bằng nước ấm dưới 37°C, tập xoay cổ chân 30 nhịp rồi mang một đôi vớ bông trắng cổ rộng.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Trước khi ngủ, hãy rửa chân dưới 5 phút bằng nước ấm dưới 37°C, tập xoay...",
+      "text": null,
+      "visual": "timeline",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Thứ tư, người uống thuốc hạ đường huyết lâu năm rất dễ thiếu hụt vitamin nhóm B, nên bổ sung cá biển, trứng gà và rau xanh đậm để nuôi dưỡng bao thần kinh.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Thứ tư, người uống thuốc hạ đường huyết lâu năm rất dễ thiếu hụt vitamin...",
+      "text": null,
+      "visual": "timeline",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Quan trọng nhất là bước thứ năm, giải phóng chèn ép suốt ban ngày bằng giày y khoa lòng liền mạch để đầu dây thần kinh không bị kích thích bùng phát về đêm.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Quan trọng nhất là bước thứ năm, giải phóng chèn ép suốt ban ngày bằng g...",
+      "text": null,
+      "visual": "timeline",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Mỗi tối anh chị nhớ soi đèn kiểm tra lòng bàn chân bố mẹ, nếu thấy vết hằn đỏ sâu hoặc nốt chai dày thì phải đổi ngay đôi giày đang chật mũi.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Mỗi tối anh chị nhớ soi đèn kiểm tra lòng bàn chân bố mẹ, nếu thấy vết h...",
+      "text": null,
+      "visual": "timeline",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s06",
+      "line": 5,
+      "lineText": "Hãy lưu lại 5 bước chăm sóc chuẩn Bộ Y tế này và theo dõi kênh để bảo vệ đôi chân khỏe mạnh cho bố mẹ mỗi ngày.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Hãy lưu lại 5 bước chăm sóc chuẩn Bộ Y tế này và theo dõi kênh để bảo vệ...",
+      "text": null,
+      "visual": "timeline",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

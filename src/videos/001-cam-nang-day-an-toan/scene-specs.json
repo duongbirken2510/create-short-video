@@ -1,0 +1,104 @@
+{
+  "hook": {
+    "kind": "kinetic-type",
+    "kicker": "NGỘ NHẬN ĐẮT GIÁ · HÀNG GHẾ SAU",
+    "headline": [
+      "KHÔNG QUA KHỎI Ở GHẾ SAU",
+      "DO BỎ QUA DÂY AN TOÀN"
+    ],
+    "mode": "slam",
+    "slamWord": "60%",
+    "subtitle": "Trong nhóm xác định được tình trạng dây · Ghế trước cũng chiếm 50%",
+    "source": "Nguồn: Báo cáo dữ liệu an toàn NHTSA (Hoa Kỳ, 2022)"
+  },
+  "impact-bars": {
+    "kind": "compare-bars",
+    "kicker": "HIỆU QUẢ BẢO VỆ THỰC CHỨNG",
+    "headline": [
+      "MỨC GIẢM RỦI RO",
+      "NGUY HIỂM TÍNH MẠNG"
+    ],
+    "bars": [
+      {
+        "label": "Ghế trước xe con (NHTSA)",
+        "value": 45,
+        "color": "#1E7A4C"
+      },
+      {
+        "label": "Mức giảm tối đa (WHO)",
+        "value": 50,
+        "color": "#141414"
+      },
+      {
+        "label": "Xe bán tải nhẹ (NHTSA)",
+        "value": 60,
+        "color": "#D94126"
+      }
+    ],
+    "unit": "%",
+    "focus": 2,
+    "source": "Ước tính từ CSDL va chạm NHTSA (Kahane 2015) & WHO · Không phải RCT"
+  },
+  "vietnam-scale": {
+    "kind": "vertical-timeline",
+    "kicker": "AN TOÀN GIAO THÔNG VIỆT NAM · 2025",
+    "headline": [
+      "THỐNG KÊ BỘ CÔNG AN",
+      "& CÁCH TÍNH CỦA WHO"
+    ],
+    "events": [
+      {
+        "date": "SỐ VỤ CẢ NƯỚC",
+        "title": "VA CHẠM GIAO THÔNG",
+        "detail": "Giảm 6,03% so với năm 2024 (sơ bộ Bộ Công an)",
+        "stat": "18.615"
+      },
+      {
+        "date": "HẬU QUẢ ĐÁNG TIẾC",
+        "title": "CA KHÔNG QUA KHỎI",
+        "detail": "Giai đoạn 15/12/2024 đến 14/12/2025",
+        "stat": "10.527",
+        "highlight": true
+      },
+      {
+        "date": "ĐỐI CHIẾU QUỐC TẾ",
+        "title": "ƯỚC TÍNH WHO & WB",
+        "detail": "Tính cả ca nặng trong 30 ngày & ngoài báo cáo",
+        "stat": "GẤP ~3×"
+      }
+    ],
+    "source": "Nguồn: Số liệu sơ bộ Bộ Công an & Ghi chú phương pháp WHO/WB"
+  },
+  "law-archive": {
+    "kind": "archive-doc",
+    "kicker": "QUY ĐỊNH PHÁP LUẬT VIỆT NAM",
+    "headline": [
+      "GHẾ SAU CÓ DÂY MÀ BỎ QUA",
+      "VẪN BỊ XỬ PHẠT HÀNH CHÍNH"
+    ],
+    "docTitle": "LUẬT TTATGT 2024 · KHOẢN 2 ĐIỀU 10",
+    "quote": "Người lái xe và người được chở trên xe ô tô phải thắt dây đai an toàn tại những chỗ có trang bị dây đai an toàn khi tham gia giao thông đường bộ.",
+    "docSource": "Mức phạt: 800.000đ – 1.000.000đ · Nghị định 168/2024/NĐ-CP",
+    "stampText": "800K – 1 TRIỆU"
+  },
+  "payoff": {
+    "kind": "strike-replace",
+    "kicker": "BÀI TOÁN ROI · SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "GIẢM 45–60% RỦI RO",
+      "NGUY HIỂM TÍNH MẠNG"
+    ],
+    "from": "BỎ DÂY GHẾ SAU",
+    "to": "2 GIÂY · 0 ĐỒNG",
+    "source": "Mục #1 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn/cam-nang)"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "logoSrc": "img/brand/duong-birken-logo.jpg",
+    "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+    "title": "THEO DÕI @DUONGBIRKEN",
+    "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+    "tag": "#HOWTOLIVEBETTER · MỤC #01 / 785",
+    "badgeText": "ROI"
+  }
+}

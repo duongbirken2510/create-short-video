@@ -1,0 +1,100 @@
+{
+  "id": "tiktok-shopee-editorial",
+  "flow": "L",
+  "visual": [
+    "news-photo",
+    "archive-plate"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "public/voices/exim-ref.wav",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "Shopee": "Sóp pi",
+    "TikTok": "Tích Tốc",
+    "YouNet": "Diu Nét",
+    "Metric": "Mê trích"
+  },
+  "spelling": {
+    "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+    "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+    "bốn phẩy ba nghìn tỷ": "4.300 tỷ",
+    "sáu mươi phần trăm": "60%",
+    "tám phần trăm": "8%",
+    "mười bốn phẩy ba phần trăm": "14,3%",
+    "một phẩy bảy phần trăm": "1,7%",
+    "sáu trên mười": "6/10",
+    "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Ngôi vương thương mại điện tử của Shopee đang bị TikTok Shop phả hơi nóng sát gáy khi khoảng cách thị phần giờ chỉ còn một phẩy bảy phần trăm.",
+          "fact": "f-0010"
+        }
+      ]
+    },
+    {
+      "id": "gmv-gap",
+      "lines": [
+        {
+          "text": "Theo báo cáo mới nhất từ YouNet, doanh số quý ba của Shopee đạt bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm.",
+          "fact": "f-0009"
+        },
+        {
+          "text": "Trong khi đó, TikTok Shop bứt tốc tới sáu mươi phần trăm, cán mốc bảy mươi phẩy một nghìn tỷ và thu hẹp khoảng cách xuống chỉ còn bốn phẩy ba nghìn tỷ đồng.",
+          "fact": "f-0009"
+        }
+      ]
+    },
+    {
+      "id": "share-shrink",
+      "lines": [
+        {
+          "text": "Dữ liệu từ Metric cho thấy chênh lệch thị phần giữa hai sàn đã rơi thẳng đứng từ mười bốn phẩy ba phần trăm năm ngoái xuống chỉ còn một phẩy bảy phần trăm.",
+          "fact": "f-0010"
+        }
+      ]
+    },
+    {
+      "id": "category-battle",
+      "lines": [
+        {
+          "text": "Nhờ đâu TikTok Shop tăng tốc nhanh đến vậy? Nền tảng này đã thâu tóm sáu trên mười ngành hàng có doanh số lớn nhất, đặc biệt là thời trang và làm đẹp.",
+          "fact": "f-0011"
+        },
+        {
+          "text": "Ngược lại, Shopee vẫn giữ pháo đài ở bốn ngành hàng giá trị cao như điện thoại, điện gia dụng và nhóm hàng tiêu dùng nhanh.",
+          "fact": "f-0011"
+        }
+      ]
+    },
+    {
+      "id": "content-commerce",
+      "lines": [
+        {
+          "text": "Động lực cốt lõi nằm ở xu hướng thương mại nội dung, nơi người dùng lướt xem video rồi nảy sinh nhu cầu mua sắm, hiện đã đạt bốn mươi chín phẩy bảy tỷ đô tại Đông Nam Á.",
+          "fact": "f-0012"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Theo dõi kênh để cập nhật những phân tích dữ liệu thị trường và thương mại điện tử mới nhất mỗi ngày.",
+          "fact": "f-0012"
+        }
+      ]
+    }
+  ]
+}

@@ -1,36 +1,36 @@
 import React from "react";
 import {AbsoluteFill} from "remotion";
-import {Backdrop} from "../../shared/frame/Backdrop";
-import {COVER_BAND, PANEL_LEFT, PANEL_MAX_W} from "../../shared/frame/SafeZones";
+import {EditorialKicker, EditorialPaperBackdrop, EditorialRibbonStamp} from "../../shared/editorial/EditorialNews";
+import {COVER_BAND} from "../../shared/frame/SafeZones";
 import {SafeCheck} from "../../shared/frame/SafeCheck";
-import {DEFAULT_PALETTE, FONT} from "../../shared/theme";
+import {EDITORIAL_PALETTE, FONT} from "../../shared/theme";
 
 /**
- * The cover is its own composition, not a frame of the cut (§10). Keep text
- * inside COVER_BAND (the 1:1.29 grid crop), one big number, about three words,
- * no spoiler, no logo. Check it at 200 px wide (sk-handoff).
+ * Editorial News Cover (§10): sits inside COVER_BAND (y 263–1657), bold condensed
+ * headline + big terracotta number + tilted stamp.
  */
-const p = DEFAULT_PALETTE;
+const p = EDITORIAL_PALETTE;
 
 export const Cover: React.FC<{safe: boolean}> = ({safe}) => (
   <SafeCheck safe={safe} cover>
     <AbsoluteFill>
-      <Backdrop palette={p} />
+      <EditorialPaperBackdrop palette={p} />
+      <EditorialKicker text="TIN TỨC THỊ TRƯỜNG" left={84} top={COVER_BAND.top + 120} />
       <div
         style={{
           position: "absolute",
-          left: PANEL_LEFT,
-          width: PANEL_MAX_W,
-          top: COVER_BAND.top + 260,
-          textAlign: "center",
-          fontFamily: FONT.sans,
+          left: 84,
+          width: 912,
+          top: COVER_BAND.top + 210,
+          fontFamily: FONT.display,
           color: p.text,
+          textTransform: "uppercase",
         }}
       >
-        <div style={{fontSize: 44, fontWeight: 800, letterSpacing: 4, color: p.accentSoft}}>TOPIC KICKER</div>
-        <div style={{fontSize: 360, fontWeight: 900, lineHeight: 1, color: p.warn}}>00</div>
-        <div style={{fontSize: 96, fontWeight: 900}}>Not X</div>
+        <div style={{fontSize: 108, fontWeight: 700, lineHeight: 1.05}}>TIÊU ĐỀ TIN TỨC</div>
+        <div style={{fontSize: 190, fontWeight: 700, lineHeight: 1, color: p.warn, marginTop: 20}}>40,24%</div>
       </div>
+      <EditorialRibbonStamp text="SỐ LIỆU MỚI NHẤT" left={84} top={COVER_BAND.top + 680} />
     </AbsoluteFill>
   </SafeCheck>
 );

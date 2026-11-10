@@ -1,24 +1,25 @@
 {
-  "name": "shorts-kit",
+  "name": "create-short-video",
   "version": "2.0.0",
   "private": true,
-  "description": "Make narrated vertical shorts with a coding agent and Remotion.",
+  "description": "Industrial AI & Remotion pipeline for narrated vertical shorts (TikTok, YouTube Shorts, Reels), Editorial Data News, and HowToLiveBetter series.",
   "license": "MIT",
   "author": {
-    "name": "howznguyen",
-    "url": "https://howznguyen.dev"
+    "name": "Duong Birken",
+    "url": "https://duongbirken.deta.vn"
   },
-  "homepage": "https://github.com/howznguyen/shorts-kit#readme",
+  "homepage": "https://github.com/duongbirken2510/create-short-video#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/howznguyen/shorts-kit.git"
+    "url": "git+https://github.com/duongbirken2510/create-short-video.git"
   },
   "bugs": {
-    "url": "https://github.com/howznguyen/shorts-kit/issues"
+    "url": "https://github.com/duongbirken2510/create-short-video/issues"
   },
   "type": "module",
   "scripts": {
     "new": "bun scripts/new.ts",
+    "news-batch": "bun scripts/news-batch.ts",
     "dev": "bun scripts/remotion.ts dev",
     "storyboard": "bun scripts/storyboard.ts",
     "tts": "bun scripts/tts.ts",

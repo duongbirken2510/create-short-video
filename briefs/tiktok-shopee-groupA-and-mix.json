@@ -1,0 +1,1128 @@
+[
+  {
+    "id": "tiktok-shopee-globe",
+    "title": "Bản đồ Quả Địa Cầu 3D: Cuộc đua Shopee vs TikTok Shop Đông Nam Á (Style Globe 3D)",
+    "theme": "dark",
+    "flow": "D",
+    "visual": ["globe"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Shopee": "Sóp pi",
+      "TikTok": "Tích Tốc"
+    },
+    "spelling": {
+      "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+      "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+      "sáu mươi phần trăm": "60%",
+      "tám phần trăm": "8%",
+      "mười bốn phẩy ba phần trăm": "14,3%",
+      "một phẩy bảy phần trăm": "1,7%",
+      "sáu trên mười": "6/10",
+      "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+      "ba mươi hai phần trăm": "32%"
+    },
+    "source": {
+      "id": "s-0009",
+      "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+      "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+      "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+      "licence": "Public statistical data / fair news reporting; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0009",
+        "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+        "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)"
+      },
+      {
+        "id": "f-0010",
+        "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+        "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%"
+      },
+      {
+        "id": "f-0011",
+        "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+        "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất"
+      },
+      {
+        "id": "f-0012",
+        "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+        "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)"
+      }
+    ],
+    "cover": {
+      "kicker": "STYLE GLOBE 3D · ĐÔNG NAM Á",
+      "headline": ["BẢN ĐỒ ĐỊA CẦU 3D", "SHOPEE VS TIKTOK SHOP"],
+      "stat": "49,7 TỶ $",
+      "stamp": "THỊ TRƯỜNG ĐÔNG NAM Á",
+      "mediaSrc": "img/tiktok-shopee/content-commerce.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "STYLE GLOBE 3D · TOÀN CẢNH",
+          "headline": ["CUỘC ĐUA SONG MÃ", "SHOPEE VS TIKTOK SHOP"],
+          "fromLonLat": [103.82, 1.35],
+          "toLonLat": [105.85, 21.03],
+          "pins": [
+            {"at": [103.82, 1.35], "label": "Singapore", "sub": "Trụ sở Shopee"},
+            {"at": [105.85, 21.03], "label": "Việt Nam", "sub": "Tâm điểm TMĐT", "haloKm": 350}
+          ],
+          "statBadge": "CHÊNH LỆCH CHỈ 4.300 TỶ"
+        }
+      },
+      {
+        "id": "gmv-bars",
+        "lines": [
+          {
+            "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "QUY MÔ GMV VIỆT NAM · QUÝ 3",
+          "headline": ["SHOPEE 74.400 TỶ", "TIKTOK SHOP 70.100 TỶ"],
+          "fromLonLat": [103.82, 1.35],
+          "toLonLat": [105.85, 21.03],
+          "pins": [
+            {"at": [103.82, 1.35], "label": "Shopee Q3", "sub": "74.400 tỷ (+8%)"},
+            {"at": [105.85, 21.03], "label": "TikTok Shop Q3", "sub": "70.100 tỷ (+60%)", "haloKm": 350}
+          ],
+          "statBadge": "TIKTOK BỨT TỐC +60%"
+        }
+      },
+      {
+        "id": "gap-strike",
+        "lines": [
+          {
+            "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+            "fact": "f-0010"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "THU HẸP KHOẢNG CÁCH THỊ PHẦN",
+          "headline": ["TỪ 14,3% RƠI XUỐNG", "CHỈ CÒN 1,7%"],
+          "fromLonLat": [121.47, 31.23],
+          "toLonLat": [105.85, 21.03],
+          "pins": [
+            {"at": [121.47, 31.23], "label": "Q3/2025", "sub": "Chênh 14,3%"},
+            {"at": [105.85, 21.03], "label": "Q3/2026", "sub": "Chỉ còn 1,7%", "haloKm": 320}
+          ],
+          "statBadge": "THẾ CÂN BẰNG MỚI"
+        }
+      },
+      {
+        "id": "category-grid",
+        "lines": [
+          {
+            "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+            "fact": "f-0011"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "10 NGÀNH HÀNG DOANH SỐ LỚN NHẤT",
+          "headline": ["TIKTOK THẮNG 6/10 NGÀNH", "SHOPEE GIỮ 4/10 NGÀNH"],
+          "fromLonLat": [105.85, 21.03],
+          "toLonLat": [103.82, 1.35],
+          "pins": [
+            {"at": [105.85, 21.03], "label": "TikTok 6/10", "sub": "Thời trang · Làm đẹp", "haloKm": 340},
+            {"at": [103.82, 1.35], "label": "Shopee 4/10", "sub": "Gia dụng · Điện tử"}
+          ],
+          "statBadge": "THỜI TRANG & LÀM ĐẸP LÊN NGÔI"
+        }
+      },
+      {
+        "id": "sea-ring",
+        "lines": [
+          {
+            "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "THƯƠNG MẠI NỘI DUNG ĐÔNG NAM Á",
+          "headline": ["ĐẠT 49,7 TỶ USD", "CHIẾM 32% TỔNG GMV"],
+          "fromLonLat": [103.82, 1.35],
+          "toLonLat": [105.85, 21.03],
+          "pins": [
+            {"at": [103.82, 1.35], "label": "Đông Nam Á", "sub": "49,7 tỷ USD (32% GMV)"},
+            {"at": [105.85, 21.03], "label": "Việt Nam", "sub": "TikTok +60% YoY", "haloKm": 380}
+          ],
+          "statBadge": "32% GMV ĐÔNG NAM Á"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "GLOBE INSIGHTS",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Khám phá bản đồ thương mại & kinh tế thế giới mỗi ngày",
+          "tag": "GLOBE 3D",
+          "badgeText": "MAP"
+        }
+      }
+    ],
+    "caption": "Bản đồ Địa cầu 3D: Toàn cảnh cuộc đua Shopee vs TikTok Shop tại Việt Nam & Đông Nam Á!",
+    "hashtags": ["#tiktokshop", "#shopee", "#globe3d", "#thuongmaidientu", "#kinhdoanh"]
+  },
+  {
+    "id": "tiktok-shopee-map",
+    "title": "Bản đồ Địa lý & Tuyến TMĐT Việt Nam: Shopee vs TikTok Shop (Style Satellite Map)",
+    "theme": "dark",
+    "flow": "D",
+    "visual": ["satellite-map"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Shopee": "Sóp pi",
+      "TikTok": "Tích Tốc"
+    },
+    "spelling": {
+      "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+      "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+      "sáu mươi phần trăm": "60%",
+      "tám phần trăm": "8%",
+      "mười bốn phẩy ba phần trăm": "14,3%",
+      "một phẩy bảy phần trăm": "1,7%",
+      "sáu trên mười": "6/10",
+      "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+      "ba mươi hai phần trăm": "32%"
+    },
+    "source": {
+      "id": "s-0009",
+      "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+      "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+      "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+      "licence": "Public statistical data / fair news reporting; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0009",
+        "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+        "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)"
+      },
+      {
+        "id": "f-0010",
+        "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+        "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%"
+      },
+      {
+        "id": "f-0011",
+        "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+        "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất"
+      },
+      {
+        "id": "f-0012",
+        "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+        "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)"
+      }
+    ],
+    "cover": {
+      "kicker": "STYLE BẢN ĐỒ ĐỊA LÝ · Q3/2026",
+      "headline": ["BẢN ĐỒ THỊ PHẦN", "SHOPEE VS TIKTOK SHOP"],
+      "stat": "1,7%",
+      "stamp": "TUYẾN THƯƠNG MẠI VIỆT NAM",
+      "mediaSrc": "img/tiktok-shopee/gmv-race.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vietnam-map",
+          "kicker": "BẢN ĐỒ TMĐT VIỆT NAM · QUÝ 3",
+          "headline": ["CUỘC ĐUA SONG MÃ", "SHOPEE VS TIKTOK SHOP"],
+          "routeCities": ["Hà Nội", "Huế", "Đà Nẵng", "TP. Hồ Chí Minh"],
+          "pins": [
+            {"city": "Hà Nội", "label": "Hà Nội", "sub": "Tâm điểm phía Bắc", "side": "left"},
+            {"city": "TP. Hồ Chí Minh", "label": "TP.HCM", "sub": "Tâm điểm phía Nam", "side": "left"}
+          ],
+          "statBadge": "CHÊNH LỆCH CHỈ 4.300 TỶ",
+          "source": "Nguồn: YouNet ECI & Metric · Bản đồ Natural Earth"
+        }
+      },
+      {
+        "id": "gmv-bars",
+        "lines": [
+          {
+            "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vietnam-map",
+          "kicker": "DOANH SỐ GMV TOÀN QUỐC",
+          "headline": ["SHOPEE: 74.400 TỶ (+8%)", "TIKTOK: 70.100 TỶ (+60%)"],
+          "routeCities": ["Hà Nội", "Vinh", "Đà Nẵng", "Nha Trang", "TP. Hồ Chí Minh"],
+          "pins": [
+            {"city": "Hà Nội", "label": "Shopee", "sub": "74.400 tỷ (+8%)", "side": "left"},
+            {"city": "Đà Nẵng", "label": "Đà Nẵng", "sub": "Trung tâm miền Trung", "side": "right"},
+            {"city": "TP. Hồ Chí Minh", "label": "TikTok Shop", "sub": "70.100 tỷ (+60%)", "side": "left"}
+          ],
+          "statBadge": "TIKTOK TĂNG TRƯỞNG +60%",
+          "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+        }
+      },
+      {
+        "id": "gap-strike",
+        "lines": [
+          {
+            "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+            "fact": "f-0010"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vietnam-map",
+          "kicker": "CHÊNH LỆCH THỊ PHẦN HAI SÀN",
+          "headline": ["TỪ 14,3% THU HẸP", "XUỐNG CHỈ CÒN 1,7%"],
+          "routeCities": ["Hà Nội", "TP. Hồ Chí Minh", "Cần Thơ"],
+          "pins": [
+            {"city": "Hà Nội", "label": "Q3/2025", "sub": "Chênh lệch 14,3%", "side": "left"},
+            {"city": "TP. Hồ Chí Minh", "label": "Q3/2026", "sub": "Chỉ còn 1,7%", "side": "left"}
+          ],
+          "statBadge": "THẾ CÂN BẰNG MỚI",
+          "source": "Nguồn: Metric · Phân tích thị phần Q3/2026"
+        }
+      },
+      {
+        "id": "category-grid",
+        "lines": [
+          {
+            "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+            "fact": "f-0011"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vietnam-map",
+          "kicker": "PHÂN BỔ 10 NGÀNH HÀNG TOP ĐẦU",
+          "headline": ["TIKTOK THẮNG 6/10 NGÀNH", "SHOPEE GIỮ 4/10 NGÀNH"],
+          "routeCities": ["Hà Nội", "Đà Nẵng", "TP. Hồ Chí Minh"],
+          "pins": [
+            {"city": "Hà Nội", "label": "TikTok 6/10", "sub": "Thời trang · Làm đẹp", "side": "left"},
+            {"city": "TP. Hồ Chí Minh", "label": "Shopee 4/10", "sub": "Gia dụng · Điện tử", "side": "left"}
+          ],
+          "statBadge": "6/10 NGÀNH DOANH SỐ LỚN NHẤT",
+          "source": "Nguồn: Metric · Top 10 ngành hàng Q3/2026"
+        }
+      },
+      {
+        "id": "sea-ring",
+        "lines": [
+          {
+            "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vietnam-map",
+          "kicker": "LAN TỎA TOÀN ĐÔNG NAM Á",
+          "headline": ["CONTENT COMMERCE", "ĐẠT 49,7 TỶ USD (32%)"],
+          "routeCities": ["Hà Nội", "Đà Nẵng", "TP. Hồ Chí Minh", "Cần Thơ"],
+          "highlightNeighbours": ["LAO", "KHM"],
+          "pins": [
+            {"city": "TP. Hồ Chí Minh", "label": "49,7 tỷ USD", "sub": "32% GMV Đông Nam Á", "side": "left"},
+            {"city": "Cần Thơ", "label": "Mekong Hub", "sub": "Thương mại khám phá", "side": "bottom"}
+          ],
+          "statBadge": "CHIẾM 32% GMV KHU VỰC",
+          "source": "Nguồn: Momentum Works (Singapore)"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "MAP INSIGHTS",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Giải mã thị trường trên bản đồ địa lý & dữ liệu trực quan",
+          "tag": "GEO NEWS",
+          "badgeText": "GEO"
+        }
+      }
+    ],
+    "caption": "Bản đồ Địa lý TMĐT: Hành trình TikTok Shop thu hẹp khoảng cách với Shopee xuống 1,7%!",
+    "hashtags": ["#tiktokshop", "#shopee", "#bandodiali", "#thuongmaidientu", "#kinhdoanh"]
+  },
+  {
+    "id": "tiktok-shopee-timeline",
+    "title": "Trục Thời Gian Dọc: Cuộc rượt đuổi Shopee vs TikTok Shop (Style Vertical Timeline)",
+    "theme": "editorial",
+    "flow": "D",
+    "visual": ["timeline"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Shopee": "Sóp pi",
+      "TikTok": "Tích Tốc"
+    },
+    "spelling": {
+      "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+      "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+      "sáu mươi phần trăm": "60%",
+      "tám phần trăm": "8%",
+      "mười bốn phẩy ba phần trăm": "14,3%",
+      "một phẩy bảy phần trăm": "1,7%",
+      "sáu trên mười": "6/10",
+      "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+      "ba mươi hai phần trăm": "32%"
+    },
+    "source": {
+      "id": "s-0009",
+      "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+      "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+      "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+      "licence": "Public statistical data / fair news reporting; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0009",
+        "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+        "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)"
+      },
+      {
+        "id": "f-0010",
+        "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+        "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%"
+      },
+      {
+        "id": "f-0011",
+        "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+        "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất"
+      },
+      {
+        "id": "f-0012",
+        "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+        "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)"
+      }
+    ],
+    "cover": {
+      "kicker": "STYLE TRỤC THỜI GIAN · Q3/2026",
+      "headline": ["DIỄN BIẾN CUỘC ĐUA", "SHOPEE VS TIKTOK SHOP"],
+      "stat": "2025→2026",
+      "stamp": "TỪ 14,3% XUỐNG 1,7%",
+      "mediaSrc": "img/tiktok-shopee/hero-duel.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+          "kicker": "TRỤC THỜI GIAN THỊ PHẦN",
+          "headline": ["HÀNH TRÌNH ÁP SÁT", "NGÔI VƯƠNG CỦA SHOPEE"],
+          "events": [
+            {"date": "QUÝ 3/2025", "title": "SHOPEE BỎ XA", "detail": "Chênh lệch thị phần 2 sàn còn rất lớn", "stat": "14,3%"},
+            {"date": "9 THÁNG 2026", "title": "BÁM ĐUỔI SÁT NÚT", "detail": "Shopee vẫn giữ vị trí số 1 đa ngành", "stat": "TOP 1"},
+            {"date": "QUÝ 3/2026", "title": "THẾ CÂN BẰNG", "detail": "Khoảng cách thu hẹp không đáng kể", "stat": "1,7%", "highlight": true}
+          ],
+          "source": "Nguồn: Dữ liệu lịch sử YouNet ECI & Metric"
+        }
+      },
+      {
+        "id": "gmv-bars",
+        "lines": [
+          {
+            "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+          "kicker": "DIỄN BIẾN DOANH SỐ QUÝ 3/2026",
+          "headline": ["TỐC ĐỘ TĂNG TRƯỞNG", "8% SO VỚI 60%"],
+          "events": [
+            {"date": "SHOPEE Q3", "title": "TĂNG ỔN ĐỊNH +8%", "detail": "Duy trì ngôi đầu bán lẻ đa ngành", "stat": "74.400 TỶ"},
+            {"date": "TIKTOK SHOP Q3", "title": "BỨT TỐC +60%", "detail": "Tăng trưởng gấp 7,5 lần tốc độ Shopee", "stat": "70.100 TỶ", "highlight": true},
+            {"date": "CHÊNH LỆCH", "title": "THU HẸP KỶ LỤC", "detail": "Khoảng cách GMV giữa 2 sàn", "stat": "4.300 TỶ"}
+          ],
+          "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+        }
+      },
+      {
+        "id": "gap-strike",
+        "lines": [
+          {
+            "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+            "fact": "f-0010"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+          "kicker": "CÚ RƠI CHÊNH LỆCH THỊ PHẦN",
+          "headline": ["12 THÁNG XÓA BỎ", "KHOẢNG CÁCH HAI SÀN"],
+          "events": [
+            {"date": "Q3/2025", "title": "KHOẢNG CÁCH CŨ", "detail": "Shopee dẫn trước bỏ xa TikTok Shop", "stat": "14,3%"},
+            {"date": "Q1-Q2/2026", "title": "TĂNG TỐC VIDEO", "detail": "Livestream & Creator thúc đẩy đơn hàng", "stat": "THU HẸP"},
+            {"date": "Q3/2026", "title": "CÂN BẰNG QUY MÔ", "detail": "Mức chênh lệch xem như không đáng kể", "stat": "1,7%", "highlight": true}
+          ],
+          "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+        }
+      },
+      {
+        "id": "category-grid",
+        "lines": [
+          {
+            "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+            "fact": "f-0011"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+          "kicker": "PHÂN CHIA 10 NGÀNH HÀNG LỚN NHẤT",
+          "headline": ["BẢN ĐỒ LỢI THẾ", "THEO NHÓM NGÀNH"],
+          "events": [
+            {"date": "TIKTOK SHOP", "title": "THỜI TRANG & LÀM ĐẸP", "detail": "Thống trị 6/10 ngành doanh số cao nhất", "stat": "6/10 NGÀNH", "highlight": true},
+            {"date": "SHOPEE", "title": "GIA DỤNG & ĐIỆN TỬ", "detail": "Giữ vững 4/10 ngành giá trị cao", "stat": "4/10 NGÀNH"},
+            {"date": "NHÓM FMCG", "title": "HÀNG TIÊU DÙNG NHANH", "detail": "Shopee 15.900 tỷ vs TikTok 12.500 tỷ", "stat": "15.900 TỶ"}
+          ],
+          "source": "Nguồn: Metric & YouNet ECI · Quý 3/2026"
+        }
+      },
+      {
+        "id": "sea-ring",
+        "lines": [
+          {
+            "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tiktok-shopee/content-commerce.png",
+          "kicker": "XU HƯỚNG ĐÔNG NAM Á 2025-2027",
+          "headline": ["THƯƠNG MẠI NỘI DUNG", "TRỞ THÀNH TRỤ CỘT"],
+          "events": [
+            {"date": "TRƯỚC ĐÂY", "title": "THƯƠNG MẠI TÌM KIẾM", "detail": "Có sẵn nhu cầu mới lên sàn gõ tìm mua", "stat": "SEARCH"},
+            {"date": "HIỆN TẠI", "title": "THƯƠNG MẠI KHÁM PHÁ", "detail": "Lướt xem video/livestream phát sinh đơn", "stat": "49,7 TỶ $", "highlight": true},
+            {"date": "TỶ TRỌNG", "title": "TOÀN ĐÔNG NAM Á", "detail": "Chiếm gần 1/3 tổng GMV các sàn", "stat": "32% GMV"}
+          ],
+          "source": "Nguồn: Momentum Works (Singapore)"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "TIMELINE NEWS",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Nắm trọn dòng chảy sự kiện kinh tế theo trục thời gian",
+          "tag": "TIMELINE",
+          "badgeText": "TIME"
+        }
+      }
+    ],
+    "caption": "Trục thời gian: Hành trình TikTok Shop thu hẹp khoảng cách với Shopee từ 14,3% xuống 1,7%!",
+    "hashtags": ["#tiktokshop", "#shopee", "#timeline", "#thuongmaidientu", "#kinhdoanh"]
+  },
+  {
+    "id": "tiktok-shopee-archive",
+    "title": "Hồ Sơ Báo Chí: Bóc tách báo cáo Shopee vs TikTok Shop (Style Archive Plate)",
+    "theme": "editorial",
+    "flow": "D",
+    "visual": ["archive-plate"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Shopee": "Sóp pi",
+      "TikTok": "Tích Tốc"
+    },
+    "spelling": {
+      "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+      "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+      "sáu mươi phần trăm": "60%",
+      "tám phần trăm": "8%",
+      "mười bốn phẩy ba phần trăm": "14,3%",
+      "một phẩy bảy phần trăm": "1,7%",
+      "sáu trên mười": "6/10",
+      "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+      "ba mươi hai phần trăm": "32%"
+    },
+    "source": {
+      "id": "s-0009",
+      "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+      "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+      "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+      "licence": "Public statistical data / fair news reporting; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0009",
+        "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+        "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)"
+      },
+      {
+        "id": "f-0010",
+        "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+        "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%"
+      },
+      {
+        "id": "f-0011",
+        "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+        "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất"
+      },
+      {
+        "id": "f-0012",
+        "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+        "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)"
+      }
+    ],
+    "cover": {
+      "kicker": "STYLE HỒ SƠ BÁO CHÍ · Q3/2026",
+      "headline": ["HỒ SƠ DỮ LIỆU", "SHOPEE VS TIKTOK SHOP"],
+      "stat": "4.300 TỶ",
+      "stamp": "BÁO CÁO YOUNET & METRIC",
+      "mediaSrc": "img/tiktok-shopee/vnexpress-chart.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+          "kicker": "HỒ SƠ BÁO CHÍ · VNEXPRESS",
+          "headline": ["TIKTOK SHOP ÁP SÁT", "NGÔI VƯƠNG CỦA SHOPEE"],
+          "docTitle": "VNEXPRESS KINH DOANH",
+          "quote": "Shopee và TikTok Shop đã đạt thế cân bằng nhau về quy mô thị phần vào quý III/2026.",
+          "docSource": "VnExpress Kinh doanh · 09/11/2026",
+          "stampText": "CÂN BẰNG"
+        }
+      },
+      {
+        "id": "gmv-bars",
+        "lines": [
+          {
+            "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+          "kicker": "TRÍCH LỤC BÁO CÁO YOUNET ECI",
+          "headline": ["KHOẢNG CÁCH GMV", "CHỈ CÒN 4.300 TỶ"],
+          "docTitle": "YOUNET ECI Q3/2026",
+          "quote": "Doanh số Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng.",
+          "docSource": "Báo cáo Tăng trưởng TMĐT YouNet ECI",
+          "stampText": "+60% GMV"
+        }
+      },
+      {
+        "id": "gap-strike",
+        "lines": [
+          {
+            "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+            "fact": "f-0010"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+          "kicker": "TRÍCH LỤC DỮ LIỆU METRIC",
+          "headline": ["CHÊNH LỆCH THỊ PHẦN", "14,3% XUỐNG 1,7%"],
+          "docTitle": "METRIC ANALYTICS",
+          "quote": "Chênh lệch thị phần thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+          "docSource": "Nền tảng dữ liệu Metric · Quý 3/2026",
+          "stampText": "CHỈ 1,7%"
+        }
+      },
+      {
+        "id": "category-grid",
+        "lines": [
+          {
+            "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+            "fact": "f-0011"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+          "kicker": "BẰNG CHỨNG 10 NGÀNH HÀNG",
+          "headline": ["BIỂU ĐỒ THỊ PHẦN", "THEO NHÓM NGÀNH"],
+          "docTitle": "TOP 10 NGÀNH HÀNG",
+          "chartSrc": "img/tiktok-shopee/vnexpress-chart.png",
+          "quote": "TikTok Shop nắm 6/10 ngành doanh số cao nhất (thời trang, làm đẹp); Shopee giữ 4 ngành còn lại.",
+          "docSource": "Biểu đồ Metric trên VnExpress",
+          "stampText": "6/10 NGÀNH"
+        }
+      },
+      {
+        "id": "sea-ring",
+        "lines": [
+          {
+            "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tiktok-shopee/content-commerce.png",
+          "kicker": "BÁO CÁO MOMENTUM WORKS",
+          "headline": ["THƯƠNG MẠI NỘI DUNG", "49,7 TỶ USD ĐÔNG NAM Á"],
+          "docTitle": "MOMENTUM WORKS SINGAPORE",
+          "quote": "Thương mại dựa trên nội dung đã trở thành trụ cột cốt lõi với 49,7 tỷ USD, chiếm 32% GMV Đông Nam Á.",
+          "docSource": "Momentum Works Report · Singapore",
+          "stampText": "32% GMV"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "HỒ SƠ KINH TẾ",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Bóc tách báo cáo kinh tế & hồ sơ thị trường có kiểm chứng",
+          "tag": "ARCHIVE",
+          "badgeText": "DOC"
+        }
+      }
+    ],
+    "caption": "Hồ sơ báo chí: Bóc tách 3 báo cáo YouNet ECI, Metric & Momentum Works về cuộc đua Shopee - TikTok Shop!",
+    "hashtags": ["#tiktokshop", "#shopee", "#hosobaochi", "#thuongmaidientu", "#kinhdoanh"]
+  },
+  {
+    "id": "tiktok-shopee-kinetic",
+    "title": "Đại Tự Kinetic Typography: Shopee vs TikTok Shop (Style Text-as-Image)",
+    "theme": "dark",
+    "flow": "D",
+    "visual": ["text-as-image"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Shopee": "Sóp pi",
+      "TikTok": "Tích Tốc"
+    },
+    "spelling": {
+      "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+      "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+      "sáu mươi phần trăm": "60%",
+      "tám phần trăm": "8%",
+      "mười bốn phẩy ba phần trăm": "14,3%",
+      "một phẩy bảy phần trăm": "1,7%",
+      "sáu trên mười": "6/10",
+      "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+      "ba mươi hai phần trăm": "32%"
+    },
+    "source": {
+      "id": "s-0009",
+      "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+      "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+      "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+      "licence": "Public statistical data / fair news reporting; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0009",
+        "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+        "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)"
+      },
+      {
+        "id": "f-0010",
+        "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+        "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%"
+      },
+      {
+        "id": "f-0011",
+        "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+        "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất"
+      },
+      {
+        "id": "f-0012",
+        "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+        "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)"
+      }
+    ],
+    "cover": {
+      "kicker": "STYLE ĐẠI TỰ KINETIC · Q3/2026",
+      "headline": ["ĐẠI TỰ CHUYỂN ĐỘNG", "SHOPEE VS TIKTOK SHOP"],
+      "stat": "+60%",
+      "stamp": "TEXT-AS-IMAGE KINETIC",
+      "mediaSrc": "img/tiktok-shopee/hero-duel.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "KINETIC TYPOGRAPHY · QUÝ 3",
+          "headline": ["KHOẢNG CÁCH GIỮA", "SHOPEE & TIKTOK SHOP"],
+          "mode": "slot",
+          "slotLead": "Chênh lệch GMV chỉ còn",
+          "slotWords": ["25.000 TỶ", "18.500 TỶ", "11.200 TỶ", "4.300 TỶ"],
+          "subtitle": "Hai gã khổng lồ tiến sát vạch cân bằng lịch sử",
+          "source": "Nguồn: YouNet ECI & VnExpress Kinh doanh"
+        }
+      },
+      {
+        "id": "gmv-bars",
+        "lines": [
+          {
+            "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "CÚ BỨT TỐC DOANH SỐ QUÝ 3",
+          "headline": ["SHOPEE TĂNG 8%", "CÒN TIKTOK SHOP TĂNG"],
+          "mode": "slam",
+          "slamWord": "+60%",
+          "subtitle": "Đạt 70.100 tỷ đồng so với 74.400 tỷ đồng của Shopee",
+          "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+        }
+      },
+      {
+        "id": "gap-strike",
+        "lines": [
+          {
+            "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+            "fact": "f-0010"
+          }
+        ],
+        "visualSpec": {
+          "kind": "strike-replace",
+          "kicker": "ĐẢO CHIỀU THỊ PHẦN TRONG 1 NĂM",
+          "headline": ["KHOẢNG CÁCH CŨ BỊ XÓA SỔ"],
+          "from": "CHÊNH 14,3%",
+          "to": "CHỈ CÒN 1,7%",
+          "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+        }
+      },
+      {
+        "id": "category-grid",
+        "lines": [
+          {
+            "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+            "fact": "f-0011"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "10 NGÀNH HÀNG DOANH SỐ CAO NHẤT",
+          "headline": ["TIKTOK SHOP CHIẾM LĨNH"],
+          "mode": "slot",
+          "slotLead": "Áp đảo thời trang & làm đẹp",
+          "slotWords": ["2 / 10 NGÀNH", "4 / 10 NGÀNH", "5 / 10 NGÀNH", "6 / 10 NGÀNH"],
+          "subtitle": "Shopee giữ ưu thế ở 4 ngành điện tử, gia dụng & FMCG",
+          "source": "Nguồn: Metric · Phân tích Top 10 ngành hàng Q3/2026"
+        }
+      },
+      {
+        "id": "sea-ring",
+        "lines": [
+          {
+            "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "THƯƠNG MẠI NỘI DUNG ĐÔNG NAM Á",
+          "headline": ["QUY MÔ CONTENT COMMERCE", "CÁN MỐC KỶ LỤC"],
+          "mode": "odometer",
+          "odometerFrom": 12,
+          "odometerTo": 50,
+          "subtitle": "49,7 tỷ USD — Chiếm 32% tổng GMV toàn khu vực Đông Nam Á",
+          "source": "Nguồn: Momentum Works (Singapore)"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "KINETIC NEWS",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Con số biết nói & đại tự chuyển động trực quan mỗi ngày",
+          "tag": "TYPOGRAPHY",
+          "badgeText": "TYPE"
+        }
+      }
+    ],
+    "caption": "Đại tự Kinetic Typography: Khi khoảng cách Shopee và TikTok Shop chỉ còn 1,7%!",
+    "hashtags": ["#tiktokshop", "#shopee", "#kinetictypography", "#thuongmaidientu", "#kinhdoanh"]
+  },
+  {
+    "id": "tiktok-shopee-mix",
+    "title": "Bản Mix Tinh Hoa Nhóm A: Hồ Sơ + Timeline + Biểu Đồ + Kinetic + Địa Cầu 3D",
+    "theme": "dark",
+    "flow": "D",
+    "visual": ["archive-plate", "timeline", "gif", "text-as-image", "globe"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Shopee": "Sóp pi",
+      "TikTok": "Tích Tốc"
+    },
+    "spelling": {
+      "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+      "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+      "sáu mươi phần trăm": "60%",
+      "tám phần trăm": "8%",
+      "mười bốn phẩy ba phần trăm": "14,3%",
+      "một phẩy bảy phần trăm": "1,7%",
+      "sáu trên mười": "6/10",
+      "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+      "ba mươi hai phần trăm": "32%"
+    },
+    "source": {
+      "id": "s-0009",
+      "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+      "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+      "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+      "licence": "Public statistical data / fair news reporting; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0009",
+        "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+        "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)"
+      },
+      {
+        "id": "f-0010",
+        "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+        "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%"
+      },
+      {
+        "id": "f-0011",
+        "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+        "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất"
+      },
+      {
+        "id": "f-0012",
+        "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+        "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)"
+      }
+    ],
+    "cover": {
+      "kicker": "COMBO MIX TINH HOA NHÓM A",
+      "headline": ["BẢN MIX ĐA PHONG CÁCH", "SHOPEE VS TIKTOK SHOP"],
+      "stat": "5 STYLES",
+      "stamp": "ARCHIVE · CHART · TIMELINE · GLOBE",
+      "mediaSrc": "img/tiktok-shopee/hero-duel.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+          "kicker": "CẢNH 1 · STYLE HỒ SƠ BÁO CHÍ",
+          "headline": ["TIKTOK SHOP ÁP SÁT", "NGÔI VƯƠNG CỦA SHOPEE"],
+          "docTitle": "VNEXPRESS & METRIC Q3/2026",
+          "chartSrc": "img/tiktok-shopee/vnexpress-chart.png",
+          "quote": "Shopee và TikTok Shop đã đạt thế cân bằng nhau về quy mô thị phần vào quý III/2026.",
+          "docSource": "VnExpress Kinh doanh · 09/11/2026",
+          "stampText": "CÂN BẰNG"
+        }
+      },
+      {
+        "id": "gmv-bars",
+        "lines": [
+          {
+            "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+            "fact": "f-0009"
+          }
+        ],
+        "visualSpec": {
+          "kind": "compare-bars",
+          "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+          "kicker": "CẢNH 2 · STYLE BIỂU ĐỒ CỘT ĐUA",
+          "headline": ["SHOPEE TĂNG 8%", "TIKTOK SHOP BỨT TỐC 60%"],
+          "bars": [
+            {"label": "Shopee (+8% YoY)", "value": 74.4, "color": "#FFC83D"},
+            {"label": "TikTok Shop (+60% YoY)", "value": 70.1, "color": "#3FD0FF"}
+          ],
+          "unit": "k tỷ",
+          "focus": 1,
+          "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+        }
+      },
+      {
+        "id": "gap-strike",
+        "lines": [
+          {
+            "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+            "fact": "f-0010"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+          "kicker": "CẢNH 3 · STYLE TRỤC THỜI GIAN",
+          "headline": ["HÀNH TRÌNH XÓA BỎ", "KHOẢNG CÁCH THỊ PHẦN"],
+          "events": [
+            {"date": "QUÝ 3/2025", "title": "SHOPEE BỎ XA", "detail": "Chênh lệch thị phần còn rất lớn", "stat": "14,3%"},
+            {"date": "ĐẦU NĂM 2026", "title": "TĂNG TỐC LIVESTREAM", "detail": "TikTok Shop bứt phá nhờ Content Creator", "stat": "+60%"},
+            {"date": "QUÝ 3/2026", "title": "THẾ CÂN BẰNG MỚI", "detail": "Khoảng cách thu hẹp không đáng kể", "stat": "1,7%", "highlight": true}
+          ],
+          "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+        }
+      },
+      {
+        "id": "category-grid",
+        "lines": [
+          {
+            "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+            "fact": "f-0011"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+          "kicker": "CẢNH 4 · STYLE ĐẠI TỰ KINETIC",
+          "headline": ["TIKTOK SHOP THỐNG TRỊ"],
+          "mode": "slot",
+          "slotLead": "Dẫn đầu Thời trang & Làm đẹp",
+          "slotWords": ["2 / 10 NGÀNH", "4 / 10 NGÀNH", "5 / 10 NGÀNH", "6 / 10 NGÀNH"],
+          "subtitle": "Shopee giữ ưu thế ở 4/10 ngành Gia dụng, Điện tử & FMCG",
+          "source": "Nguồn: Metric · Top 10 ngành hàng Quý 3/2026"
+        }
+      },
+      {
+        "id": "sea-ring",
+        "lines": [
+          {
+            "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "CẢNH 5 · STYLE ĐỊA CẦU 3D GLOBE",
+          "headline": ["CONTENT COMMERCE ĐÔNG NAM Á", "ĐẠT 49,7 TỶ USD (32% GMV)"],
+          "fromLonLat": [103.82, 1.35],
+          "toLonLat": [105.85, 21.03],
+          "pins": [
+            {"at": [103.82, 1.35], "label": "Đông Nam Á", "sub": "49,7 tỷ USD (32% GMV)"},
+            {"at": [105.85, 21.03], "label": "Việt Nam", "sub": "TikTok +60% YoY", "haloKm": 360}
+          ],
+          "statBadge": "32% GMV TOÀN ĐÔNG NAM Á"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+            "fact": "f-0012"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "ALL-IN-ONE MIX",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Kết hợp Hồ sơ, Biểu đồ, Timeline, Kinetic & Địa cầu 3D",
+          "tag": "MASTER MIX",
+          "badgeText": "MIX"
+        }
+      }
+    ],
+    "caption": "Bản Mix 5 Style Nhóm A (Hồ sơ + Biểu đồ + Timeline + Kinetic + Địa cầu 3D): Shopee vs TikTok Shop!",
+    "hashtags": ["#tiktokshop", "#shopee", "#mastermix", "#thuongmaidientu", "#kinhdoanh"]
+  }
+]
+

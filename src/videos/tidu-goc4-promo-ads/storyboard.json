@@ -1,0 +1,74 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Đừng để đôi giày chật mũi và đường chỉ may gồ làm bàn chân tê bì của bố mẹ tiểu đường bị trầy loét lúc nào không hay.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Đừng để đôi giày chật mũi và đường chỉ may gồ làm bàn chân tê bì của bố ...",
+      "text": null,
+      "visual": "text-as-image",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Giày y khoa tiểu đường TIDU mở rộng hộp mũi thêm 30% và thiết kế lòng trong liền mạch, bảo vệ êm ái cho cả bàn chân sưng phù buổi chiều.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Giày y khoa tiểu đường TIDU mở rộng hộp mũi thêm 30% và thiết kế lòng tr...",
+      "text": null,
+      "visual": "text-as-image",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Mỗi chiếc giày nhẹ chỉ 280g, đế cao su y khoa bám sàn chống trượt, có hai màu đen và kem lịch sự với mức ưu đãi 779.000đ.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Mỗi chiếc giày nhẹ chỉ 280g, đế cao su y khoa bám sàn chống trượt, có ha...",
+      "text": null,
+      "visual": "text-as-image",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Đặc biệt, mọi đơn hàng đều được giao hai cỡ liền kề về tận nhà để bố mẹ xỏ thử trực tiếp, tặng kèm một đôi vớ và bảo hành 6 tháng.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Đặc biệt, mọi đơn hàng đều được giao hai cỡ liền kề về tận nhà để bố mẹ ...",
+      "text": null,
+      "visual": "text-as-image",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Đặt ngay hôm nay để nhận miễn phí Sổ tay thoát khỏi tê bì và món quà sức khỏe thiết thực nhất dành tặng bố mẹ.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Đặt ngay hôm nay để nhận miễn phí Sổ tay thoát khỏi tê bì và món quà sức...",
+      "text": null,
+      "visual": "text-as-image",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

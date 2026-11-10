@@ -1,0 +1,114 @@
+{
+  "hook": {
+    "kind": "kinetic-type",
+    "illustrationSrc": "img/004-cam-nang-an-toan-bep-gas/hook-gas-spark.jpg",
+    "kicker": "MỤC #04 · CẨM NANG SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "HÃY THAY DÂY DẪN GAS",
+      "TRƯỚC KHI NÓ NỨT!"
+    ],
+    "mode": "slam",
+    "slamWord": "TIA LỬA",
+    "subtitle": "Khi rò gas, bấm công tắc điện hay bật quạt sẽ phát tia lửa điện",
+    "source": "Mục #4 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn)"
+  },
+  "reason1": {
+    "kind": "archive-doc",
+    "kicker": "NGUYÊN TẮC #1 · DÂY DẪN SAU TỦ BẾP",
+    "headline": [
+      "THAY DÂY NGAY KHI CỨNG NỨT",
+      "CHỌN ỐNG CHỐNG CHUỘT CẮN"
+    ],
+    "docTitle": "KHOẢN 10 ĐIỀU 32 · NĐ 87/2018",
+    "chartSrc": "img/004-cam-nang-an-toan-bep-gas/hose-anti-rodent.jpg",
+    "quote": "Phụ kiện, ống mềm dẫn khí dùng cho hộ gia đình phải là loại chống được sự xâm hại của loài gặm nhấm.",
+    "docSource": "Nghị định 87/2018/NĐ-CP",
+    "stampText": "CHỐNG CHUỘT"
+  },
+  "reason2": {
+    "kind": "split-compare",
+    "kicker": "NGUYÊN TẮC #2 · KHI ĐỔI BÌNH GAS 12KG",
+    "headline": [
+      "NHẬN BÌNH QUA LOA",
+      "VS KIỂM TRA ĐỘ KÍN TẠI CHỖ"
+    ],
+    "compareImgSrc": "img/004-cam-nang-an-toan-bep-gas/cylinder-seal-check.jpg",
+    "leftTitle": "SAI LẦM DỄ MẮC",
+    "leftPoints": [
+      "Nhận bình đã bóc mất màng niêm phong",
+      "Dùng bình gas mini sang chiết lại",
+      "Để thợ lắp xong tự về không thử kín"
+    ],
+    "rightTitle": "QUYỀN CỦA NGƯỜI MUA",
+    "rightPoints": [
+      "Bình 12kg (350K–416K) nguyên niêm phong",
+      "Thợ thử kín van & dây trước mặt khách",
+      "Ký biên bản giao nhận an toàn"
+    ],
+    "source": "Nguồn: Khoản 8 & Khoản 9 Điều 32 Nghị định 87/2018/NĐ-CP"
+  },
+  "reason3": {
+    "kind": "archive-doc",
+    "kicker": "NGUYÊN TẮC #3 · LUẬT PCCC & CNCH 2024",
+    "headline": [
+      "KHÔNG TỰ Ý THÁO VAN GAS",
+      "BỐ TRÍ BẾP XA VẬT DỄ CHÁY"
+    ],
+    "docTitle": "ĐIỀU 20 LUẬT PCCC & CNCH 2024",
+    "chartSrc": "img/004-cam-nang-an-toan-bep-gas/kitchen-safe-setup.jpg",
+    "quote": "Bố trí bếp đun nấu bảo đảm an toàn; không để vật, chất dễ cháy, nổ gần nguồn lửa, nguồn nhiệt.",
+    "docSource": "Luật số 55/2024/QH15",
+    "stampText": "GỌI ĐẠI LÝ"
+  },
+  "context": {
+    "kind": "vertical-timeline",
+    "kicker": "QUY TRÌNH 4 BƯỚC KHI NGỬI THẤY MÙI GAS",
+    "headline": [
+      "TUYỆT ĐỐI KHÔNG BẤM CÔNG TẮC",
+      "KHÓA VAN · MỞ CỬA · GỌI 114"
+    ],
+    "events": [
+      {
+        "date": "BƯỚC 1",
+        "title": "KHÓA NGAY VAN BÌNH GAS",
+        "detail": "Xoay khóa van cổ bình để chặn nguồn khí rò rỉ thêm ra phòng bếp",
+        "stat": "KHÓA VAN"
+      },
+      {
+        "date": "BƯỚC 2",
+        "title": "CẤM BẬT/TẮT CÔNG TẮC ĐIỆN & QUẠT",
+        "detail": "Mở toang cửa sổ tự nhiên; không chạm công tắc điện, quạt hay bật lửa",
+        "stat": "0 TIA LỬA",
+        "highlight": true
+      },
+      {
+        "date": "BƯỚC 3",
+        "title": "RA KHỎI NHÀ & GỌI ĐẠI LÝ / 114",
+        "detail": "Di chuyển ra ngoài thoáng khí rồi mới dùng điện thoại gọi thợ hoặc 114",
+        "stat": "GỌI 114"
+      }
+    ],
+    "source": "Nguồn: Khoản 11 Điều 32 Nghị định 87/2018/NĐ-CP & Hướng dẫn PCCC"
+  },
+  "payoff": {
+    "kind": "strike-replace",
+    "illustrationSrc": "img/004-cam-nang-an-toan-bep-gas/kitchen-safe-setup.jpg",
+    "kicker": "KẾT LUẬN · SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "THAY DÂY CHỐNG CHUỘT CẮN",
+      "THỬ KÍN VAN TRƯỚC KHI KÝ NHẬN"
+    ],
+    "from": "TỰ THÁO VAN",
+    "to": "THỬ KÍN · 114",
+    "source": "Dây dẫn vài chục – vài trăm nghìn · Quyền yêu cầu thợ thử kín miễn phí"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "logoSrc": "img/brand/duong-birken-logo.jpg",
+    "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+    "title": "THEO DÕI @DUONGBIRKEN",
+    "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+    "tag": "#HOWTOLIVEBETTER · MỤC #04 / 785",
+    "badgeText": "114"
+  }
+}

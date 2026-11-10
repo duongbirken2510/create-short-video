@@ -39,7 +39,7 @@ context. Open the file for the job you are doing.
 
 | § | File | Open when you are |
 | --- | --- | --- |
-| §1 §1b §2 §3 §3b §3c §3d | [`01-voice-and-structure.md`](docs/soul/01-voice-and-structure.md) | **writing the script**: voice, the optional strong-word threshold, choosing a flow, fact density, sentence style, tension, the viewer who knows nothing. Per-flow rules live in [`docs/flows/`](docs/flows/README.md) |
+| §1 §1b §1c §1d §2 §3 §3b §3c §3d | [`01-voice-and-structure.md`](docs/soul/01-voice-and-structure.md) | **writing the script**: voice, the optional strong-word threshold, FYP/OCR suppression words, the 3-second razor hook, choosing a flow, fact density, sentence style, tension, the viewer who knows nothing. Per-flow rules live in [`docs/flows/`](docs/flows/README.md) |
 | §4 | [`02-narration-engine.md`](docs/soul/02-narration-engine.md) | **running TTS**: full stops make pauses, numbers, the pronunciation map, engines, whole-script reading, loop checks |
 | §5 | [`03-visuals.md`](docs/soul/03-visuals.md) | **building scenes**: general visual rules; per-visual rules live in [`docs/visuals/`](docs/visuals/README.md). A recorded voice or a filmed take instead of TTS: [`talking-head.md`](docs/visuals/talking-head.md) (§5j) |
 | §6 | [`04-color-and-type.md`](docs/soul/04-color-and-type.md) | **choosing colours or touching fonts** |
@@ -132,6 +132,10 @@ and ears.
       dashes create no pause at all (§4)
 - [ ] Strong words: count matches the channel threshold (default 0), each one is
       an exclamation at a number or situation, never at a person (§1b)
+- [ ] Zero FYP-suppressed / OCR-sensitive words (`fypSuppressedWords`, §1c) in
+      spoken narration, on-frame text, cover or `caption.txt`
+- [ ] Razor hook (§1d): first sentence ≤ `hookFirstSentenceMaxWords`, whole `hook`
+      ≤ `hookMaxWords` / `hookMaxSeconds`, zero throat-clearing or source names
 - [ ] Ends on the turn, then a share line tied to the content, then 3–4 s hold
 
 **Voice**
@@ -143,6 +147,12 @@ and ears.
 **Frame**
 - [ ] Stills rendered with the safe-zone overlay, at least one per scene, and
       looked at; every text block sits inside the safe box (§7)
+- [ ] For the *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)* series: custom Editorial
+      Vector Illustrations (`public/img/<NNN-id>/*.jpg`, flat vector print aesthetic on
+      `#F4EFE2`/`#EAE3D2` cream paper, zero text inside the illustration) are wired into
+      both the Cover (`EditorialPolaroid` at `top=950`) and 3–5 in-video scenes
+      (`illustrationSrc` on `kinetic-type`/`strike-replace`, `chartSrc` on `archive-doc`,
+      `compareImgSrc` on `split-compare`), with source recorded in `sources.json` (§5, §10)
 - [ ] No on-frame text repeats the running caption; at most half the scenes carry
       on-frame text, and each is a fact the ear cannot catch (§7)
 - [ ] Counting markers carry the item's name in the viewer's words (§7)
@@ -184,3 +194,10 @@ not been adapted to your channel yet (`sk-pipeline` checks this at step 0).
 
 | date | rule (§) | old | new | why |
 | --- | --- | --- | --- | --- |
+| 2026-11-10 | §4 (`_template/narration.json`) | `vieneu` / `exim-ref.wav` | `vieneu` / `Dương Birken` | user's choice: cloned & neural-denoised author voice for `@duongbirken` Cẩm nang Sống Đáng Giá series |
+| 2026-11-10 | §10 (`Cover.tsx` & `EditorialChannelBadge`) | no logo / no channel name | `@duongbirken · #howtolivebetter` badge tucked at `top=1030` (clear of bottom-left grid view-count) + in-video safe-zone badge (`top=1555`) | user's choice: consistent series branding on TikTok `@duongbirken` |
+| 2026-11-10 | §1c (`fypSuppressedWords` in `thresholds.json` & `lint.ts`) | none | 4-surface lint check (`narration.json`, `scene-specs.json`, `.tsx`/`Cover.tsx`, `caption.txt`) blocking mortality, gore, self-harm, miracle-cure & scam OCR/STT triggers | user's choice: prevent silent TikTok/Shorts For You Feed suppression on educational safety/health/finance topics |
+| 2026-11-10 | §1d (`hookFirstSentenceMaxWords: 16`, `hookMaxWords: 26`, `hookMaxSeconds: 6`, `hookOnlyPhrases`) | `hook` ~3–10 s with no word cap | Razor 3–5.5 s hook cap (`≤ 16` display words first sentence, `≤ 26` total, ban institutional/meta throat-clearing in hook, 5 rotating hook archetypes) | user's choice: make opening hooks much shorter, punchier and higher-retention |
+| 2026-11-10 | §4 (`_template/narration.json` & `news-batch.ts`) | `vieneu` / `Dương Birken` or `Kim Ngân` | `vieneu` / `Exim` (`tempo: 1`, pre-enrolled in `public/voices/voices_v3_turbo.json`) | user's choice: lock crisp male BTV news voice `Exim` for the entire *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)* series on `@duongbirken` |
+| 2026-11-10 | §13 (`docs/soul/10-files.md`) | `cam-nang-<slug>` | `NNN-cam-nang-<slug>` (`001`..`785`, e.g. `001-cam-nang-day-an-toan`) | user's choice (Cách 1): prefix every episode of the 785-entry *Cẩm nang Sống Đáng Giá* series with its 3-digit sequence number so folders and upload files sort in order at the top of `out/` |
+| 2026-11-10 | §5 & §10 (`EditorialNews.tsx`, `Cover.tsx`, `news-batch.ts`) | text-only Cover and text-only `kinetic-type`/`archive-doc`/`split-compare`/`strike-replace` | Custom Editorial Vector Illustrations (`public/img/<NNN-id>/*.jpg`, zero embedded text) on Cover (`EditorialPolaroid` at `top=950`) and inside 3–5 scenes (`illustrationSrc`, `chartSrc`, `compareImgSrc`) | user's choice: make covers and video scenes visually engaging while preserving 100% headline contrast on the top half |

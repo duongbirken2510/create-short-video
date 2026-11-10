@@ -1,0 +1,88 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba...",
+      "text": null,
+      "visual": "gif",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Shopee dẫn đầu với 74.400 tỷ đồng, tăng 8%, nhưng TikTok Shop đã vọt lên 70.100 tỷ nhờ mức tăng 60%.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Shopee dẫn đầu với 74.400 tỷ đồng, tăng 8%, nhưng TikTok Shop đã vọt lên...",
+      "text": null,
+      "visual": "gif",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Con số 14,3% chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng 1,7%.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Con số 14,3% chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp...",
+      "text": null,
+      "visual": "gif",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở 6/10 ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu th...",
+      "text": null,
+      "visual": "gif",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá 49,7 tỷ USD, hiện chiếm 32% tổng doanh số toàn Đông Nam Á.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá 49,7 t...",
+      "text": null,
+      "visual": "gif",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s06",
+      "line": 5,
+      "lineText": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua ...",
+      "text": null,
+      "visual": "gif",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

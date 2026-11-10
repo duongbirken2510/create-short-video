@@ -1,0 +1,121 @@
+{
+  "hook": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tho-xay-70-trieu/construction-hero.png",
+    "kicker": "CAFEF & VACC · 09/11/2026",
+    "headline": [
+      "TRẢ 70 TRIỆU/THÁNG",
+      "ĐỂ HÚT THỢ XÂY LÀNH NGHỀ"
+    ],
+    "docTitle": "CHỦ TỊCH VACC NGUYỄN QUỐC HIỆP",
+    "chartSrc": "img/tho-xay-70-trieu/vacc-chart.png",
+    "quote": "Doanh nghiệp sẵn sàng trả 65 - 70 triệu/tháng hút thợ lành nghề, cao gấp đôi mặt bằng 28 - 30 triệu/tháng.",
+    "docSource": "CafeF phỏng vấn Chủ tịch VACC · 09/11/2026",
+    "stampText": "70 TRIỆU"
+  },
+  "macro-shift": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tho-xay-70-trieu/public-investment.png",
+    "kicker": "ĐẢO CHIỀU CUNG CẦU SAU 1 THẬP KỶ",
+    "headline": [
+      "1,75 TRIỆU TỶ BƠM RA",
+      "VIỆC NGẬP ĐẦU MÀ THIẾU THỢ"
+    ],
+    "events": [
+      {
+        "date": "10 NĂM TRƯỚC",
+        "title": "ÍT VIỆC · NHIỀU THẦU",
+        "detail": "Cắn răng bỏ thầu giá thấp để giữ quân",
+        "stat": "ĐUA GIÁ"
+      },
+      {
+        "date": "NGÂN SÁCH 2027",
+        "title": "ĐẠI SÓNG HẠ TẦNG",
+        "detail": "Quốc hội thông qua chi đầu tư phát triển",
+        "stat": "1,75 TRIỆU TỶ",
+        "highlight": true
+      },
+      {
+        "date": "HIỆN TẠI",
+        "title": "LAO ĐỘNG VÀO KCN",
+        "detail": "Việc ngập đầu nhưng nhà thầu không đủ quân",
+        "stat": "KHÁT THỢ"
+      }
+    ],
+    "source": "Nguồn: Nghị quyết Quốc hội (VnExpress 09/11/2026) & VACC"
+  },
+  "unit-cost-gap": {
+    "kind": "compare-bars",
+    "mediaSrc": "img/tho-xay-70-trieu/construction-hero.png",
+    "kicker": "ĐỊNH MỨC TRÊN GIẤY VS CHI PHÍ THỰC CHIẾN",
+    "headline": [
+      "GIÁ NHÂN CÔNG THỰC TẾ",
+      "GẤP GẦN 3 LẦN DỰ TOÁN"
+    ],
+    "bars": [
+      {
+        "label": "Định mức dự toán cũ (trên giấy)",
+        "value": 357
+      },
+      {
+        "label": "Giá thuê thợ kỹ thuật thực tế",
+        "value": 1000
+      }
+    ],
+    "unit": "k/ngày",
+    "focus": 1,
+    "source": "Nguồn: Hiệp hội các nhà thầu xây dựng Việt Nam (VACC)"
+  },
+  "cashflow-trap": {
+    "kind": "progress-ring",
+    "mediaSrc": "img/tho-xay-70-trieu/public-investment.png",
+    "kicker": "BẪY DÒNG TIỀN CỦA NHÀ THẦU",
+    "headline": [
+      "VÌ SAO TRÚNG THẦU",
+      "LÀ LỖ ĐỊNH TRƯỚC?"
+    ],
+    "value": 80,
+    "decimals": 0,
+    "label": "Tỷ lệ thanh toán tối đa theo khối lượng (nhà thầu phải tự ứng trước 100%)",
+    "source": "Nguồn: Phân tích cơ chế thanh toán & định mức xây dựng (CafeF)"
+  },
+  "sme-lessons": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tho-xay-70-trieu/sme-lessons.png",
+    "kicker": "GÓC NHÌN CÁ NHÂN · 3 BÀI HỌC QUẢN TRỊ",
+    "headline": [
+      "3 NGUYÊN TẮC SỐNG CÒN",
+      "CHO CHỦ XƯỞNG & SME"
+    ],
+    "events": [
+      {
+        "date": "BÀI HỌC 1",
+        "title": "KHÉP LẠI THỜI GIÁ RẺ",
+        "detail": "Giữ người bằng máy móc giảm nặng nhọc & thu nhập ổn định",
+        "stat": "GIỮ QUÂN"
+      },
+      {
+        "date": "BÀI HỌC 2",
+        "title": "BỎ ĐỊNH MỨC CŨ",
+        "detail": "Không báo giá B2B theo sổ sách cũ khi chi phí trượt xa",
+        "stat": "GIỮ VỐN",
+        "highlight": true
+      },
+      {
+        "date": "BÀI HỌC 3",
+        "title": "BẢN LĨNH TỪ CHỐI",
+        "detail": "Từ chối đơn hàng lỗ định trước, chọn việc có lãi thực chất",
+        "stat": "LÃI THỰC"
+      }
+    ],
+    "source": "Góc nhìn Quản trị Doanh nghiệp SME & Sản xuất"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "GÓC NHÌN KINH TẾ & QUẢN TRỊ",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Ngành của anh em đang vênh bao nhiêu % chi phí nhân sự? Cùng bình luận bên dưới!",
+    "tag": "QUẢN TRỊ SME",
+    "badgeText": "B2B"
+  }
+}

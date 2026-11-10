@@ -1,14 +1,14 @@
 {
   "id": "_template",
-  "flow": "A",
-  "visual": [],
-  "language": "en",
+  "flow": "L",
+  "visual": ["news-photo", "archive-plate"],
+  "language": "vi",
   "voice": {
-    "engine": "say",
-    "voice": "Samantha",
+    "engine": "vieneu",
+    "voice": "Exim",
     "tempo": 1
   },
-  "pause": {"line": 0.5, "scene": 0.9},
+  "pause": {"line": 0.45, "scene": 0.8},
   "outroHold": 3,
   "pronounce": {},
   "spelling": {},

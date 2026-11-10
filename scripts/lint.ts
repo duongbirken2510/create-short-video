@@ -136,7 +136,19 @@ for (const ph of T.bannedPhrases as string[]) {
 const intensifierHits = (T.intensifiers as string[]).flatMap((w) => allText.match(phraseRe(w)) ?? []);
 if (intensifierHits.length > T.intensifiersMax) warn(`${intensifierHits.length} intensifiers (${intensifierHits.join(", ")}), max ${T.intensifiersMax}${ref("intensifiersMax")}`);
 const hook = scenes.find((s) => s.id === "hook") ?? scenes[0];
-if (hook) for (const ph of T.hookOnlyPhrases as string[]) if (phraseRe(ph).test(sceneText(hook.id))) styleErr(`hook: "${ph}" is banned in the hook${ref("hookOnlyPhrases")}`);
+if (hook) {
+  for (const ph of T.hookOnlyPhrases as string[]) if (phraseRe(ph).test(sceneText(hook.id))) styleErr(`hook: "${ph}" is banned in the hook${ref("hookOnlyPhrases")}`);
+  const hookDisplay = applyMap(sceneText(hook.id), n.spelling);
+  const hookSents = sentences(hookDisplay);
+  const firstHookWords = hookSents.length ? wordCount(hookSents[0]) : 0;
+  const totalHookWords = hookSents.reduce((sum, st) => sum + wordCount(st), 0);
+  if (typeof T.hookFirstSentenceMaxWords === "number" && firstHookWords > T.hookFirstSentenceMaxWords) {
+    styleErr(`hook: first sentence is ${firstHookWords} display words, max ${T.hookFirstSentenceMaxWords}; hit the paradox or shock number inside 3 seconds: "${short(hookSents[0], 55)}"${ref("hookFirstSentenceMaxWords")}`);
+  }
+  if (typeof T.hookMaxWords === "number" && totalHookWords > T.hookMaxWords) {
+    styleErr(`hook: total hook is ${totalHookWords} display words, max ${T.hookMaxWords}; cut warm-up and move explanation to scene 2${ref("hookMaxWords")}`);
+  }
+}
 
 for (const l of lines) {
   for (const mark of T.bannedMarks as string[]) {
@@ -150,6 +162,35 @@ if (sw?.words?.length) {
   const hits = lines.flatMap((l) => sw.words.flatMap((w) => (l.text.match(phraseRe(w)) ?? []).map((m) => ({m, scene: l.scene}))));
   if (hits.length > sw.max) err(`${hits.length} strong words (${hits.map((h) => h.m).join(", ")}), channel max ${sw.max}${ref("strongWords")}`);
   for (const h of hits) if (!sw.allowedScenes.includes(h.scene)) err(`strong word "${h.m}" in scene "${h.scene}", allowed only in ${sw.allowedScenes.join(", ")}${ref("strongWords")}`);
+}
+
+const fypWords = (T.fypSuppressedWords as string[] | undefined) ?? [];
+if (fypWords.length) {
+  for (const l of lines) {
+    for (const w of fypWords) {
+      if (phraseRe(w).test(l.text)) {
+        styleErr(`scene "${l.scene}" line ${l.index + 1}: FYP-suppressed word "${w}" in spoken narration/captions; replace with neutral wording${ref("fypSuppressedWords")}`);
+      }
+    }
+  }
+  const specsPath = join(dir, "scene-specs.json");
+  if (existsSync(specsPath)) {
+    const rawSpecs = readFileSync(specsPath, "utf8");
+    for (const w of fypWords) {
+      if (phraseRe(w).test(rawSpecs)) {
+        err(`scene-specs.json: FYP-suppressed word "${w}" in on-frame visual text triggers OCR feed suppression${ref("fypSuppressedWords")}`);
+      }
+    }
+  }
+  const capPath = p("out", id, "caption.txt");
+  if (existsSync(capPath)) {
+    const rawCap = readFileSync(capPath, "utf8");
+    for (const w of fypWords) {
+      if (phraseRe(w).test(rawCap)) {
+        err(`out/${id}/caption.txt: FYP-suppressed word "${w}" in social caption/title triggers feed suppression${ref("fypSuppressedWords")}`);
+      }
+    }
+  }
 }
 
 for (const s of scenes) {
@@ -239,6 +280,9 @@ else {
   }
   for (const s of voice.scenes) {
     if (s.end - s.start > T.longSceneSpokenSeconds) warn(`scene "${s.id}" speaks for ${(s.end - s.start).toFixed(0)} s: move ledger detail to the frame${ref("longSceneSpokenSeconds")}`);
+    if (s.id === "hook" && typeof T.hookMaxSeconds === "number" && s.end - s.start > T.hookMaxSeconds) {
+      warn(`hook speaks for ${(s.end - s.start).toFixed(1)} s, target ≤ ${T.hookMaxSeconds} s: tighten the opening so the first cut lands faster${ref("hookMaxSeconds")}`);
+    }
   }
   const factSentences = lines.filter((l) => l.scene !== "share" && n.scenes.find((s) => s.id === l.scene)?.lines[l.index]?.fact).reduce((k, l) => k + sentences(l.text).length, 0);
   if (factSentences && !voice.estimated) {
@@ -320,6 +364,13 @@ for (const f of tsx) {
     if (f !== "Cover.tsx" && lowerScript.includes(m[1].toLowerCase())) warn(`${f}: on-frame text "${short(m[1], 40)}" repeats the narration word for word (§7c)`);
   }
   if (sw?.words?.length) for (const w of sw.words) if (phraseRe(w).test(src)) err(`${f}: strong word "${w}" typed into on-frame text; mask it (§7b)`);
+  if (fypWords.length) {
+    for (const w of fypWords) {
+      if (phraseRe(w).test(src)) {
+        err(`${f}: FYP-suppressed word "${w}" in ${f === "Cover.tsx" ? "cover thumbnail OCR" : "on-frame TSX text"} triggers feed suppression${ref("fypSuppressedWords")}`);
+      }
+    }
+  }
 }
 
 // shared effects: punch count for every video; density and the speaker zone for talking-head

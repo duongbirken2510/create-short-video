@@ -1,0 +1,118 @@
+{
+  "hook": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/tidu/blog-5ways.jpg",
+    "darkScrim": true,
+    "kicker": "PHÁC ĐỒ BỘ Y TẾ & WHO TẠI NHÀ",
+    "headline": [
+      "5 BƯỚC DỊU CƠN KIẾN BÒ",
+      "GIÚP BỐ MẸ NGỦ NGON"
+    ],
+    "headlineTone": "light",
+    "stamp": "DỄ LÀM TRƯỚC GIỜ NGỦ"
+  },
+  "steps-1-3": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tidu/blog-5ways.jpg",
+    "kicker": "3 BƯỚC LÀM ẤM MẠCH MÁU BUỔI TỐI",
+    "headline": [
+      "KÍCH THÍCH TUẦN HOÀN",
+      "KHÔNG GÂY BỎNG DA"
+    ],
+    "events": [
+      {
+        "date": "BƯỚC 1",
+        "title": "RỬA NHANH DƯỚI 37°C",
+        "detail": "Dưới 5 phút · Thử nước bằng khuỷu tay",
+        "stat": "< 37°C"
+      },
+      {
+        "date": "BƯỚC 2",
+        "title": "BƠM CỔ CHÂN & VUỐT ẤM",
+        "detail": "Gập duỗi 30 nhịp giúp máu nuôi ngón chân",
+        "stat": "30 NHỊP",
+        "highlight": true
+      },
+      {
+        "date": "BƯỚC 3",
+        "title": "VỚ BÔNG TRẮNG CỔ RỘNG",
+        "detail": "Giữ ấm khi nằm máy lạnh, không lằn cổ chân",
+        "stat": "ÊM CHÂN"
+      }
+    ],
+    "source": "Nguồn: Hướng dẫn chăm sóc bàn chân Bộ Y tế (QĐ 5481/QĐ-BYT)"
+  },
+  "step-4-b12": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "kicker": "BƯỚC 4 · DINH DƯỠNG BAO THẦN KINH",
+    "headline": [
+      "BÙ ĐẮP VITAMIN NHÓM B",
+      "CHO NGƯỜI UỐNG THUỐC LÂU NĂM"
+    ],
+    "docTitle": "DINH DƯỠNG PHỤC HỒI DÂY THẦN KINH",
+    "chartSrc": "img/tidu/blog-5ways.jpg",
+    "quote": "Dùng Metformin kéo dài làm giảm hấp thu Vitamin B12; cần ưu tiên cá biển, trứng gà, đậu đen & rau xanh đậm.",
+    "docSource": "Cẩm nang Y khoa · giaytieuduong.com",
+    "stampText": "B1 · B6 · B12"
+  },
+  "step-5-shoe": {
+    "kind": "product-showcase",
+    "kicker": "BƯỚC 5 · GIẢI PHÓNG ÁP LỰC BAN NGÀY",
+    "headline": [
+      "BẢO VỆ ĐẦU NGÓN CHÂN",
+      "VỚI GIÀY Y KHOA TIDU01"
+    ],
+    "productImgSrc": "img/tidu/tidu01-main.jpg",
+    "productName": "GIÀY Y KHOA TIỂU ĐƯỜNG TIDU01",
+    "price": "779.000đ",
+    "oldPrice": "1.200.000đ",
+    "features": [
+      "Lòng liền mạch -95% cọ xát",
+      "Mũi rộng +30% không ép ngón",
+      "Siêu nhẹ ~280g · Chống trượt",
+      "Đen & Kem lịch sự dễ mang"
+    ],
+    "offerBadge": "GIAO 2 SIZE THỬ TẠI NHÀ — CHỌN 1 ĐÔI VỪA NHẤT",
+    "source": "Thiết kế theo chuẩn giảm áp lực cơ học IWGDF 2023"
+  },
+  "self-check": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "kicker": "CHECKLIST 5 GIÂY SOI ĐÈN MỖI TỐI",
+    "headline": [
+      "3 DẤU HIỆU CẦN ĐỔI GIÀY",
+      "NGAY CHO BỐ MẸ"
+    ],
+    "events": [
+      {
+        "date": "MỨC SỚM",
+        "title": "KIẾN BÒ LÚC NẰM YÊN",
+        "detail": "Châm chích nhẹ buổi tối, đi lại thì giảm",
+        "stat": "CHÚ Ý"
+      },
+      {
+        "date": "MỨC LOPS",
+        "title": "TÊ NHƯ ĐI TRÊN BÔNG",
+        "detail": "Chạm nhẹ đầu ngón không rõ, mất cảm giác",
+        "stat": "BẢO VỆ",
+        "highlight": true
+      },
+      {
+        "date": "TIỀN LOÉT",
+        "title": "HẰN ĐỎ & NỐT CHAI DÀY",
+        "detail": "Giày mũi hẹp đang ép mạch máu bàn chân",
+        "stat": "ĐỔI GIÀY"
+      }
+    ],
+    "source": "Lưu ý: Nếu có vết trầy rỉ dịch cần khám chuyên khoa Nội tiết ngay"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "GIÀY TIỂU ĐƯỜNG TIDU · DETA HEALTH",
+    "title": "LƯU LẠI & THEO DÕI",
+    "subtitle": "Đồng hành chăm sóc đôi chân khỏe mạnh cho bố mẹ tiểu đường mỗi ngày",
+    "tag": "5 BƯỚC AN TOÀN",
+    "logoSrc": "img/tidu/logo.png"
+  }
+}

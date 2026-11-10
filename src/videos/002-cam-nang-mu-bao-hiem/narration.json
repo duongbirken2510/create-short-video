@@ -1,0 +1,102 @@
+{
+  "id": "002-cam-nang-mu-bao-hiem",
+  "flow": "K",
+  "visual": [
+    "text-as-image",
+    "archive-plate"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "Cochrane": "cốc rên"
+  },
+  "spelling": {
+    "ba lỗ hổng": "3 lỗ hổng",
+    "sáu mươi chín phần trăm": "69%",
+    "sáu trăm nghìn đồng": "600.000đ",
+    "bốn mươi hai phần trăm": "42%",
+    "hai trăm năm mươi nghìn đồng": "250.000đ",
+    "năm giây": "5 giây"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Luôn đội mũ bảo hiểm khi đi xe máy.",
+          "fact": "f-0028"
+        },
+        {
+          "text": "Nhưng đội mũ thời trang hoặc quên cài quai là ba lỗ hổng đắt giá.",
+          "fact": "f-0027"
+        }
+      ]
+    },
+    {
+      "id": "hole1",
+      "lines": [
+        {
+          "text": "Lỗ hổng đầu tiên nằm ở chiếc mũ lưỡi trai mỏng nhẹ, đúng là thoáng đầu và đỡ xẹp tóc khi chạy ra đầu ngõ.",
+          "fact": "f-0028"
+        },
+        {
+          "text": "Nhưng phân tích gộp của Cochrane chứng minh chỉ mũ có lõi xốp đặc đạt chuẩn hợp quy mới giảm sáu mươi chín phần trăm chấn thương vùng đầu, còn nhựa mỏng là có vỏ mà rỗng ruột.",
+          "fact": "f-0027"
+        }
+      ]
+    },
+    {
+      "id": "hole2",
+      "lines": [
+        {
+          "text": "Lỗ hổng thứ hai là thói quen úp mũ lên đầu cho có lệ hoặc đi xe đạp điện mà bỏ lỏng dây quai.",
+          "fact": "f-0029"
+        },
+        {
+          "text": "Theo quy định giao thông đường bộ hiện hành, đội mũ mà không cài quai đúng quy cách vẫn bị phạt tới sáu trăm nghìn đồng, nghĩa là đội đối phó vẫn mất tiền thật.",
+          "fact": "f-0029"
+        }
+      ]
+    },
+    {
+      "id": "hole3",
+      "lines": [
+        {
+          "text": "Lỗ hổng thứ ba là xem nhẹ vài trăm mét đầu ngõ, dù mặt đường cứng trước cửa nhà chẳng hề êm hơn ngoài quốc lộ.",
+          "fact": "f-0030"
+        },
+        {
+          "text": "Dữ liệu thực chứng cho thấy đội mũ chuẩn giúp giảm bốn mươi hai phần trăm rủi ro thương tích nghiêm trọng nhất, nên chủ quan vì quãng đường ngắn chính là đánh cược sự an toàn.",
+          "fact": "f-0027"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "Chỉ từ hai trăm năm mươi nghìn đồng cho một chiếc mũ gắn tem hợp quy và năm giây cài quai mỗi chuyến đi, bạn đã khóa chặt lá chắn bảo vệ vùng đầu hiệu quả nhất.",
+          "fact": "f-0031"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Hãy gửi ngay video này cho người thân vẫn còn treo chiếc mũ lưỡi trai mỏng trên xe máy mỗi ngày.",
+          "fact": "f-0028"
+        }
+      ]
+    }
+  ]
+}

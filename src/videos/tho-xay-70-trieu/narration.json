@@ -1,0 +1,86 @@
+{
+  "id": "tho-xay-70-trieu",
+  "flow": "D",
+  "visual": [
+    "archive-plate",
+    "timeline",
+    "text-as-image"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "public/voices/exim-ref.wav",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {
+    "bảy mươi triệu đồng": "70 triệu đồng",
+    "ba mươi triệu": "30 triệu",
+    "một phẩy bảy mươi lăm triệu tỷ đồng": "1,75 triệu tỷ đồng",
+    "hai nghìn không trăm hai mươi bảy": "2027",
+    "ba trăm năm mươi bảy nghìn đồng": "357.000đ",
+    "một triệu đồng": "1.000.000đ",
+    "tám mươi phần trăm": "80%"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Trả tới bảy mươi triệu đồng một tháng để hút thợ xây lành nghề, gấp hơn hai lần mặt bằng ba mươi triệu, nhưng nhiều nhà thầu vẫn bất lực nhìn thợ nòng cốt rời đi.",
+          "fact": "f-0013"
+        }
+      ]
+    },
+    {
+      "id": "macro-shift",
+      "lines": [
+        {
+          "text": "Sau một thập kỷ, cán cân đã đảo chiều hoàn toàn, khi một phẩy bảy mươi lăm triệu tỷ đồng vốn đầu tư công năm hai nghìn không trăm hai mươi bảy được bơm ra, việc thì ngập đầu nhưng công trường lại thiếu quân.",
+          "fact": "f-0014"
+        }
+      ]
+    },
+    {
+      "id": "unit-cost-gap",
+      "lines": [
+        {
+          "text": "Điểm nghẽn chí mạng nằm ở chỗ định mức trên giấy chỉ tính ba trăm năm mươi bảy nghìn đồng một ngày công, trong khi giá thuê thợ thực chiến đã vọt lên một triệu đồng mỗi ngày.",
+          "fact": "f-0015"
+        }
+      ]
+    },
+    {
+      "id": "cashflow-trap",
+      "lines": [
+        {
+          "text": "Đơn giá thực tế gấp ba lần dự toán, lại phải ứng vốn trước mà chỉ được thanh toán tám mươi phần trăm theo khối lượng, khiến việc trúng thầu đồng nghĩa với một khoản lỗ định trước.",
+          "fact": "f-0015"
+        }
+      ]
+    },
+    {
+      "id": "sme-lessons",
+      "lines": [
+        {
+          "text": "Nhìn rộng ra doanh nghiệp vừa và nhỏ, đây là lúc phải giữ người bằng máy móc và thu nhập ổn định, xóa bỏ ngay định mức báo giá cũ, và bản lĩnh từ chối những đơn hàng lỗ định trước.",
+          "fact": "f-0016"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Trong ngành của anh em hiện tại, chi phí nhân sự thực tế đã vênh bao nhiêu phần trăm so với định mức cũ, hãy để lại bình luận và theo dõi kênh nhé.",
+          "fact": "f-0016"
+        }
+      ]
+    }
+  ]
+}

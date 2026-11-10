@@ -192,6 +192,7 @@ they chose stays.
   the service.
 - Vietnamese (`vi`): **`vieneu`**. Free, offline, native Vietnamese voices. Online
   voices misread Vietnamese and Latin names (see the locale profile below).
+  - **Locked series voice for *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)* on `@duongbirken`:** `"voice": {"engine": "vieneu", "voice": "Exim", "tempo": 1}` (enrolled in `public/voices/voices_v3_turbo.json` from `public/voices/exim-ref.wav`). Always use `"Exim"` (`tempo: 1`) for new episodes of this series unless the user explicitly requests otherwise.
 - Either language, when quality matters more than cost: `elevenlabs`.
 - `say` (macOS) is only for testing offline. Do not publish with it.
 

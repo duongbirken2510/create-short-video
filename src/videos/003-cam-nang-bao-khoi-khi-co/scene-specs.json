@@ -1,0 +1,95 @@
+{
+  "hook": {
+    "kind": "kinetic-type",
+    "kicker": "MỤC #03 · CẨM NANG SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "HÃY LẮP ĐẦU BÁO KHÓI",
+      "BÁO CHÁY CHO NHÀ BẠN!"
+    ],
+    "mode": "slam",
+    "slamWord": "0 MÙI",
+    "illustrationSrc": "img/003-cam-nang-bao-khoi-khi-co/hook-smoke-alarm.jpg",
+    "subtitle": "Khi cháy đêm hay rò khí CO, khứu giác không kịp đánh thức bạn",
+    "source": "Mục #3 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn)"
+  },
+  "problem": {
+    "kind": "unit-grid",
+    "kicker": "KHI CẢ NHÀ ĐANG NGỦ SAY",
+    "headline": [
+      "41% SỰ CỐ CHÁY NẶNG NHẤT",
+      "XẢY RA LÚC ĐANG NGỦ"
+    ],
+    "total": 100,
+    "count": 41,
+    "shape": "dot",
+    "label": "24% nhà gặp nạn không lắp báo khói · VN 2025: 3.151 vụ cháy",
+    "source": "Nguồn: USFA (2018–2020) & Báo cáo Bộ Công an Việt Nam (2025)"
+  },
+  "layer1": {
+    "kind": "big-stat",
+    "kicker": "HIỆU QUẢ ĐẦU BÁO KHÓI ĐỘC LẬP",
+    "value": 60,
+    "fromValue": 0,
+    "decimals": 0,
+    "prefix": "-",
+    "suffix": "%",
+    "subtitle": "Giảm rủi ro không qua khỏi khi cháy nhà (OR 0,39 · JAMA 1998)",
+    "stamp": "CÒI HÚ TRƯỚC KHI KHÓI ĐẶC"
+  },
+  "layer2": {
+    "kind": "archive-doc",
+    "kicker": "CẢNH BÁO TỪ BỆNH VIỆN BẠCH MAI",
+    "headline": [
+      "ĐỐT THAN CỦI SƯỞI PHÒNG KÍN",
+      "SINH KHÍ ĐỘC TÀNG HÌNH"
+    ],
+    "docTitle": "TT CHỐNG ĐỘC · BV BẠCH MAI",
+    "chartSrc": "img/003-cam-nang-bao-khoi-khi-co/charcoal-closed-room.jpg",
+    "quote": "Khi đốt than củi, than tổ ong trong khu vực kín cửa, nhiên liệu cháy không hết sinh ra khí CO không màu, không mùi vị nên rất khó nhận biết.",
+    "docSource": "Bệnh viện Bạch Mai",
+    "stampText": "KHÔNG MÙI"
+  },
+  "hardest": {
+    "kind": "split-compare",
+    "kicker": "NGỘ NHẬN NGUY HIỂM NHẤT · CDC",
+    "headline": [
+      "MỞ CỬA CHẠY MÁY TRONG NHÀ",
+      "VS ĐẶT HẲN NGOÀI TRỜI"
+    ],
+    "compareImgSrc": "img/003-cam-nang-bao-khoi-khi-co/generator-outside.jpg",
+    "leftTitle": "TRONG NHÀ / GARAGE",
+    "leftPoints": [
+      "Mở toang cửa khí CO vẫn tích tụ",
+      "Đầu báo CO không triệt tiêu khí độc",
+      "Tuyệt đối không đốt than trong phòng"
+    ],
+    "rightTitle": "NGUYÊN TẮC CHUẨN CDC",
+    "rightPoints": [
+      "Đặt máy phát hẳn ngoài trời thoáng",
+      "Cách xa cửa sổ và lỗ thông gió",
+      "Gắn thêm đầu báo CO (1–2 triệu)"
+    ],
+    "source": "Nguồn: Hướng dẫn phòng ngừa ngộ độc khí CO của CDC Hoa Kỳ"
+  },
+  "payoff": {
+    "kind": "strike-replace",
+    "kicker": "NGUYÊN TẮC SỐNG ĐÁNG GIÁ",
+    "headline": [
+      "250K – 800K LẮP BÁO KHÓI",
+      "MỖI NĂM THAY PIN 1 LẦN"
+    ],
+    "from": "TIN VÀO MŨI NGỬI",
+    "to": "CẢM BIẾN · 250K",
+    "illustrationSrc": "img/003-cam-nang-bao-khoi-khi-co/hook-smoke-alarm.jpg",
+    "source": "Gọi 114 khi có cháy · 115 khi cần cấp cứu · Máy phát đặt ngoài trời"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "logoSrc": "img/brand/duong-birken-logo.jpg",
+    "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+    "title": "THEO DÕI @DUONGBIRKEN",
+    "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+    "tag": "#HOWTOLIVEBETTER · MỤC #03 / 785",
+    "badgeText": "114"
+  }
+}

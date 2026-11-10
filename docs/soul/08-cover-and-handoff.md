@@ -41,7 +41,21 @@ at full size.
   "12" and "not Russia" makes people tap to learn which country. Writing the
   explanation closes the gap and steps on the scene that explains it.
 - A small kicker on top saying what this is about.
-- No logo, no channel name.
+- Channel badge (when configured for the series, e.g. `@duongbirken · #howtolivebetter`):
+  tuck directly under the main headline/stamp cluster (`top ≈ 810` when paired with
+  `EditorialPolaroid`, or `top ≈ 1030` without Polaroid), keeping the **bottom-left
+  corner (`y > 1420`) empty** so TikTok's `▷ view-count` overlay never collides with
+  the avatar or handle.
+- **Editorial Polaroid Illustration on Cover (`cover.polaroid`, [default] for *Cẩm nang Sống Đáng Giá*):**
+  Place a custom Editorial Vector Illustration in the lower half of the cover using
+  `<EditorialPolaroid src="img/<NNN-id>/..." caption="..." left={84} top={950} width={832} imageHeight={380} rotate={-1.1} at={-30} />`.
+  This keeps the top half (`y = 280..800`) 100% high-contrast dark ink on cream paper for
+  200 px grid legibility, while the lower half (`y = 950..1412`) shows a compelling visual
+  hook inside the `1:1.29` profile crop (`263..1657`) and ends above `y = 1420`.
+- **Zero FYP-suppressed / shock words (`fypSuppressedWords`, §1c).** Platform OCR reads
+  the cover first: never print `"TỬ VONG"`, `"CHẾT NGƯỜI"`, `"THẦN DƯỢC"`, etc. on a
+  cover. Frame safety or health stakes as a clean curiosity-gap question (`"NGỒI GHẾ SAU
+  Ô TÔ / CÓ CẦN CÀI DÂY?"`).
 
 ### Cover text must stand alone [craft]
 
@@ -114,7 +128,9 @@ from this template (no command generates it). Exactly three parts:
   list them.
 - Captions max **4,000 characters**, and hashtags typed into the same box **count
   toward it**. Few tags: each is a fragile typing step on upload; the channel tag first.
-- **Title, description, cover and hashtags stay clean** of strong words (§1b).
+- **Title, description, cover and hashtags stay clean** of strong words (§1b) and
+  FYP-suppressed words (`fypSuppressedWords`, §1c). `bun run lint <id>` checks both
+  `Cover.tsx` and `out/<id>/caption.txt`.
 - Default: avoid long dashes in descriptions; use commas or colons (they read as
   machine-typed to many viewers).
 - Sources in the description are a channel choice (the ledger is the internal trace).

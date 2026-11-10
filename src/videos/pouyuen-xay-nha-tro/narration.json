@@ -1,0 +1,119 @@
+{
+  "id": "pouyuen-xay-nha-tro",
+  "flow": "D",
+  "visual": [
+    "archive-plate",
+    "globe",
+    "timeline",
+    "text-as-image"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "public/voices/exim-ref.wav",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "PouYuen": "Pao Duyên",
+    "Yue Yuen": "Duê Duyên",
+    "Nike": "Nai kỳ",
+    "Adidas": "A đi đát",
+    "Pou Chen": "Pao Chen",
+    "ECCO": "Éc cô"
+  },
+  "spelling": {
+    "bốn mươi mốt nghìn": "41.000",
+    "năm mươi lăm phần trăm": "55%",
+    "hai mươi ba phẩy năm phần trăm": "23,5%",
+    "ba trăm bảy mươi đô la": "370 USD",
+    "ba mươi phần trăm": "30%",
+    "ba mươi hai phần trăm": "32%",
+    "hai mươi chín tỷ đô la": "29 tỷ USD",
+    "số một": "số 1",
+    "hai mươi mốt đô la": "21 USD",
+    "mười bảy hiệp định": "17 FTA",
+    "mười tám triệu đô la": "18 triệu USD",
+    "tám mươi phần trăm": "80%"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Vì sao PouYuen xin xây nhà trọ cho bốn mươi mốt nghìn công nhân giày?",
+          "fact": "f-0101"
+        },
+        {
+          "text": "Bởi lợi nhuận tập đoàn mẹ Yue Yuen vừa sụt giảm tới năm mươi lăm phần trăm.",
+          "fact": "f-0101"
+        }
+      ]
+    },
+    {
+      "id": "wage-math",
+      "lines": [
+        {
+          "text": "Cộng thêm hai mươi ba phẩy năm phần trăm bảo hiểm, chi phí một công nhân tại Thành phố Hồ Chí Minh chạm mức ba trăm bảy mươi đô la, cao gấp đôi Trung Java của Indonesia.",
+          "fact": "f-0102"
+        },
+        {
+          "text": "Khi tiền trọ ngốn ba mươi phần trăm thu nhập, liên kết địa ốc xây nhà lưu trú là nước cờ nhẹ tài sản để giữ bốn mươi mốt nghìn thợ mà không làm phình quỹ lương.",
+          "fact": "f-0102"
+        }
+      ]
+    },
+    {
+      "id": "paradox",
+      "lines": [
+        {
+          "text": "Nghịch lý là dù tỷ trọng đôi giày của Pou Chen tại Việt Nam giảm xuống ba mươi hai phần trăm, xuất khẩu da giày toàn ngành vẫn lập đỉnh hai mươi chín tỷ đô la.",
+          "fact": "f-0103"
+        },
+        {
+          "text": "Việt Nam giữ ngôi số một toàn cầu cho Nike và Adidas nhờ chuyển sang dòng giày kỹ thuật khó có đơn giá kỷ lục hai mươi mốt đô la một đôi.",
+          "fact": "f-0103"
+        }
+      ]
+    },
+    {
+      "id": "asean-shift",
+      "lines": [
+        {
+          "text": "Sau vụ ECCO đóng cửa xưởng cắt may, các đại bàng không tháo chạy mà đang phân tầng kép giữa các quốc gia.",
+          "fact": "f-0104"
+        },
+        {
+          "text": "Họ giữ bộ não nghiên cứu và đơn hàng khó ở Việt Nam để hưởng mười bảy hiệp định thương mại, còn dồn hàng đại trà sang Indonesia để tiết kiệm mười tám triệu đô la mỗi năm.",
+          "fact": "f-0104"
+        }
+      ]
+    },
+    {
+      "id": "sme-lessons",
+      "lines": [
+        {
+          "text": "Khi khối ngoại nắm tám mươi phần trăm kim ngạch, các xưởng giày vừa và nhỏ nội địa không thể lấy vốn mỏng để đua gia công giá rẻ với Indonesia.",
+          "fact": "f-0105"
+        },
+        {
+          "text": "Lối đi sống khỏe nhất là giữ thợ bằng hạ tầng an cư, làm chủ thiết kế khuôn đế và đi sâu vào ngách giày chăm sóc sức khỏe bàn chân.",
+          "fact": "f-0105"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Theo góc nhìn của anh em làm sản xuất, ngoài bài toán nhà ở, đâu là yếu tố quyết định nhất để doanh nghiệp Việt giữ chân đội ngũ thợ kỹ thuật lành nghề?",
+          "fact": "f-0105"
+        }
+      ]
+    }
+  ]
+}

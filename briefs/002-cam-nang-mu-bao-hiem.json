@@ -1,0 +1,217 @@
+[
+  {
+    "id": "002-cam-nang-mu-bao-hiem",
+    "title": "Luôn đội mũ bảo hiểm khi đi xe máy: 3 lỗ hổng đắt giá từ mũ thời trang và quên cài quai",
+    "theme": "editorial",
+    "flow": "K",
+    "visual": ["text-as-image", "archive-plate"],
+    "language": "vi",
+    "channelBadge": {
+      "logoSrc": "img/brand/duong-birken-logo.jpg",
+      "handle": "@duongbirken",
+      "hashtag": "#howtolivebetter"
+    },
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Exim",
+      "tempo": 1
+    },
+    "pronounce": {
+      "Cochrane": "cốc rên"
+    },
+    "spelling": {
+      "ba lỗ hổng": "3 lỗ hổng",
+      "sáu mươi chín phần trăm": "69%",
+      "sáu trăm nghìn đồng": "600.000đ",
+      "bốn mươi hai phần trăm": "42%",
+      "hai trăm năm mươi nghìn đồng": "250.000đ",
+      "năm giây": "5 giây"
+    },
+    "source": {
+      "id": "s-0014",
+      "title": "Cẩm nang Sống Đáng Giá — Mục 2: Đội mũ bảo hiểm khi đi mô tô, xe gắn máy, xe đạp điện và cài quai đúng quy cách (dẫn Cochrane Liu BC 2008, Luật TTATGT 2024 Điều 33, NĐ 168/2024/NĐ-CP & QCVN 2:2021/BKHCN)",
+      "url": "https://duongbirken.deta.vn/cam-nang",
+      "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp Cochrane Library, Bộ KH&CN, Văn bản QPPL Việt Nam)",
+      "licence": "First-party ebook (duongbirken.deta.vn) & public statutory / systematic-review records",
+      "accessed": "2026-11-10"
+    },
+    "facts": [
+      {
+        "id": "f-0027",
+        "claim": "Tổng quan hệ thống Cochrane (Liu BC và cộng sự, 2008, Helmets for preventing injury in motorcycle riders) cho thấy người đi mô tô đội mũ đạt chuẩn giảm 69% nguy cơ chấn thương vùng đầu (OR 0,31; 95% CI 0,25–0,38) và giảm 42% nguy cơ thương tổn chí mạng (OR 0,58; 95% CI 0,50–0,68); mũ thời trang chỉ có vỏ nhựa mỏng không lõi xốp hấp thụ xung động gần như không bảo vệ được vùng đầu.",
+        "value": "Giảm 69% chấn thương vùng đầu & 42% rủi ro thương tích nghiêm trọng nhất (Cochrane 2008)"
+      },
+      {
+        "id": "f-0028",
+        "claim": "Theo QCVN 2:2021/BKHCN (Thông tư 04/2021/TT-BKHCN), mũ bảo hiểm đạt chuẩn bắt buộc có lõi xốp hấp thụ xung động và gắn dấu hợp quy CR, áp dụng cho người đi mô tô, xe gắn máy, xe đạp máy, xe máy điện và xe đạp điện (mũ chứng nhận theo chuẩn cũ QCVN 2:2008/BKHCN chỉ được lưu thông đến hết 31/12/2024).",
+        "value": "Chuẩn QCVN 2:2021/BKHCN bắt buộc lõi xốp hấp thụ xung động & dấu hợp quy CR"
+      },
+      {
+        "id": "f-0029",
+        "claim": "Điều 33 Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 168/2024/NĐ-CP (điểm h, i khoản 2 Điều 7; điểm b khoản 5 Điều 12, hiệu lực 01/01/2025) quy định người điều khiển và người được chở trên mô tô, xe gắn máy, xe đạp máy, xe đạp điện không đội mũ hoặc đội mà không cài quai đúng quy cách bị phạt từ 400.000 đến 600.000 đồng (ngoại lệ: chở người bệnh đi cấp cứu, trẻ dưới 6 tuổi, áp giải người vi phạm pháp luật).",
+        "value": "Điều 33 Luật TTATGT 2024 & NĐ 168: Phạt 400.000–600.000đ cả khi đội không cài quai"
+      },
+      {
+        "id": "f-0030",
+        "claim": "Số liệu Cochrane (giảm 69% chấn thương đầu, 42% rủi ro nguy hiểm tính mạng) được tính trên người đi mô tô; nhóm xe đạp điện và xe máy điện chưa có nghiên cứu gộp riêng nhưng có cơ chế chấn thương vùng đầu khi va chạm tương đương nên được ngoại suy trực tiếp.",
+        "value": "Cơ chế bảo vệ vùng đầu tương đương cho cả xe máy điện & xe đạp điện"
+      },
+      {
+        "id": "f-0031",
+        "claim": "Một chiếc mũ bảo hiểm đạt chuẩn có giá khoảng 250.000 đến 750.000 đồng và mỗi lần đội kèm cài quai đúng quy cách chỉ mất khoảng 5 giây.",
+        "value": "Chi phí 250.000–750.000đ · Thời gian đội & cài quai khoảng 5 giây"
+      }
+    ],
+    "cover": {
+      "kicker": "CẨM NANG SỐNG ĐÁNG GIÁ · #02",
+      "headline": ["LUÔN ĐỘI MŨ BẢO HIỂM", "KHI ĐI XE MÁY!"],
+      "stat": "-69%",
+      "stamp": "CHUẨN TEM CR · CÀI QUAI 5 GIÂY",
+      "polaroid": {
+        "src": "img/002-cam-nang-mu-bao-hiem/hook-helmet-strap.jpg",
+        "caption": "MŨ HỢP QUY LÕI XỐP CR · CÀI QUAI CHẶT 5 GIÂY"
+      }
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Luôn đội mũ bảo hiểm khi đi xe máy.",
+            "fact": "f-0028"
+          },
+          {
+            "text": "Nhưng đội mũ thời trang hoặc quên cài quai là ba lỗ hổng đắt giá.",
+            "fact": "f-0027"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "kicker": "MỤC #02 · CẨM NANG SỐNG ĐÁNG GIÁ",
+          "headline": ["LUÔN ĐỘI MŨ BẢO HIỂM", "KHI ĐI XE MÁY!"],
+          "mode": "slam",
+          "slamWord": "3 LỖI",
+          "illustrationSrc": "img/002-cam-nang-mu-bao-hiem/hook-helmet-strap.jpg",
+          "subtitle": "Đội mũ thời trang hoặc quên cài quai: 3 lỗ hổng đắt giá",
+          "source": "Mục #2 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn)"
+        }
+      },
+      {
+        "id": "hole1",
+        "lines": [
+          {
+            "text": "Lỗ hổng đầu tiên nằm ở chiếc mũ lưỡi trai mỏng nhẹ, đúng là thoáng đầu và đỡ xẹp tóc khi chạy ra đầu ngõ.",
+            "fact": "f-0028"
+          },
+          {
+            "text": "Nhưng phân tích gộp của Cochrane chứng minh chỉ mũ có lõi xốp đặc đạt chuẩn hợp quy mới giảm sáu mươi chín phần trăm chấn thương vùng đầu, còn nhựa mỏng là có vỏ mà rỗng ruột.",
+            "fact": "f-0027"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "kicker": "LỖ HỔNG #1 · CÓ VỎ RỖNG RUỘT",
+          "headline": ["MŨ THỜI TRANG VỎ MỎNG", "VS MŨ CHUẨN HỢP QUY CR"],
+          "compareImgSrc": "img/002-cam-nang-mu-bao-hiem/shell-vs-eps-foam.jpg",
+          "leftTitle": "MŨ VỎ NHỰA MỎNG",
+          "leftPoints": [
+            "Chỉ có lớp nhựa mỏng che nắng",
+            "Không có lõi xốp hấp thụ xung lực",
+            "Bảo vệ vùng đầu gần như bằng 0"
+          ],
+          "rightTitle": "MŨ CHUẨN TEM CR",
+          "rightPoints": [
+            "Lõi xốp đặc triệt tiêu va đập",
+            "Đạt chuẩn QCVN 2:2021/BKHCN",
+            "Giảm 69% chấn thương vùng đầu"
+          ],
+          "source": "Nguồn: Tổng quan hệ thống Cochrane (Liu BC et al., 2008)"
+        }
+      },
+      {
+        "id": "hole2",
+        "lines": [
+          {
+            "text": "Lỗ hổng thứ hai là thói quen úp mũ lên đầu cho có lệ hoặc đi xe đạp điện mà bỏ lỏng dây quai.",
+            "fact": "f-0029"
+          },
+          {
+            "text": "Theo quy định giao thông đường bộ hiện hành, đội mũ mà không cài quai đúng quy cách vẫn bị phạt tới sáu trăm nghìn đồng, nghĩa là đội đối phó vẫn mất tiền thật.",
+            "fact": "f-0029"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "kicker": "LỖ HỔNG #2 · ĐỘI ĐỐI PHÓ",
+          "headline": ["ĐỘI HỜ KHÔNG CÀI QUAI", "VẪN BỊ PHẠT NHƯ KHÔNG ĐỘI"],
+          "docTitle": "ĐIỀU 33 LUẬT TTATGT 2024",
+          "chartSrc": "img/002-cam-nang-mu-bao-hiem/chin-strap-check.jpg",
+          "quote": "Người điều khiển, người được chở trên xe mô tô, xe gắn máy, xe đạp máy phải đội mũ bảo hiểm đạt chuẩn và cài quai đúng quy cách.",
+          "docSource": "Nghị định 168/2024/NĐ-CP",
+          "stampText": "400K – 600K"
+        }
+      },
+      {
+        "id": "hole3",
+        "lines": [
+          {
+            "text": "Lỗ hổng thứ ba là xem nhẹ vài trăm mét đầu ngõ, dù mặt đường cứng trước cửa nhà chẳng hề êm hơn ngoài quốc lộ.",
+            "fact": "f-0030"
+          },
+          {
+            "text": "Dữ liệu thực chứng cho thấy đội mũ chuẩn giúp giảm bốn mươi hai phần trăm rủi ro thương tích nghiêm trọng nhất, nên chủ quan vì quãng đường ngắn chính là đánh cược sự an toàn.",
+            "fact": "f-0027"
+          }
+        ],
+        "visualSpec": {
+          "kind": "progress-ring",
+          "kicker": "LỖ HỔNG #3 · CHỦ QUAN ĐI GẦN",
+          "headline": ["MỨC GIẢM RỦI RO", "THƯƠNG TÍCH NGHIÊM TRỌNG"],
+          "value": 42,
+          "decimals": 0,
+          "label": "Giảm 42% nguy cơ biến cố nặng nhất (OR 0,58 · Cochrane)",
+          "source": "Cơ chế bảo vệ vùng đầu tương đương cho mô tô & xe đạp điện"
+        }
+      },
+      {
+        "id": "payoff",
+        "lines": [
+          {
+            "text": "Chỉ từ hai trăm năm mươi nghìn đồng cho một chiếc mũ gắn tem hợp quy và năm giây cài quai mỗi chuyến đi, bạn đã khóa chặt lá chắn bảo vệ vùng đầu hiệu quả nhất.",
+            "fact": "f-0031"
+          }
+        ],
+        "visualSpec": {
+          "kind": "strike-replace",
+          "kicker": "KẾT LUẬN · SỐNG ĐÁNG GIÁ",
+          "headline": ["250K – 750K CHO LÕI XỐP CR", "ĐỔI LẤY -69% CHẤN THƯƠNG ĐẦU"],
+          "from": "MŨ ĐỐI PHÓ",
+          "to": "TEM CR · 5 GIÂY",
+          "illustrationSrc": "img/002-cam-nang-mu-bao-hiem/chin-strap-check.jpg",
+          "source": "Tóm tắt 3 lỗi: Vỏ rỗng ruột · Quên cài quai · Chủ quan đi gần"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Hãy gửi ngay video này cho người thân vẫn còn treo chiếc mũ lưỡi trai mỏng trên xe máy mỗi ngày.",
+            "fact": "f-0028"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "logoSrc": "img/brand/duong-birken-logo.jpg",
+          "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+          "title": "THEO DÕI @DUONGBIRKEN",
+          "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+          "tag": "#HOWTOLIVEBETTER · MỤC #02 / 785",
+          "badgeText": "CR"
+        }
+      }
+    ],
+    "caption": "Tổng quan hệ thống của Cochrane (Liu BC và cộng sự, 2008) cho thấy người đi mô tô đội mũ bảo hiểm đạt chuẩn giảm 69% nguy cơ chấn thương vùng đầu (OR 0,31) và giảm 42% rủi ro thương tích nghiêm trọng nhất (OR 0,58), trong khi mũ thời trang chỉ có vỏ nhựa mỏng không lõi xốp gần như không hấp thụ được xung động. Tại Việt Nam, Điều 33 Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 168/2024/NĐ-CP quy định phạt từ 400.000đ đến 600.000đ cả khi đội mũ mà không cài quai đúng quy cách trên mô tô, xe gắn máy và xe đạp điện.\n\nLưu ý về phạm vi dữ liệu: Con số giảm 69% và 42% của Cochrane được tổng hợp trực tiếp trên nhóm người đi mô tô; xe đạp điện và xe máy điện chưa có nghiên cứu gộp riêng nhưng cơ chế va đập vùng đầu khi ngã trên mặt đường tương đương nên được áp dụng cùng nguyên tắc bảo vệ. Mũ đạt chuẩn theo QCVN 2:2021/BKHCN bắt buộc có dấu hợp quy CR (mũ chuẩn cũ QCVN 2:2008 đã hết hạn lưu thông mới từ sau 31/12/2024).",
+    "hashtags": ["#howtolivebetter", "#duongbirken", "#songdanggia", "#mubaohiem", "#nghidinh168"]
+  }
+]
+

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "pouyuen-xay-nha-tro",
+    "title": "Đằng Sau Việc PouYuen Lo Xây Nhà Trọ: Giải Mã Nghịch Lý 29 Tỷ USD & Bàn Cờ Da Giày Châu Á",
+    "theme": "editorial",
+    "flow": "D",
+    "visual": ["archive-plate", "globe", "timeline", "text-as-image"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "PouYuen": "Pao Duyên",
+      "Yue Yuen": "Duê Duyên",
+      "Nike": "Nai kỳ",
+      "Adidas": "A đi đát",
+      "Pou Chen": "Pao Chen",
+      "ECCO": "Éc cô"
+    },
+    "spelling": {
+      "bốn mươi mốt nghìn": "41.000",
+      "năm mươi lăm phần trăm": "55%",
+      "hai mươi ba phẩy năm phần trăm": "23,5%",
+      "ba trăm bảy mươi đô la": "370 USD",
+      "ba mươi phần trăm": "30%",
+      "ba mươi hai phần trăm": "32%",
+      "hai mươi chín tỷ đô la": "29 tỷ USD",
+      "số một": "số 1",
+      "hai mươi mốt đô la": "21 USD",
+      "mười bảy hiệp định": "17 FTA",
+      "mười tám triệu đô la": "18 triệu USD",
+      "tám mươi phần trăm": "80%"
+    },
+    "source": {
+      "id": "s-0101",
+      "title": "PouYuen đề xuất liên kết làm nhà ở công nhân, Báo cáo tài chính Yue Yuen Industrial (0551.HK) & Thống kê xuất khẩu da giày LEFASO 2025-2026",
+      "url": "https://vnexpress.net/pouyuen-de-xuat-lien-ket-doanh-nghiep-bat-dong-san-lam-nha-o-cong-nhan-5142176.html",
+      "publisher": "VnExpress, CafeF (09/11/2026), Yue Yuen Industrial (0551.HK), LEFASO & The Investor",
+      "licence": "Public financial disclosures & trade statistics; cited on frame",
+      "accessed": "2026-11-10"
+    },
+    "facts": [
+      {
+        "id": "f-0101",
+        "claim": "PouYuen Việt Nam (thuộc Tập đoàn Pou Chen, duy trì gần 41.000 lao động tại Bình Tân) kiến nghị TP.HCM cho phép liên kết doanh nghiệp bất động sản xây nhà lưu trú cho công nhân thuê, trong bối cảnh pháp nhân sản xuất Yue Yuen Industrial (doanh thu 8,03 tỷ USD năm 2025) cảnh báo lợi nhuận ròng 9 tháng đầu năm 2026 sụt giảm 50-55% và biên lãi gộp lùi về 18,2%.",
+        "value": "PouYuen (41.000 công nhân Bình Tân) xin liên kết làm nhà trọ khi lợi nhuận Yue Yuen 9T/2026 giảm 50-55%, biên gộp 18,2%"
+      },
+      {
+        "id": "f-0102",
+        "claim": "Tại Vùng I (TP.HCM, Đồng Nai, Bình Dương), khi lương tối thiểu vùng tăng bình quân 7,8% từ 01/01/2027 cộng 23,5% bảo hiểm - công đoàn bắt buộc, tổng chi phí thực trả cho 1 công nhân đạt 330-370 USD/tháng (cao gấp đôi mức 160-200 USD/tháng tại Trung Java, Indonesia), trong khi tiền thuê trọ ngốn 20-30% thu nhập công nhân.",
+        "value": "Chi phí nhân công Vùng I đạt 330-370 USD/tháng (+23,5% BH) vs 160-200 USD/tháng tại Trung Java (Indonesia)"
+      },
+      {
+        "id": "f-0103",
+        "claim": "Trong tổng sản lượng 252,2 triệu đôi/năm của Pou Chen, tỷ trọng Việt Nam giảm từ 46% (2020) xuống 32% (80,7 triệu đôi) còn Indonesia tăng từ 39% lên 54% (136,2 triệu đôi); tuy nhiên theo LEFASO, xuất khẩu da giày Việt Nam năm 2025 vẫn đạt 29 tỷ USD (9T/2026 đạt 21,77 tỷ USD, giữ 52% sản lượng giày Nike và 41% Adidas) nhờ chuyển sang dòng giày kỹ thuật cao với đơn giá xuất xưởng kỷ lục 21,00 USD/đôi (+3,7%).",
+        "value": "Tỷ trọng Pou Chen tại VN giảm 46% -> 32% nhưng xuất khẩu toàn ngành đạt đỉnh 29 tỷ USD nhờ đơn giá 21 USD/đôi"
+      },
+      {
+        "id": "f-0104",
+        "claim": "Sau vụ ECCO đóng cửa nhà máy 1.600 công nhân tại Bàu Bàng (cắt 80 triệu EUR định phí), các tập đoàn đầu ngành (Pou Chen, Feng Tay, Stella, TBS) thực thi chiến lược Phân tầng kép: giữ trung tâm R&D và đơn hàng khó tại Việt Nam để tận dụng 17 FTA, đồng thời dồn công suất mở rộng hàng đại trà sang Trung Java (Indonesia - tiết kiệm 15-18 triệu USD/năm cho mỗi 10.000 công nhân, dân số 284 triệu, GDP 1.480 tỷ USD) và Tamil Nadu (Ấn Độ).",
+        "value": "Chiến lược Phân tầng kép: Giữ R&D & hàng khó tại Việt Nam (17 FTA), mở rộng hàng đại trà sang Trung Java (tiết kiệm 15-18M USD/năm)"
+      },
+      {
+        "id": "f-0105",
+        "claim": "Ba bài học chiến lược cho doanh nghiệp da giày SME nội địa (khi khối FDI nắm 80% kim ngạch 29 tỷ USD): (1) Giữ thợ lành nghề bằng hạ tầng an cư giảm chi phí sinh hoạt và tự động hóa; (2) Không đua gia công biên mỏng với Indonesia; (3) Làm chủ R&D khuôn đế - vật liệu (ODM/OBM) và đi sâu vào phân khúc ngách chăm sóc sức khỏe bàn chân.",
+        "value": "3 bài học cho xưởng giày SME Việt: Hạ tầng an cư giữ thợ · Không đua gia công giá rẻ (FDI nắm 80%) · Đi vào R&D & ngách sức khỏe bàn chân"
+      }
+    ],
+    "cover": {
+      "kicker": "GIẢI MÃ BÁO CÁO TÀI CHÍNH & CHUỖI CUNG ỨNG",
+      "headline": ["ĐẰNG SAU VIỆC POUYUEN", "XIN LÀM NHÀ TRỌ CÔNG NHÂN"],
+      "stat": "29 TỶ USD",
+      "stamp": "BÀN CỜ DA GIÀY CHÂU Á",
+      "mediaSrc": "img/pouyuen-xay-nha-tro/vnexpress-pouyuen-0.jpg",
+      "polaroid": {
+        "src": "img/pouyuen-xay-nha-tro/cover-news-collage.jpg",
+        "caption": "ẢNH BÁO VNEXPRESS & CAFEF · POUYUEN ĐỀ XUẤT XÂY NHÀ TRỌ"
+      }
+    },
+    "channelBadge": {
+      "logoSrc": "img/brand/duong-birken-logo.jpg",
+      "handle": "duongbirken",
+      "hashtag": "#dagiay",
+      "position": "top-left"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Vì sao PouYuen xin xây nhà trọ cho bốn mươi mốt nghìn công nhân giày?",
+            "fact": "f-0101"
+          },
+          {
+            "text": "Bởi lợi nhuận tập đoàn mẹ Yue Yuen vừa sụt giảm tới năm mươi lăm phần trăm.",
+            "fact": "f-0101"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/pouyuen-xay-nha-tro/vnexpress-pouyuen-0.jpg",
+          "kicker": "VNEXPRESS & CAFEF · 11/2026",
+          "headline": ["ĐẰNG SAU VIỆC POUYUEN", "LO XÂY NHÀ TRỌ CÔNG NHÂN"],
+          "docTitle": "YUE YUEN INDUSTRIAL (0551.HK)",
+          "chartSrc": "img/pouyuen-xay-nha-tro/scene1-dossier-news.jpg",
+          "quote": "Lợi nhuận ròng 9T/2026 sụt giảm 50% - 55%, biên lãi gộp gia công giày lùi về 18,2% trước áp lực chi phí nhân công.",
+          "docSource": "Báo cáo Yue Yuen (8,03 tỷ USD) & Đề xuất PouYuen Bình Tân (41.000 lao động)",
+          "stampText": "LÃI GIẢM 55%"
+        }
+      },
+      {
+        "id": "wage-math",
+        "lines": [
+          {
+            "text": "Cộng thêm hai mươi ba phẩy năm phần trăm bảo hiểm, chi phí một công nhân tại Thành phố Hồ Chí Minh chạm mức ba trăm bảy mươi đô la, cao gấp đôi Trung Java của Indonesia.",
+            "fact": "f-0102"
+          },
+          {
+            "text": "Khi tiền trọ ngốn ba mươi phần trăm thu nhập, liên kết địa ốc xây nhà lưu trú là nước cờ nhẹ tài sản để giữ bốn mươi mốt nghìn thợ mà không làm phình quỹ lương.",
+            "fact": "f-0102"
+          }
+        ],
+        "visualSpec": {
+          "kind": "compare-bars",
+          "mediaSrc": "img/pouyuen-xay-nha-tro/cafef-pouyuen-2.jpg",
+          "illustrationSrc": "img/pouyuen-xay-nha-tro/scene2-housing-news.jpg",
+          "kicker": "BÀI TOÁN CHI PHÍ NHÂN CÔNG & NƯỚC CỜ ASSET-LIGHT",
+          "headline": ["CHI PHÍ LƯƠNG VIỆT NAM", "CAO GẤP ĐÔI INDONESIA"],
+          "bars": [
+            {"label": "Trung Java · Indonesia (Thủ phủ mới)", "value": 185},
+            {"label": "Vùng I · Việt Nam (Gồm 23,5% BH)", "value": 370}
+          ],
+          "unit": "$/tháng",
+          "focus": 1,
+          "source": "Tiền trọ ngốn 20-30% thu nhập · Địa ốc xây, PouYuen bao đầu ra 41.000 khách thuê"
+        }
+      },
+      {
+        "id": "paradox",
+        "lines": [
+          {
+            "text": "Nghịch lý là dù tỷ trọng đôi giày của Pou Chen tại Việt Nam giảm xuống ba mươi hai phần trăm, xuất khẩu da giày toàn ngành vẫn lập đỉnh hai mươi chín tỷ đô la.",
+            "fact": "f-0103"
+          },
+          {
+            "text": "Việt Nam giữ ngôi số một toàn cầu cho Nike và Adidas nhờ chuyển sang dòng giày kỹ thuật khó có đơn giá kỷ lục hai mươi mốt đô la một đôi.",
+            "fact": "f-0103"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "mediaSrc": "img/pouyuen-xay-nha-tro/tuoitre-dagiay.jpg",
+          "kicker": "GIẢI MÃ NGHỊCH LÝ SẢN LƯỢNG VS KIM NGẠCH TỶ ĐÔ",
+          "headline": ["GIẢM TỶ TRỌNG ĐÔI GIÀY", "NHƯNG KIM NGẠCH LẬP ĐỈNH"],
+          "compareImgSrc": "img/pouyuen-xay-nha-tro/scene3-export-news.jpg",
+          "leftTitle": "TỶ TRỌNG SỐ ĐÔI GIẢM",
+          "leftPoints": [
+            "Pou Chen VN: 46% xuống 32% (80,7M đôi)",
+            "Indonesia vọt lên 54% (136,2M đôi)",
+            "Rút dần khỏi hàng cắt may phổ thông"
+          ],
+          "rightTitle": "GIÁ TRỊ USD LẬP ĐỈNH",
+          "rightPoints": [
+            "Xuất khẩu đạt 29 tỷ USD (9T/2026: 21,77 tỷ)",
+            "Số 1 toàn cầu của Nike (52%) & Adidas (41%)",
+            "Đơn giá kỷ lục 21 USD/đôi · Giữ trung tâm R&D"
+          ],
+          "source": "Nguồn: Báo cáo Yue Yuen (252,2M đôi), LEFASO, Stella (52%) & TBS Group"
+        }
+      },
+      {
+        "id": "asean-shift",
+        "lines": [
+          {
+            "text": "Sau vụ ECCO đóng cửa xưởng cắt may, các đại bàng không tháo chạy mà đang phân tầng kép giữa các quốc gia.",
+            "fact": "f-0104"
+          },
+          {
+            "text": "Họ giữ bộ não nghiên cứu và đơn hàng khó ở Việt Nam để hưởng mười bảy hiệp định thương mại, còn dồn hàng đại trà sang Indonesia để tiết kiệm mười tám triệu đô la mỗi năm.",
+            "fact": "f-0104"
+          }
+        ],
+        "visualSpec": {
+          "kind": "globe-network",
+          "kicker": "BÀN CỜ CHUỖI CUNG ỨNG CHÂU Á · PHÂN TẦNG KÉP",
+          "headline": ["GIỮ BỘ NÃO R&D Ở VIỆT NAM", "MỞ RỘNG ĐẠI TRÀ SANG INDONESIA"],
+          "fromLonLat": [106.63, 10.82],
+          "toLonLat": [110.42, -7.0],
+          "pins": [
+            {
+              "at": [106.63, 10.82],
+              "label": "Việt Nam (32% · 29 tỷ USD)",
+              "sub": "R&D · Hàng khó 21$/đôi · 17 FTA",
+              "haloKm": 360
+            },
+            {
+              "at": [110.42, -7.0],
+              "label": "Trung Java · Indonesia (54%)",
+              "sub": "Hàng đại trà · Tiết kiệm 18M$/năm",
+              "haloKm": 420
+            },
+            {
+              "at": [80.27, 13.08],
+              "label": "Tamil Nadu · Ấn Độ",
+              "sub": "Vệ tinh mở rộng công suất mới"
+            }
+          ],
+          "statBadge": "10.000 CÔNG NHÂN JAVA TIẾT KIỆM 18 TRIỆU USD/NĂM",
+          "source": "Nguồn: Phân tích chuỗi cung ứng Pou Chen, Feng Tay, Stella & TBS Group"
+        }
+      },
+      {
+        "id": "sme-lessons",
+        "lines": [
+          {
+            "text": "Khi khối ngoại nắm tám mươi phần trăm kim ngạch, các xưởng giày vừa và nhỏ nội địa không thể lấy vốn mỏng để đua gia công giá rẻ với Indonesia.",
+            "fact": "f-0105"
+          },
+          {
+            "text": "Lối đi sống khỏe nhất là giữ thợ bằng hạ tầng an cư, làm chủ thiết kế khuôn đế và đi sâu vào ngách giày chăm sóc sức khỏe bàn chân.",
+            "fact": "f-0105"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/pouyuen-xay-nha-tro/tuoitre-dagiay.jpg",
+          "illustrationSrc": "img/pouyuen-xay-nha-tro/scene5-rd-news.jpg",
+          "kicker": "GÓC NHÌN CÁ NHÂN · 3 BÀI HỌC CHO XƯỞNG GIÀY VIỆT",
+          "headline": ["3 LỐI ĐI SỐNG KHỎE CHO", "DOANH NGHIỆP DA GIÀY SME"],
+          "events": [
+            {
+              "date": "BÀI HỌC 1",
+              "title": "HẠ TẦNG AN CƯ GIỮ THỢ",
+              "detail": "Giảm chi phí sinh hoạt để giữ thợ lành nghề, tự chủ phụ liệu",
+              "stat": "GIỮ THỢ"
+            },
+            {
+              "date": "BÀI HỌC 2",
+              "title": "FDI NẮM 80% KIM NGẠCH",
+              "detail": "Không lấy vốn mỏng đua gia công số lượng lớn với Indonesia",
+              "stat": "BỎ ĐUA RẺ"
+            },
+            {
+              "date": "BÀI HỌC 3",
+              "title": "LÀM CHỦ R&D KHUÔN ĐẾ",
+              "detail": "Nắm khuôn đế ODM/OBM, đi sâu ngách giày chăm sóc bàn chân",
+              "stat": "GIÁ TRỊ CAO",
+              "highlight": true
+            }
+          ],
+          "source": "Góc nhìn Chuyên gia Sản xuất Giày dép & Quản trị SME · duongbirken"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo góc nhìn của anh em làm sản xuất, ngoài bài toán nhà ở, đâu là yếu tố quyết định nhất để doanh nghiệp Việt giữ chân đội ngũ thợ kỹ thuật lành nghề?",
+            "fact": "f-0105"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "logoSrc": "img/brand/duong-birken-logo.jpg",
+          "channelKicker": "KÊNH DUONGBIRKEN · GÓC NHÌN SẢN XUẤT",
+          "title": "THEO DÕI DUONGBIRKEN",
+          "subtitle": "Ngoài bài toán nhà ở, đâu là yếu tố quyết định nhất để giữ chân thợ kỹ thuật lành nghề? Cùng bình luận bên dưới!",
+          "tag": "DUONGBIRKEN · DA GIÀY & SME",
+          "badgeText": "duongbirken"
+        }
+      }
+    ],
+    "caption": "Đằng sau việc PouYuen xin làm nhà trọ cho 41.000 công nhân: Giải mã nghịch lý xuất khẩu giày 29 tỷ USD, bàn cờ Phân tầng kép Việt Nam - Indonesia và 3 lối đi sống khỏe cho xưởng giày SME!",
+    "hashtags": ["#pouyuen", "#dagiay", "#xuatnhapkhau", "#chuoiCungUng", "#quantridoanhnghiep", "#sme"]
+  }
+]

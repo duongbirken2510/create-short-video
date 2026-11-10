@@ -7,10 +7,11 @@ description: Polishes the wording of a short's spoken script without changing wh
 
 **Announce:** "Using sk-style for <id>."
 
-Rules: §3b (`docs/soul/01-voice-and-structure.md`); numbers and phrase lists in
-`docs/soul/thresholds.json` (`maxWordsPerSentence`, `medianWordsPerSentence`,
-`shortSentenceMaxShare`, `bannedPhrases`, `intensifiersMax`, `strongWords`). To
-measure top channels in your niche instead of guessing: `docs/lessons/style-measurement.md`.
+Rules: §1c, §1d, §3b (`docs/soul/01-voice-and-structure.md`); numbers and phrase lists in
+`docs/soul/thresholds.json` (`hookFirstSentenceMaxWords`, `hookMaxWords`, `hookMaxSeconds`,
+`maxWordsPerSentence`, `medianWordsPerSentence`, `shortSentenceMaxShare`, `bannedPhrases`,
+`fypSuppressedWords`, `intensifiersMax`, `strongWords`). To measure top channels in your
+niche instead of guessing: `docs/lessons/style-measurement.md`.
 
 ## Boundary
 

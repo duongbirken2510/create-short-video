@@ -71,5 +71,109 @@
     "attribution": "unknown",
     "accessed": "2026-11-09",
     "note": "bun run beats: 124.293 BPM, first beat 0.153 s, 37% of kick onsets on the grid. Local only, out of git."
+  },
+  {
+    "id": "s-0008",
+    "title": "Báo cáo Xuất nhập khẩu Giày dép Việt Nam & Thị phần Nhập khẩu Hoa Kỳ 2026",
+    "url": "https://www.tiktok.com/@exim.purchasing/video/7705972161445432596",
+    "publisher": "Cục Thống kê & Hiệp hội Da giày Việt Nam (LEFASO)",
+    "licence": "Public statistical trade data; cited on frame",
+    "accessed": "2026-11-09"
+  },
+  {
+    "id": "s-0009",
+    "title": "TikTok Shop áp sát ngôi vương thị phần của Shopee",
+    "url": "https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html",
+    "publisher": "VnExpress Kinh doanh (dẫn báo cáo YouNet ECI, Metric, Momentum Works)",
+    "licence": "Public statistical data / fair news reporting; cited on frame",
+    "accessed": "2026-11-09"
+  },
+  {
+    "id": "s-0010",
+    "title": "Có doanh nghiệp trả 70 triệu đồng/tháng để hút thợ xây & Nghị quyết dự toán ngân sách Nhà nước năm 2027",
+    "url": "https://cafef.vn/co-doanh-nghiep-tra-70-trieu-dong-thang-de-hut-tho-xay-nha-thau-khac-bat-luc-nhin-nguoi-lao-dong-roi-di-188261109105527351.chn",
+    "publisher": "CafeF (Phỏng vấn Chủ tịch VACC Nguyễn Quốc Hiệp) & VnExpress (09/11/2026)",
+    "licence": "Public statistical data / fair news commentary; cited on frame",
+    "accessed": "2026-11-09"
+  },
+  {
+    "id": "s-0011",
+    "title": "Tê Bì Chân Ở Người Tiểu Đường Về Đêm: 5 Cách Giảm Châm Chích (Tham chiếu ADA 2024, IWGDF 2023 & QĐ 5481/QĐ-BYT)",
+    "url": "https://giaytieuduong.com/blog/te-bi-chan-tieu-duong",
+    "publisher": "Giày Tiểu Đường TIDU — Ban Biên Tập Y Khoa (ADA 2024, IWGDF 2023, Bộ Y tế)",
+    "licence": "First-party brand medical guide (giaytieuduong.com)",
+    "accessed": "2026-11-09"
+  },
+  {
+    "id": "s-0012",
+    "title": "Cẩm nang Sống Đáng Giá — Mục 1: Thắt dây an toàn, cả ghế trước lẫn ghế sau (dẫn NHTSA Kahane 2015, dữ liệu tử vong Mỹ 2022, WHO, Bộ Công an VN 2025, Luật TTATGT 2024 & NĐ 168/2024/NĐ-CP)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp NHTSA, WHO, Bộ Công an, Văn bản QPPL Việt Nam)",
+    "licence": "First-party ebook (duongbirken.deta.vn) & public government statistical / statutory records",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0013",
+    "title": "Ảnh đại diện / Logo kênh chính thức @duongbirken (public/img/brand/duong-birken-logo.jpg)",
+    "url": "https://www.tiktok.com/@duongbirken",
+    "publisher": "Dương Birken (@duongbirken)",
+    "licence": "First-party channel logo/avatar, all rights owned by user",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0014",
+    "title": "Cẩm nang Sống Đáng Giá — Mục 2: Đội mũ bảo hiểm khi đi mô tô, xe gắn máy, xe đạp điện và cài quai đúng quy cách (dẫn Cochrane Liu BC 2008, Luật TTATGT 2024 Điều 33, NĐ 168/2024/NĐ-CP & QCVN 2:2021/BKHCN)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp Cochrane Library, Bộ KH&CN, Văn bản QPPL Việt Nam)",
+    "licence": "First-party ebook (duongbirken.deta.vn) & public statutory / systematic-review records",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0015",
+    "title": "Cẩm nang Sống Đáng Giá — Mục 3: Lắp đầu báo khói và đầu báo CO khi cần; không chạy máy phát điện hay đốt than trong nhà (dẫn Marshall SW 1998 JAMA, USFA 2018–2020, Bộ Công an 2025, BV Bạch Mai & CDC)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp JAMA, USFA, Bộ Công an VN, Bệnh viện Bạch Mai, CDC)",
+    "licence": "First-party ebook (duongbirken.deta.vn) & public government / medical-guideline records",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0016",
+    "title": "Cẩm nang Sống Đáng Giá — Mục 4: Thay dây dẫn gas trước khi nó nứt, không tự tháo van hay tự sang gas, chỉ nhận bình còn niêm phong (dẫn Điều 20 Luật PCCC & CNCH 2024, Điều 32 Nghị định 87/2018/NĐ-CP & Petrolimex Gas)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp Luật PCCC & CNCH 55/2024/QH15, Nghị định 87/2018/NĐ-CP, Petrolimex Gas)",
+    "licence": "First-party ebook (duongbirken.deta.vn) & public Vietnamese statutory records",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0017",
+    "title": "Bộ 4 tranh minh họa Editorial cho Tập #004 (public/img/004-cam-nang-an-toan-bep-gas/{hook-gas-spark,hose-anti-rodent,cylinder-seal-check,kitchen-safe-setup}.jpg)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken (@duongbirken) · First-party Editorial Illustrations",
+    "licence": "First-party original illustration assets created for @duongbirken",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0018",
+    "title": "Bộ 3 tranh minh họa Editorial cho Tập #002 (public/img/002-cam-nang-mu-bao-hiem/{hook-helmet-strap,shell-vs-eps-foam,chin-strap-check}.jpg)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken (@duongbirken) · First-party Editorial Illustrations",
+    "licence": "First-party original illustration assets created for @duongbirken",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0019",
+    "title": "Bộ 3 tranh minh họa Editorial cho Tập #003 (public/img/003-cam-nang-bao-khoi-khi-co/{hook-smoke-alarm,charcoal-closed-room,generator-outside}.jpg)",
+    "url": "https://duongbirken.deta.vn/cam-nang",
+    "publisher": "Dương Birken (@duongbirken) · First-party Editorial Illustrations",
+    "licence": "First-party original illustration assets created for @duongbirken",
+    "accessed": "2026-11-10"
+  },
+  {
+    "id": "s-0101",
+    "title": "PouYuen đề xuất liên kết làm nhà ở công nhân, Báo cáo tài chính Yue Yuen Industrial (0551.HK) & Thống kê xuất khẩu da giày LEFASO 2025-2026",
+    "url": "https://vnexpress.net/pouyuen-de-xuat-lien-ket-doanh-nghiep-bat-dong-san-lam-nha-o-cong-nhan-5142176.html",
+    "publisher": "VnExpress, CafeF (09/11/2026), Yue Yuen Industrial (0551.HK), LEFASO & The Investor",
+    "licence": "Public financial disclosures & trade statistics; cited on frame",
+    "accessed": "2026-11-10"
   }
 ]

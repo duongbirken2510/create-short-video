@@ -83,6 +83,13 @@ alternatives only because the alternatives were refuted by data.
 - **A private upload that never went public did not count as a duplicate** (one case).
 - **Do not post private planning to flip it public**: TikTok cannot change visibility of a
   posted video, so "flipping" is a second upload, i.e. a duplicate (§11d).
+- **Keep covers, 3-second hooks, voiceovers and captions free of OCR/STT sensitivity
+  triggers (`fypSuppressedWords`, §1c).** Educational safety, medical or finance posts
+  that print `"TỬ VONG"`, `"CHẾT NGƯỜI"`, `"THẦN DƯỢC"` or `"CAM KẾT LỢI NHUẬN"` on the
+  cover or hook frame risk silent *Sensitive / Mature Theme* classification (0% For You,
+  no strike notification, and dragging down the account's eligible-post ratio). Reframe
+  with calm institutional language and curiosity-gap questions; `bun run lint <id>`
+  enforces this across all four surfaces.
 
 ## How to keep testing
 

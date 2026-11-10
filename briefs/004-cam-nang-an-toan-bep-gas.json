@@ -1,0 +1,258 @@
+[
+  {
+    "id": "004-cam-nang-an-toan-bep-gas",
+    "title": "Hãy thay dây dẫn gas trước khi nó nứt: 3 nguyên tắc khóa van, thử kín và xử lý rò gas không phát tia lửa điện",
+    "theme": "editorial",
+    "flow": "A",
+    "visual": ["text-as-image", "archive-plate"],
+    "language": "vi",
+    "channelBadge": {
+      "logoSrc": "img/brand/duong-birken-logo.jpg",
+      "handle": "@duongbirken",
+      "hashtag": "#howtolivebetter"
+    },
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Exim",
+      "tempo": 1
+    },
+    "pronounce": {
+      "gas": "ga"
+    },
+    "spelling": {
+      "khoản mười Điều ba mươi hai": "Khoản 10 Điều 32",
+      "Nghị định tám mươi bảy": "NĐ 87/2018/NĐ-CP",
+      "mười hai ký": "12 kg",
+      "Khoản chín Điều ba mươi hai": "Khoản 9 Điều 32",
+      "Điều hai mươi": "Điều 20",
+      "một một bốn": "114"
+    },
+    "source": {
+      "id": "s-0016",
+      "title": "Cẩm nang Sống Đáng Giá — Mục 4: Thay dây dẫn gas trước khi nó nứt, không tự tháo van hay tự sang gas, chỉ nhận bình còn niêm phong (dẫn Điều 20 Luật PCCC & CNCH 2024, Điều 32 Nghị định 87/2018/NĐ-CP & Petrolimex Gas)",
+      "url": "https://duongbirken.deta.vn/cam-nang",
+      "publisher": "Dương Birken · Cẩm nang Sống Đáng Giá (tổng hợp Luật PCCC & CNCH 55/2024/QH15, Nghị định 87/2018/NĐ-CP, Petrolimex Gas)",
+      "licence": "First-party ebook (duongbirken.deta.vn) & public Vietnamese statutory records",
+      "accessed": "2026-11-10"
+    },
+    "facts": [
+      {
+        "id": "f-0038",
+        "claim": "Dây dẫn gas bằng cao su dùng lâu ngày bị cứng, nứt hoặc bị chuột cắn là vị trí rò rỉ khí gas phổ biến nhất trong nhà ở; chi phí thay một sợi dây dẫn gas mới chỉ từ vài chục đến vài trăm nghìn đồng (thay định kỳ sau vài năm hoặc thay ngay khi thấy cứng, nứt, chuột cắn).",
+        "value": "Dây dẫn gas vài chục – vài trăm nghìn đồng · Điểm rò rỉ phổ biến nhất do nứt cứng hoặc chuột cắn"
+      },
+      {
+        "id": "f-0039",
+        "claim": "Khoản 10 Điều 32 Nghị định 87/2018/NĐ-CP về kinh doanh khí quy định phụ kiện và ống mềm dẫn khí LPG dùng cho hộ gia đình bắt buộc phải là loại chống được sự xâm hại của loài gặm nhấm.",
+        "value": "Khoản 10 Điều 32 Nghị định 87/2018/NĐ-CP: Ống mềm dẫn gas phải chống được loài gặm nhấm"
+      },
+      {
+        "id": "f-0040",
+        "claim": "Khoản 8 và khoản 9 Điều 32 Nghị định 87/2018/NĐ-CP quy định cửa hàng bán lẻ gas chai chỉ được bán bình còn nguyên niêm phong, đúng khối lượng và nhãn mác (bình dân dụng 12 kg giá tham khảo khoảng 350.000–416.000 đồng), đồng thời sau khi lắp hoặc thay bình phải kiểm tra độ kín của van, đầu nối và ống mềm trước sự chứng kiến của khách hàng và ký biên bản giao nhận; không mua bình gas mini đã sang chiết lại từ bình lớn.",
+        "value": "Khoản 8 & 9 Điều 32 NĐ 87/2018: Bình 12 kg (350k–416k) phải nguyên niêm phong & thợ bắt buộc thử kín trước mặt khách"
+      },
+      {
+        "id": "f-0041",
+        "claim": "Khi ngửi thấy mùi gas rò rỉ trong nhà, quy trình an toàn bắt buộc là: khóa ngay van bình gas, mở cửa thông gió tự nhiên, tuyệt đối không bật hay tắt công tắc điện, không bật quạt, không dùng bật lửa (để tránh phát sinh tia lửa điện gây cháy), đi ra khỏi nhà rồi gọi đại lý gas hoặc số 114 (Khoản 11 Điều 32 Nghị định 87/2018/NĐ-CP).",
+        "value": "Khi rò gas: Khóa van · Mở cửa tự nhiên · Tuyệt đối không bấm công tắc điện hay bật quạt · Gọi 114"
+      },
+      {
+        "id": "f-0042",
+        "claim": "Điều 20 khoản 1 điểm b Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15 quy định nhà ở phải bố trí bếp đun nấu bảo đảm an toàn và không để vật, chất dễ cháy, nổ gần nguồn lửa, nguồn nhiệt; người dân không tự tháo van hay tự sửa đường ống mà phải gọi thợ của đại lý.",
+        "value": "Điều 20 Luật PCCC & CNCH 2024: Bố trí bếp an toàn, cách xa vật dễ bắt lửa · Không tự tháo van"
+      }
+    ],
+    "cover": {
+      "polaroid": {
+        "src": "img/004-cam-nang-an-toan-bep-gas/hook-gas-spark.jpg",
+        "caption": "DÂY NỨT RÒ KHÍ · CẤM BẬT QUẠT & CÔNG TẮC ĐIỆN"
+      },
+      "kicker": "CẨM NANG SỐNG ĐÁNG GIÁ · #04",
+      "headline": ["HÃY THAY DÂY DẪN GAS", "TRƯỚC KHI NÓ NỨT!"],
+      "stat": "0 TIA LỬA",
+      "stamp": "CẤM BẬT QUẠT KHI RÒ GAS · GỌI 114"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Hãy thay dây dẫn gas trước khi nó nứt.",
+            "fact": "f-0038"
+          },
+          {
+            "text": "Vì khi rò gas, thói quen bật quạt thông gió lại phát ra tia lửa điện.",
+            "fact": "f-0041"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "illustrationSrc": "img/004-cam-nang-an-toan-bep-gas/hook-gas-spark.jpg",
+          "kicker": "MỤC #04 · CẨM NANG SỐNG ĐÁNG GIÁ",
+          "headline": ["HÃY THAY DÂY DẪN GAS", "TRƯỚC KHI NÓ NỨT!"],
+          "mode": "slam",
+          "slamWord": "TIA LỬA",
+          "subtitle": "Khi rò gas, bấm công tắc điện hay bật quạt sẽ phát tia lửa điện",
+          "source": "Mục #4 · Cẩm nang Sống Đáng Giá (duongbirken.deta.vn)"
+        }
+      },
+      {
+        "id": "reason1",
+        "lines": [
+          {
+            "text": "Nguyên tắc số một nằm ở sợi dây dẫn khuất sau tủ bếp, nơi cao su dễ nứt cứng hoặc bị chuột cắn.",
+            "fact": "f-0038"
+          },
+          {
+            "text": "Khoản mười Điều ba mươi hai Nghị định tám mươi bảy về kinh doanh khí quy định ống mềm bắt buộc phải chống được loài gặm nhấm.",
+            "fact": "f-0039"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "kicker": "NGUYÊN TẮC #1 · DÂY DẪN SAU TỦ BẾP",
+          "headline": ["THAY DÂY NGAY KHI CỨNG NỨT", "CHỌN ỐNG CHỐNG CHUỘT CẮN"],
+          "docTitle": "KHOẢN 10 ĐIỀU 32 · NĐ 87/2018",
+          "chartSrc": "img/004-cam-nang-an-toan-bep-gas/hose-anti-rodent.jpg",
+          "quote": "Phụ kiện, ống mềm dẫn khí dùng cho hộ gia đình phải là loại chống được sự xâm hại của loài gặm nhấm.",
+          "docSource": "Nghị định 87/2018/NĐ-CP",
+          "stampText": "CHỐNG CHUỘT"
+        }
+      },
+      {
+        "id": "reason2",
+        "lines": [
+          {
+            "text": "Nguyên tắc số hai là không dùng bình mini sang chiết lại và từ chối bình mười hai ký nếu đã mất màng niêm phong.",
+            "fact": "f-0040"
+          },
+          {
+            "text": "Khoản chín Điều ba mươi hai buộc người giao bình phải thử độ kín của van và dây dẫn trước mặt bạn rồi mới ký biên bản.",
+            "fact": "f-0040"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "kicker": "NGUYÊN TẮC #2 · KHI ĐỔI BÌNH GAS 12KG",
+          "headline": ["NHẬN BÌNH QUA LOA", "VS KIỂM TRA ĐỘ KÍN TẠI CHỖ"],
+          "compareImgSrc": "img/004-cam-nang-an-toan-bep-gas/cylinder-seal-check.jpg",
+          "leftTitle": "SAI LẦM DỄ MẮC",
+          "leftPoints": [
+            "Nhận bình đã bóc mất màng niêm phong",
+            "Dùng bình gas mini sang chiết lại",
+            "Để thợ lắp xong tự về không thử kín"
+          ],
+          "rightTitle": "QUYỀN CỦA NGƯỜI MUA",
+          "rightPoints": [
+            "Bình 12kg (350K–416K) nguyên niêm phong",
+            "Thợ thử kín van & dây trước mặt khách",
+            "Ký biên bản giao nhận an toàn"
+          ],
+          "source": "Nguồn: Khoản 8 & Khoản 9 Điều 32 Nghị định 87/2018/NĐ-CP"
+        }
+      },
+      {
+        "id": "reason3",
+        "lines": [
+          {
+            "text": "Nguyên tắc số ba là không tự tháo van hay tự siết lại đường ống mà phải gọi thợ chuyên môn của đại lý.",
+            "fact": "f-0042"
+          },
+          {
+            "text": "Điều hai mươi Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ yêu cầu bố trí bếp an toàn, tránh xa các vật dễ bắt lửa.",
+            "fact": "f-0042"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "kicker": "NGUYÊN TẮC #3 · LUẬT PCCC & CNCH 2024",
+          "headline": ["KHÔNG TỰ Ý THÁO VAN GAS", "BỐ TRÍ BẾP XA VẬT DỄ CHÁY"],
+          "docTitle": "ĐIỀU 20 LUẬT PCCC & CNCH 2024",
+          "chartSrc": "img/004-cam-nang-an-toan-bep-gas/kitchen-safe-setup.jpg",
+          "quote": "Bố trí bếp đun nấu bảo đảm an toàn; không để vật, chất dễ cháy, nổ gần nguồn lửa, nguồn nhiệt.",
+          "docSource": "Luật số 55/2024/QH15",
+          "stampText": "GỌI ĐẠI LÝ"
+        }
+      },
+      {
+        "id": "context",
+        "lines": [
+          {
+            "text": "Nguy hiểm nhất là phản xạ bấm công tắc đèn hoặc bật quạt ngay khi ngửi thấy mùi gas trong nhà.",
+            "fact": "f-0041"
+          },
+          {
+            "text": "Hãy khóa ngay van bình, mở cửa thông gió tự nhiên, tuyệt đối không chạm vào công tắc điện rồi ra ngoài gọi một một bốn.",
+            "fact": "f-0041"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "kicker": "QUY TRÌNH 4 BƯỚC KHI NGỬI THẤY MÙI GAS",
+          "headline": ["TUYỆT ĐỐI KHÔNG BẤM CÔNG TẮC", "KHÓA VAN · MỞ CỬA · GỌI 114"],
+          "events": [
+            {
+              "date": "BƯỚC 1",
+              "title": "KHÓA NGAY VAN BÌNH GAS",
+              "detail": "Xoay khóa van cổ bình để chặn nguồn khí rò rỉ thêm ra phòng bếp",
+              "stat": "KHÓA VAN"
+            },
+            {
+              "date": "BƯỚC 2",
+              "title": "CẤM BẬT/TẮT CÔNG TẮC ĐIỆN & QUẠT",
+              "detail": "Mở toang cửa sổ tự nhiên; không chạm công tắc điện, quạt hay bật lửa",
+              "stat": "0 TIA LỬA",
+              "highlight": true
+            },
+            {
+              "date": "BƯỚC 3",
+              "title": "RA KHỎI NHÀ & GỌI ĐẠI LÝ / 114",
+              "detail": "Di chuyển ra ngoài thoáng khí rồi mới dùng điện thoại gọi thợ hoặc 114",
+              "stat": "GỌI 114"
+            }
+          ],
+          "source": "Nguồn: Khoản 11 Điều 32 Nghị định 87/2018/NĐ-CP & Hướng dẫn PCCC"
+        }
+      },
+      {
+        "id": "payoff",
+        "lines": [
+          {
+            "text": "Chỉ từ vài chục nghìn đồng thay dây chống chuột cắn và bắt thợ thử kín mỗi lần đổi bình, bạn đã chặn đứng rủi ro rò khí từ gốc.",
+            "fact": "f-0038"
+          }
+        ],
+        "visualSpec": {
+          "kind": "strike-replace",
+          "kicker": "KẾT LUẬN · SỐNG ĐÁNG GIÁ",
+          "headline": ["THAY DÂY CHỐNG CHUỘT CẮN", "THỬ KÍN VAN TRƯỚC KHI KÝ NHẬN"],
+          "from": "TỰ THÁO VAN",
+          "to": "THỬ KÍN · 114",
+          "illustrationSrc": "img/004-cam-nang-an-toan-bep-gas/kitchen-safe-setup.jpg",
+          "source": "Dây dẫn vài chục – vài trăm nghìn · Quyền yêu cầu thợ thử kín miễn phí"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Hãy gửi ngay video này cho người thân ở nhà thường nhận bình gas mà quên bắt thợ kiểm tra độ kín của van.",
+            "fact": "f-0040"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "logoSrc": "img/brand/duong-birken-logo.jpg",
+          "channelKicker": "TIKTOK @DUONGBIRKEN · #HOWTOLIVEBETTER",
+          "title": "THEO DÕI @DUONGBIRKEN",
+          "subtitle": "Cẩm nang Sống Đáng Giá (785 mục) · duongbirken.deta.vn/cam-nang",
+          "tag": "#HOWTOLIVEBETTER · MỤC #04 / 785",
+          "badgeText": "114"
+        }
+      }
+    ],
+    "caption": "Dây dẫn gas bằng cao su nằm khuất sau tủ bếp bị lão hóa, nứt cứng hoặc chuột cắn là vị trí rò rỉ phổ biến nhất trong gia đình. Theo Điều 32 Nghị định 87/2018/NĐ-CP về kinh doanh khí, cửa hàng bán lẻ gas chai bắt buộc phải giao bình còn nguyên niêm phong, dùng ống mềm chống được loài gặm nhấm (khoản 10), và sau khi lắp đặt phải kiểm tra độ kín của van, đầu nối, ống mềm trước sự chứng kiến của khách hàng rồi mới ký biên bản giao nhận (khoản 9). Điều 20 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024 cũng quy định khu vực bếp đun nấu không để vật dễ bắt lửa gần nguồn nhiệt.\n\nLưu ý thực tế về phạm vi dữ liệu: Hiện chưa có thống kê định lượng đo riêng tỷ lệ giảm sự cố khi thay dây dẫn đúng hạn, và pháp luật không ấn định cứng số năm phải thay dây mà phụ thuộc vào tình trạng thực tế (thấy cứng, nứt, chuột cắn là thay ngay, chi phí chỉ vài chục đến vài trăm nghìn đồng). Khi ngửi thấy mùi gas: khóa van bình, mở cửa thông gió tự nhiên, tuyệt đối không bật/tắt công tắc điện hay bật quạt để tránh phát tia lửa điện, ra khỏi nhà rồi gọi đại lý hoặc 114.",
+    "hashtags": ["#howtolivebetter", "#duongbirken", "#songdanggia", "#antoanbepgas", "#phongchaychuachay"]
+  }
+]
+

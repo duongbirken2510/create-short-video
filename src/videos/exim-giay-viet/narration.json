@@ -1,0 +1,82 @@
+{
+  "id": "exim-giay-viet",
+  "flow": "L",
+  "visual": [
+    "news-photo",
+    "archive-plate"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "public/voices/exim-ref.wav",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "USD": "đô la Mỹ"
+  },
+  "spelling": {},
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Giày dép Việt Nam vừa vượt Trung Quốc để trở thành nhà cung cấp lớn nhất tại thị trường Hoa Kỳ.",
+          "fact": "f-0005"
+        },
+        {
+          "text": "Thế nhưng xuất khẩu giày dép của cả nước lại tăng rất chậm, chuyện nghịch lý này thực chất là thế nào?",
+          "fact": "f-0007"
+        }
+      ]
+    },
+    {
+      "id": "stat-vn",
+      "lines": [
+        {
+          "text": "Trong ba tháng đầu năm 2026, giày dép Việt Nam chiếm bốn mươi phẩy hai mươi bốn phần trăm thị phần nhập khẩu vào Hoa Kỳ, tăng vọt từ mức ba mươi ba phẩy tám mươi bốn phần trăm.",
+          "fact": "f-0005"
+        }
+      ]
+    },
+    {
+      "id": "stat-cn",
+      "lines": [
+        {
+          "text": "Cùng kỳ đó, thị phần của Trung Quốc tại Mỹ rơi mạnh từ ba mươi ba phẩy chín mươi tư phần trăm xuống chỉ còn mười tám phẩy hai mươi bảy phần trăm.",
+          "fact": "f-0006"
+        }
+      ]
+    },
+    {
+      "id": "stat-total",
+      "lines": [
+        {
+          "text": "Trong khi đó theo Cục Thống kê, mười tháng năm 2026 cả nước xuất khẩu hơn hai mươi phẩy hai mươi tư tỷ USD giày dép, chỉ tăng một phẩy tám phần trăm.",
+          "fact": "f-0007"
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "lines": [
+        {
+          "text": "Theo Hiệp hội Da giày, một thị trường tăng nhanh chưa chắc kéo cả ngành tăng nhanh, nên đọc số liệu phải nhìn cả thị trường lẫn cả nước.",
+          "fact": "f-0008"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Theo dõi kênh để mỗi ngày đọc một câu chuyện xuất nhập khẩu bằng số liệu thật."
+        }
+      ]
+    }
+  ]
+}

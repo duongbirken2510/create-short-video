@@ -4,35 +4,1091 @@
     "claim": "Sunlight looks white, but it is made up of all the colours of the rainbow",
     "value": "white light = all colours",
     "status": "verified",
-    "sources": ["s-0001"],
+    "sources": [
+      "s-0001"
+    ],
     "checkedAt": "2026-11-05",
-    "usedIn": [{"video": "example", "scenes": ["hook", "problem"]}]
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "hook",
+          "problem"
+        ]
+      }
+    ]
   },
   {
     "id": "f-0002",
     "claim": "Blue light travels in shorter waves than red light",
     "value": "blue wavelength < red wavelength",
     "status": "verified",
-    "sources": ["s-0001"],
+    "sources": [
+      "s-0001"
+    ],
     "checkedAt": "2026-11-05",
-    "usedIn": [{"video": "example", "scenes": ["layer1"]}]
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "layer1"
+        ]
+      }
+    ]
   },
   {
     "id": "f-0003",
     "claim": "The gas molecules in the air scatter blue light in all directions more than the other colours, which is why the sky looks blue most of the time",
     "value": "blue is scattered most",
     "status": "verified",
-    "sources": ["s-0001"],
+    "sources": [
+      "s-0001"
+    ],
     "checkedAt": "2026-11-05",
-    "usedIn": [{"video": "example", "scenes": ["layer2", "hardest"]}]
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "layer2",
+          "hardest"
+        ]
+      }
+    ]
   },
   {
     "id": "f-0004",
     "claim": "Near the horizon the sky looks lighter blue or white, because that light has passed through more air and its blue has been scattered many times in many directions",
     "value": "horizon sky paler than overhead",
     "status": "verified",
-    "sources": ["s-0001"],
+    "sources": [
+      "s-0001"
+    ],
     "checkedAt": "2026-11-05",
-    "usedIn": [{"video": "example", "scenes": ["payoff"]}]
+    "usedIn": [
+      {
+        "video": "example",
+        "scenes": [
+          "payoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0005",
+    "claim": "Trong 3 tháng đầu năm 2026, thị phần giày dép Việt Nam nhập khẩu vào Hoa Kỳ đạt 40,24%, tăng từ mức 33,84% và vượt qua Trung Quốc để trở thành nhà cung cấp lớn nhất.",
+    "value": "40,24% thị phần tại Mỹ (tăng từ 33,84%)",
+    "status": "verified",
+    "sources": [
+      "s-0008"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "exim-giay-viet",
+        "scenes": [
+          "hook",
+          "stat-vn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0006",
+    "claim": "Cùng kỳ 3 tháng đầu năm 2026, thị phần giày dép Trung Quốc tại thị trường Hoa Kỳ giảm mạnh từ 33,94% xuống còn 18,27%.",
+    "value": "18,27% thị phần Trung Quốc tại Mỹ (giảm từ 33,94%)",
+    "status": "verified",
+    "sources": [
+      "s-0008"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "exim-giay-viet",
+        "scenes": [
+          "stat-cn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0007",
+    "claim": "Theo Cục Thống kê, luỹ kế 10 tháng năm 2026, tổng kim ngạch xuất khẩu giày dép cả nước đạt khoảng 20,24 tỷ USD, chỉ tăng 1,8% so với cùng kỳ.",
+    "value": "20,24 tỷ USD sau 10 tháng (+1,8%)",
+    "status": "verified",
+    "sources": [
+      "s-0008"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "exim-giay-viet",
+        "scenes": [
+          "hook",
+          "stat-total"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0008",
+    "claim": "Theo Hiệp hội Da giày, dù thị trường Mỹ tăng trưởng tốt nhưng sức mua tại các thị trường lớn khác phục hồi chậm, khiến tổng xuất khẩu toàn ngành chỉ nhích nhẹ hơn 1%.",
+    "value": "Một thị trường tăng nhanh chưa kéo cả ngành tăng nhanh",
+    "status": "verified",
+    "sources": [
+      "s-0008"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "exim-giay-viet",
+        "scenes": [
+          "lesson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0009",
+    "claim": "Quý III/2026, GMV trên Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng, thu hẹp khoảng cách xuống còn 4.300 tỷ đồng.",
+    "value": "Shopee 74.400 tỷ (+8%) vs TikTok Shop 70.100 tỷ (+60%)",
+    "status": "verified",
+    "sources": [
+      "s-0009"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tiktok-shopee-editorial",
+        "scenes": [
+          "gmv-gap"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-darkdata",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-globe",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-map",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-timeline",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-archive",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-kinetic",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-mix",
+        "scenes": [
+          "hook",
+          "gmv-bars"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0010",
+    "claim": "Theo Metric, chênh lệch thị phần giữa Shopee và TikTok Shop thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+    "value": "Chênh lệch thị phần giảm từ 14,3% xuống 1,7%",
+    "status": "verified",
+    "sources": [
+      "s-0009"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tiktok-shopee-editorial",
+        "scenes": [
+          "hook",
+          "share-shrink"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-darkdata",
+        "scenes": [
+          "gap-strike"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-globe",
+        "scenes": [
+          "gap-strike"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-map",
+        "scenes": [
+          "gap-strike"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-timeline",
+        "scenes": [
+          "gap-strike"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-archive",
+        "scenes": [
+          "gap-strike"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-kinetic",
+        "scenes": [
+          "gap-strike"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-mix",
+        "scenes": [
+          "gap-strike"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0011",
+    "claim": "TikTok Shop nắm 6/10 ngành hàng doanh số cao nhất thị trường (như thời trang, làm đẹp), còn Shopee giữ ưu thế ở 4/10 ngành (điện gia dụng, nhà cửa, điện thoại) và FMCG.",
+    "value": "TikTok Shop dẫn đầu 6/10 ngành hàng lớn nhất",
+    "status": "verified",
+    "sources": [
+      "s-0009"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tiktok-shopee-editorial",
+        "scenes": [
+          "category-battle"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-darkdata",
+        "scenes": [
+          "category-grid"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-globe",
+        "scenes": [
+          "category-grid"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-map",
+        "scenes": [
+          "category-grid"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-timeline",
+        "scenes": [
+          "category-grid"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-archive",
+        "scenes": [
+          "category-grid"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-kinetic",
+        "scenes": [
+          "category-grid"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-mix",
+        "scenes": [
+          "category-grid"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0012",
+    "claim": "Theo Momentum Works, thương mại dựa trên nội dung (content commerce) đạt 49,7 tỷ USD, chiếm 32% GMV các sàn ở Đông Nam Á.",
+    "value": "Content commerce đạt 49,7 tỷ USD (32% GMV Đông Nam Á)",
+    "status": "verified",
+    "sources": [
+      "s-0009"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tiktok-shopee-editorial",
+        "scenes": [
+          "content-commerce",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-darkdata",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-globe",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-map",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-timeline",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-archive",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-kinetic",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      },
+      {
+        "video": "tiktok-shopee-mix",
+        "scenes": [
+          "sea-ring",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0013",
+    "claim": "Theo ông Nguyễn Quốc Hiệp, Chủ tịch Hiệp hội các nhà thầu xây dựng Việt Nam (VACC) trên CafeF (09/11/2026), xuất hiện doanh nghiệp trả 65-70 triệu đồng/tháng để hút thợ lành nghề và vận hành máy, gấp hơn 2 lần mặt bằng 28-30 triệu đồng/tháng.",
+    "value": "Lương hút thợ 65-70 triệu/tháng vs mặt bằng 28-30 triệu/tháng",
+    "status": "verified",
+    "sources": [
+      "s-0010"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tho-xay-70-trieu",
+        "scenes": [
+          "hook"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0014",
+    "claim": "Quốc hội thông qua Nghị quyết dự toán ngân sách Nhà nước năm 2027 sáng 09/11/2026 với tổng thu hơn 3,33 triệu tỷ đồng và chi đầu tư phát triển khoảng 1,75 triệu tỷ đồng, trong khi lao động nông nhàn dịch chuyển vào khu công nghiệp.",
+    "value": "Chi đầu tư phát triển năm 2027 đạt 1,75 triệu tỷ đồng",
+    "status": "verified",
+    "sources": [
+      "s-0010"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tho-xay-70-trieu",
+        "scenes": [
+          "macro-shift"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0015",
+    "claim": "Nhiều gói thầu vẫn lập dự toán theo định mức nhân công cũ 350.000 - 357.000 đồng/ngày công, trong khi giá thuê thợ kỹ thuật thực tế ngoài thị trường vọt lên 800.000 - 1.000.000 đồng/ngày, cộng thêm chỉ được thanh toán 75-80% theo khối lượng.",
+    "value": "Định mức 350-357k/ngày vs Thực tế 800k-1 triệu/ngày; thanh toán 75-80%",
+    "status": "verified",
+    "sources": [
+      "s-0010"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tho-xay-70-trieu",
+        "scenes": [
+          "unit-cost-gap",
+          "cashflow-trap"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0016",
+    "claim": "Ba bài học quản trị cho doanh nghiệp SME và nhà xưởng: (1) Đầu tư máy móc giảm nặng nhọc và ổn định thu nhập quanh năm; (2) Không báo giá B2B theo định mức cũ trên sổ sách; (3) Biết từ chối hợp đồng lỗ định trước.",
+    "value": "3 bài học quản trị cốt lõi cho doanh nghiệp SME trước bão chi phí nhân công",
+    "status": "verified",
+    "sources": [
+      "s-0010"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tho-xay-70-trieu",
+        "scenes": [
+          "sme-lessons",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0017",
+    "claim": "Theo Hiệp hội Đái tháo đường Hoa Kỳ (ADA 2024), khoảng 50% người bệnh tiểu đường trên 5 năm gặp tình trạng tê bì, châm chích như kiến bò và nóng rát bàn chân về đêm do biến chứng thần kinh ngoại biên.",
+    "value": "50% người tiểu đường trên 5 năm bị tê bì chân về đêm (ADA 2024)",
+    "status": "verified",
+    "sources": [
+      "s-0011"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tidu-goc1-canh-bao",
+        "scenes": [
+          "ada-stat"
+        ]
+      },
+      {
+        "video": "tidu-goc2-5-buoc",
+        "scenes": [
+          "hook"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0018",
+    "claim": "Do mất cảm giác bảo vệ nhiệt độ (LOPS), ngâm chân nước muối gừng nóng 45-50°C dễ gây bỏng sâu phồng rộp Wagner Độ 1-2; chuẩn Bộ Y tế (QĐ 5481/QĐ-BYT) là rửa nhanh dưới 5 phút bằng nước ấm dưới 37°C thử bằng khuỷu tay.",
+    "value": "Không ngâm nước nóng 45-50°C; chỉ rửa < 5 phút dưới 37°C",
+    "status": "verified",
+    "sources": [
+      "s-0011"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tidu-goc1-canh-bao",
+        "scenes": [
+          "hook",
+          "burn-mechanism",
+          "safe-rule",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0019",
+    "claim": "5 bước giảm tê bì chân tiểu đường về đêm an toàn: (1) Rửa chân < 5 phút nước < 37°C; (2) Bơm cổ chân 30 nhịp & vuốt ấm 5 phút; (3) Mang vớ bông trắng cổ rộng; (4) Bổ sung Vitamin B1, B6, B12; (5) Soi đèn kiểm tra chân & bảo vệ khỏi ma sát ban ngày.",
+    "value": "5 bước giảm tê bì chân về đêm theo Bộ Y tế & WHO",
+    "status": "verified",
+    "sources": [
+      "s-0011"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tidu-goc2-5-buoc",
+        "scenes": [
+          "steps-1-3",
+          "step-4-b12",
+          "self-check",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0020",
+    "claim": "Theo chuẩn giảm áp lực cơ học IWGDF 2023, Giày Y Khoa TIDU01 thiết kế lòng giày liền mạch không đường may gồ (giảm 95% nguy cơ cọ xát gây loét), hộp mũi siêu rộng +30%, trọng lượng ~280g/chiếc và đế cao su chống trượt.",
+    "value": "Giày TIDU01: Lòng liền mạch (-95% cọ xát), mũi rộng +30%, nặng ~280g",
+    "status": "verified",
+    "sources": [
+      "s-0011"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tidu-goc1-canh-bao",
+        "scenes": [
+          "day-protection"
+        ]
+      },
+      {
+        "video": "tidu-goc2-5-buoc",
+        "scenes": [
+          "step-5-shoe"
+        ]
+      },
+      {
+        "video": "tidu-goc3-chuyen-co-lan",
+        "scenes": [
+          "hook",
+          "vs-sneaker",
+          "wide-toe-bars"
+        ]
+      },
+      {
+        "video": "tidu-goc4-promo-ads",
+        "scenes": [
+          "hook",
+          "compare"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0021",
+    "claim": "Giày Tiểu Đường TIDU cung cấp TIDU01D (Đen) và TIDU01K (Kem) giá niêm yết 779.000đ (gốc 1.200.000đ), tặng 01 đôi vớ, bảo hành 6 tháng và đặc quyền Giao 2 size liền kề thử tại nhà - chọn 1 đôi vừa nhất (thực tế tư vấn cô Lan 64 tuổi tại Bình Thạnh).",
+    "value": "TIDU01 giá 779.000đ, tặng vớ, bảo hành 6 tháng, giao 2 size thử tại nhà",
+    "status": "verified",
+    "sources": [
+      "s-0011"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "tidu-goc3-chuyen-co-lan",
+        "scenes": [
+          "story-lan",
+          "two-size-offer",
+          "share"
+        ]
+      },
+      {
+        "video": "tidu-goc4-promo-ads",
+        "scenes": [
+          "specs",
+          "privilege",
+          "cta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0022",
+    "claim": "Theo thống kê tai nạn năm 2022 tại Mỹ của NHTSA, trong số người tử vong xác định được tình trạng dây an toàn, 50% trên xe con nói chung và tới 60% ở hàng ghế thứ hai là không thắt dây.",
+    "value": "60% ca tử vong ở hàng ghế thứ hai không thắt dây an toàn (NHTSA 2022)",
+    "status": "verified",
+    "sources": [
+      "s-0012"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "001-cam-nang-day-an-toan",
+        "scenes": [
+          "hook",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0023",
+    "claim": "NHTSA ước tính từ cơ sở dữ liệu tai nạn (Kahane 2015, không phải thử nghiệm ngẫu nhiên) rằng thắt dây an toàn giảm 45% nguy cơ thương tích chí mạng cho người ngồi ghế trước xe con và 60% với xe bán tải nhẹ; WHO ước tính mức giảm tối đa 50%.",
+    "value": "Giảm 45% nguy cơ tử vong trên xe con, 60% trên xe bán tải nhẹ (ước tính NHTSA)",
+    "status": "verified",
+    "sources": [
+      "s-0012"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "001-cam-nang-day-an-toan",
+        "scenes": [
+          "impact-bars"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0024",
+    "claim": "Theo số liệu sơ bộ của Bộ Công an giai đoạn 15/12/2024–14/12/2025, cả nước có 18.615 vụ tai nạn giao thông làm chết 10.527 người (-6,03% so với 2024); ước tính của WHO và WB cao gấp khoảng 3 lần do tính cả ca tử vong trong 30 ngày sau tai nạn và ngoài báo cáo hành chính.",
+    "value": "Việt Nam 2025: 18.615 vụ TNGT, 10.527 người chết (sơ bộ Bộ Công an)",
+    "status": "verified",
+    "sources": [
+      "s-0012"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "001-cam-nang-day-an-toan",
+        "scenes": [
+          "vietnam-scale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0025",
+    "claim": "Khoản 2 Điều 10 Luật Trật tự, an toàn giao thông đường bộ 2024 buộc người lái và người được chở trên ô tô phải thắt dây đai an toàn tại những chỗ có trang bị dây đai; vi phạm bị phạt 800.000–1.000.000 đồng theo Nghị định 168/2024/NĐ-CP.",
+    "value": "Luật TTATGT 2024 & NĐ 168/2024: Phạt 800.000–1.000.000đ nếu không thắt dây (kể cả ghế sau)",
+    "status": "verified",
+    "sources": [
+      "s-0012"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "001-cam-nang-day-an-toan",
+        "scenes": [
+          "law-archive"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0026",
+    "claim": "Thắt dây an toàn không tốn chi phí tài chính (0 đồng) và mỗi lần lên xe chỉ mất khoảng 2 giây thao tác.",
+    "value": "Chi phí 0 đồng · Thời gian 2 giây mỗi lần lên xe",
+    "status": "verified",
+    "sources": [
+      "s-0012"
+    ],
+    "checkedAt": "2026-11-09",
+    "usedIn": [
+      {
+        "video": "001-cam-nang-day-an-toan",
+        "scenes": [
+          "payoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0027",
+    "claim": "Tổng quan hệ thống Cochrane (Liu BC và cộng sự, 2008, Helmets for preventing injury in motorcycle riders) cho thấy người đi mô tô đội mũ đạt chuẩn giảm 69% nguy cơ chấn thương vùng đầu (OR 0,31; 95% CI 0,25–0,38) và giảm 42% nguy cơ thương tổn chí mạng (OR 0,58; 95% CI 0,50–0,68); mũ thời trang chỉ có vỏ nhựa mỏng không lõi xốp hấp thụ xung động gần như không bảo vệ được vùng đầu.",
+    "value": "Giảm 69% chấn thương vùng đầu & 42% rủi ro thương tích nghiêm trọng nhất (Cochrane 2008)",
+    "status": "verified",
+    "sources": [
+      "s-0014"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "002-cam-nang-mu-bao-hiem",
+        "scenes": [
+          "hook",
+          "hole1",
+          "hole3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0028",
+    "claim": "Theo QCVN 2:2021/BKHCN (Thông tư 04/2021/TT-BKHCN), mũ bảo hiểm đạt chuẩn bắt buộc có lõi xốp hấp thụ xung động và gắn dấu hợp quy CR, áp dụng cho người đi mô tô, xe gắn máy, xe đạp máy, xe máy điện và xe đạp điện (mũ chứng nhận theo chuẩn cũ QCVN 2:2008/BKHCN chỉ được lưu thông đến hết 31/12/2024).",
+    "value": "Chuẩn QCVN 2:2021/BKHCN bắt buộc lõi xốp hấp thụ xung động & dấu hợp quy CR",
+    "status": "verified",
+    "sources": [
+      "s-0014"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "002-cam-nang-mu-bao-hiem",
+        "scenes": [
+          "hook",
+          "hole1",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0029",
+    "claim": "Điều 33 Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 168/2024/NĐ-CP (điểm h, i khoản 2 Điều 7; điểm b khoản 5 Điều 12, hiệu lực 01/01/2025) quy định người điều khiển và người được chở trên mô tô, xe gắn máy, xe đạp máy, xe đạp điện không đội mũ hoặc đội mà không cài quai đúng quy cách bị phạt từ 400.000 đến 600.000 đồng (ngoại lệ: chở người bệnh đi cấp cứu, trẻ dưới 6 tuổi, áp giải người vi phạm pháp luật).",
+    "value": "Điều 33 Luật TTATGT 2024 & NĐ 168: Phạt 400.000–600.000đ cả khi đội không cài quai",
+    "status": "verified",
+    "sources": [
+      "s-0014"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "002-cam-nang-mu-bao-hiem",
+        "scenes": [
+          "hole2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0030",
+    "claim": "Số liệu Cochrane (giảm 69% chấn thương đầu, 42% rủi ro nguy hiểm tính mạng) được tính trên người đi mô tô; nhóm xe đạp điện và xe máy điện chưa có nghiên cứu gộp riêng nhưng có cơ chế chấn thương vùng đầu khi va chạm tương đương nên được ngoại suy trực tiếp.",
+    "value": "Cơ chế bảo vệ vùng đầu tương đương cho cả xe máy điện & xe đạp điện",
+    "status": "verified",
+    "sources": [
+      "s-0014"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "002-cam-nang-mu-bao-hiem",
+        "scenes": [
+          "hole3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0031",
+    "claim": "Một chiếc mũ bảo hiểm đạt chuẩn có giá khoảng 250.000 đến 750.000 đồng và mỗi lần đội kèm cài quai đúng quy cách chỉ mất khoảng 5 giây.",
+    "value": "Chi phí 250.000–750.000đ · Thời gian đội & cài quai khoảng 5 giây",
+    "status": "verified",
+    "sources": [
+      "s-0014"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "002-cam-nang-mu-bao-hiem",
+        "scenes": [
+          "payoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0032",
+    "claim": "Nghiên cứu hồi cứu tại Bắc Carolina (Marshall SW và cộng sự, 1998, JAMA) đối chiếu các vụ cháy nhà ở cho thấy nhà có đầu báo khói đang hoạt động giảm khoảng 60% nguy cơ thiệt mạng (OR 0,39; 95% CI 0,18–0,83).",
+    "value": "Đầu báo khói đang hoạt động giảm khoảng 60% nguy cơ không qua khỏi (JAMA 1998)",
+    "status": "verified",
+    "sources": [
+      "s-0015"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "003-cam-nang-bao-khoi-khi-co",
+        "scenes": [
+          "hook",
+          "layer1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0033",
+    "claim": "Báo cáo của Cơ quan Cứu hỏa Hoa Kỳ USFA (2022, giai đoạn 2018–2020) ghi nhận trong các vụ cháy nhà ở nghiêm trọng nhất, 41% xảy ra khi nạn nhân đang ngủ và 24% là nhà không lắp đầu báo khói.",
+    "value": "41% sự cố cháy nhà nghiêm trọng xảy ra lúc đang ngủ, 24% nhà thiếu báo khói (USFA)",
+    "status": "verified",
+    "sources": [
+      "s-0015"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "003-cam-nang-bao-khoi-khi-co",
+        "scenes": [
+          "hook",
+          "problem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0034",
+    "claim": "Theo báo cáo của Bộ Công an Việt Nam về tình hình cháy nổ năm 2025, cả nước xảy ra 3.151 vụ cháy, làm 90 người không qua khỏi và 101 người bị thương; khi có cháy gọi 114, cần cấp cứu gọi 115.",
+    "value": "Việt Nam năm 2025: 3.151 vụ cháy · Gọi 114 cứu hỏa, 115 cấp cứu (Bộ Công an)",
+    "status": "verified",
+    "sources": [
+      "s-0015"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "003-cam-nang-bao-khoi-khi-co",
+        "scenes": [
+          "problem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0035",
+    "claim": "Trung tâm Chống độc Bệnh viện Bạch Mai ghi nhận các ca ngộ độc khí CO vào mùa lạnh chủ yếu do đốt than củi, than tổ ong sưởi ấm trong phòng kín; khí CO không màu, không mùi, không vị nên rất khó tự nhận biết.",
+    "value": "Khí CO từ đốt than phòng kín không màu, không mùi, không vị (BV Bạch Mai)",
+    "status": "verified",
+    "sources": [
+      "s-0015"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "003-cam-nang-bao-khoi-khi-co",
+        "scenes": [
+          "layer2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0036",
+    "claim": "CDC Hoa Kỳ hướng dẫn tuyệt đối không chạy máy phát điện trong nhà hoặc garage kể cả khi mở cửa; đầu báo CO chỉ giúp cảnh báo khí độc chứ không làm việc chạy máy phát trong nhà trở nên an toàn, máy phải đặt ngoài trời cách xa cửa và lỗ thông gió.",
+    "value": "CDC: Không chạy máy phát điện trong nhà/garage kể cả mở cửa; đặt hẳn ngoài trời",
+    "status": "verified",
+    "sources": [
+      "s-0015"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "003-cam-nang-bao-khoi-khi-co",
+        "scenes": [
+          "hardest",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0037",
+    "claim": "Một đầu báo khói độc lập cho nhà ở có giá khoảng 250.000 đến 800.000 đồng, đầu báo khí CO khoảng 1 đến 2 triệu đồng, lắp xong mỗi năm kiểm tra và thay pin một lần.",
+    "value": "Đầu báo khói 250.000–800.000đ, đầu báo CO 1–2 triệu đồng · Thay pin 1 lần/năm",
+    "status": "verified",
+    "sources": [
+      "s-0015"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "003-cam-nang-bao-khoi-khi-co",
+        "scenes": [
+          "payoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0038",
+    "claim": "Dây dẫn gas bằng cao su dùng lâu ngày bị cứng, nứt hoặc bị chuột cắn là vị trí rò rỉ khí gas phổ biến nhất trong nhà ở; chi phí thay một sợi dây dẫn gas mới chỉ từ vài chục đến vài trăm nghìn đồng (thay định kỳ sau vài năm hoặc thay ngay khi thấy cứng, nứt, chuột cắn).",
+    "value": "Dây dẫn gas vài chục – vài trăm nghìn đồng · Điểm rò rỉ phổ biến nhất do nứt cứng hoặc chuột cắn",
+    "status": "verified",
+    "sources": [
+      "s-0016"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "004-cam-nang-an-toan-bep-gas",
+        "scenes": [
+          "hook",
+          "reason1",
+          "payoff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0039",
+    "claim": "Khoản 10 Điều 32 Nghị định 87/2018/NĐ-CP về kinh doanh khí quy định phụ kiện và ống mềm dẫn khí LPG dùng cho hộ gia đình bắt buộc phải là loại chống được sự xâm hại của loài gặm nhấm.",
+    "value": "Khoản 10 Điều 32 Nghị định 87/2018/NĐ-CP: Ống mềm dẫn gas phải chống được loài gặm nhấm",
+    "status": "verified",
+    "sources": [
+      "s-0016"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "004-cam-nang-an-toan-bep-gas",
+        "scenes": [
+          "reason1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0040",
+    "claim": "Khoản 8 và khoản 9 Điều 32 Nghị định 87/2018/NĐ-CP quy định cửa hàng bán lẻ gas chai chỉ được bán bình còn nguyên niêm phong, đúng khối lượng và nhãn mác (bình dân dụng 12 kg giá tham khảo khoảng 350.000–416.000 đồng), đồng thời sau khi lắp hoặc thay bình phải kiểm tra độ kín của van, đầu nối và ống mềm trước sự chứng kiến của khách hàng và ký biên bản giao nhận; không mua bình gas mini đã sang chiết lại từ bình lớn.",
+    "value": "Khoản 8 & 9 Điều 32 NĐ 87/2018: Bình 12 kg (350k–416k) phải nguyên niêm phong & thợ bắt buộc thử kín trước mặt khách",
+    "status": "verified",
+    "sources": [
+      "s-0016"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "004-cam-nang-an-toan-bep-gas",
+        "scenes": [
+          "reason2",
+          "share"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0041",
+    "claim": "Khi ngửi thấy mùi gas rò rỉ trong nhà, quy trình an toàn bắt buộc là: khóa ngay van bình gas, mở cửa thông gió tự nhiên, tuyệt đối không bật hay tắt công tắc điện, không bật quạt, không dùng bật lửa (để tránh phát sinh tia lửa điện gây cháy), đi ra khỏi nhà rồi gọi đại lý gas hoặc số 114 (Khoản 11 Điều 32 Nghị định 87/2018/NĐ-CP).",
+    "value": "Khi rò gas: Khóa van · Mở cửa tự nhiên · Tuyệt đối không bấm công tắc điện hay bật quạt · Gọi 114",
+    "status": "verified",
+    "sources": [
+      "s-0016"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "004-cam-nang-an-toan-bep-gas",
+        "scenes": [
+          "hook",
+          "context"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0042",
+    "claim": "Điều 20 khoản 1 điểm b Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15 quy định nhà ở phải bố trí bếp đun nấu bảo đảm an toàn và không để vật, chất dễ cháy, nổ gần nguồn lửa, nguồn nhiệt; người dân không tự tháo van hay tự sửa đường ống mà phải gọi thợ của đại lý.",
+    "value": "Điều 20 Luật PCCC & CNCH 2024: Bố trí bếp an toàn, cách xa vật dễ bắt lửa · Không tự tháo van",
+    "status": "verified",
+    "sources": [
+      "s-0016"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "004-cam-nang-an-toan-bep-gas",
+        "scenes": [
+          "reason3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0101",
+    "claim": "PouYuen Việt Nam (thuộc Tập đoàn Pou Chen, duy trì gần 41.000 lao động tại Bình Tân) kiến nghị TP.HCM cho phép liên kết doanh nghiệp bất động sản xây nhà lưu trú cho công nhân thuê, trong bối cảnh pháp nhân sản xuất Yue Yuen Industrial (doanh thu 8,03 tỷ USD năm 2025) cảnh báo lợi nhuận ròng 9 tháng đầu năm 2026 sụt giảm 50-55% và biên lãi gộp lùi về 18,2%.",
+    "value": "PouYuen (41.000 công nhân Bình Tân) xin liên kết làm nhà trọ khi lợi nhuận Yue Yuen 9T/2026 giảm 50-55%, biên gộp 18,2%",
+    "status": "verified",
+    "sources": [
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "pouyuen-xay-nha-tro",
+        "scenes": [
+          "hook"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0102",
+    "claim": "Tại Vùng I (TP.HCM, Đồng Nai, Bình Dương), khi lương tối thiểu vùng tăng bình quân 7,8% từ 01/01/2027 cộng 23,5% bảo hiểm - công đoàn bắt buộc, tổng chi phí thực trả cho 1 công nhân đạt 330-370 USD/tháng (cao gấp đôi mức 160-200 USD/tháng tại Trung Java, Indonesia), trong khi tiền thuê trọ ngốn 20-30% thu nhập công nhân.",
+    "value": "Chi phí nhân công Vùng I đạt 330-370 USD/tháng (+23,5% BH) vs 160-200 USD/tháng tại Trung Java (Indonesia)",
+    "status": "verified",
+    "sources": [
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "pouyuen-xay-nha-tro",
+        "scenes": [
+          "wage-math"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0103",
+    "claim": "Trong tổng sản lượng 252,2 triệu đôi/năm của Pou Chen, tỷ trọng Việt Nam giảm từ 46% (2020) xuống 32% (80,7 triệu đôi) còn Indonesia tăng từ 39% lên 54% (136,2 triệu đôi); tuy nhiên theo LEFASO, xuất khẩu da giày Việt Nam năm 2025 vẫn đạt 29 tỷ USD (9T/2026 đạt 21,77 tỷ USD, giữ 52% sản lượng giày Nike và 41% Adidas) nhờ chuyển sang dòng giày kỹ thuật cao với đơn giá xuất xưởng kỷ lục 21,00 USD/đôi (+3,7%).",
+    "value": "Tỷ trọng Pou Chen tại VN giảm 46% -> 32% nhưng xuất khẩu toàn ngành đạt đỉnh 29 tỷ USD nhờ đơn giá 21 USD/đôi",
+    "status": "verified",
+    "sources": [
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "pouyuen-xay-nha-tro",
+        "scenes": [
+          "paradox"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0104",
+    "claim": "Sau vụ ECCO đóng cửa nhà máy 1.600 công nhân tại Bàu Bàng (cắt 80 triệu EUR định phí), các tập đoàn đầu ngành (Pou Chen, Feng Tay, Stella, TBS) thực thi chiến lược Phân tầng kép: giữ trung tâm R&D và đơn hàng khó tại Việt Nam để tận dụng 17 FTA, đồng thời dồn công suất mở rộng hàng đại trà sang Trung Java (Indonesia - tiết kiệm 15-18 triệu USD/năm cho mỗi 10.000 công nhân, dân số 284 triệu, GDP 1.480 tỷ USD) và Tamil Nadu (Ấn Độ).",
+    "value": "Chiến lược Phân tầng kép: Giữ R&D & hàng khó tại Việt Nam (17 FTA), mở rộng hàng đại trà sang Trung Java (tiết kiệm 15-18M USD/năm)",
+    "status": "verified",
+    "sources": [
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "pouyuen-xay-nha-tro",
+        "scenes": [
+          "asean-shift"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0105",
+    "claim": "Ba bài học chiến lược cho doanh nghiệp da giày SME nội địa (khi khối FDI nắm 80% kim ngạch 29 tỷ USD): (1) Giữ thợ lành nghề bằng hạ tầng an cư giảm chi phí sinh hoạt và tự động hóa; (2) Không đua gia công biên mỏng với Indonesia; (3) Làm chủ R&D khuôn đế - vật liệu (ODM/OBM) và đi sâu vào phân khúc ngách chăm sóc sức khỏe bàn chân.",
+    "value": "3 bài học cho xưởng giày SME Việt: Hạ tầng an cư giữ thợ · Không đua gia công giá rẻ (FDI nắm 80%) · Đi vào R&D & ngách sức khỏe bàn chân",
+    "status": "verified",
+    "sources": [
+      "s-0101"
+    ],
+    "checkedAt": "2026-11-10",
+    "usedIn": [
+      {
+        "video": "pouyuen-xay-nha-tro",
+        "scenes": [
+          "sme-lessons",
+          "share"
+        ]
+      }
+    ]
   }
 ]

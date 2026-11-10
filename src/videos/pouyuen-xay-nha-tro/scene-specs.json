@@ -1,0 +1,149 @@
+{
+  "hook": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/pouyuen-xay-nha-tro/vnexpress-pouyuen-0.jpg",
+    "kicker": "VNEXPRESS & CAFEF · 11/2026",
+    "headline": [
+      "ĐẰNG SAU VIỆC POUYUEN",
+      "LO XÂY NHÀ TRỌ CÔNG NHÂN"
+    ],
+    "docTitle": "YUE YUEN INDUSTRIAL (0551.HK)",
+    "chartSrc": "img/pouyuen-xay-nha-tro/scene1-dossier-news.jpg",
+    "quote": "Lợi nhuận ròng 9T/2026 sụt giảm 50% - 55%, biên lãi gộp gia công giày lùi về 18,2% trước áp lực chi phí nhân công.",
+    "docSource": "Báo cáo Yue Yuen (8,03 tỷ USD) & Đề xuất PouYuen Bình Tân (41.000 lao động)",
+    "stampText": "LÃI GIẢM 55%"
+  },
+  "wage-math": {
+    "kind": "compare-bars",
+    "mediaSrc": "img/pouyuen-xay-nha-tro/cafef-pouyuen-2.jpg",
+    "illustrationSrc": "img/pouyuen-xay-nha-tro/scene2-housing-news.jpg",
+    "kicker": "BÀI TOÁN CHI PHÍ NHÂN CÔNG & NƯỚC CỜ ASSET-LIGHT",
+    "headline": [
+      "CHI PHÍ LƯƠNG VIỆT NAM",
+      "CAO GẤP ĐÔI INDONESIA"
+    ],
+    "bars": [
+      {
+        "label": "Trung Java · Indonesia (Thủ phủ mới)",
+        "value": 185
+      },
+      {
+        "label": "Vùng I · Việt Nam (Gồm 23,5% BH)",
+        "value": 370
+      }
+    ],
+    "unit": "$/tháng",
+    "focus": 1,
+    "source": "Tiền trọ ngốn 20-30% thu nhập · Địa ốc xây, PouYuen bao đầu ra 41.000 khách thuê"
+  },
+  "paradox": {
+    "kind": "split-compare",
+    "mediaSrc": "img/pouyuen-xay-nha-tro/tuoitre-dagiay.jpg",
+    "kicker": "GIẢI MÃ NGHỊCH LÝ SẢN LƯỢNG VS KIM NGẠCH TỶ ĐÔ",
+    "headline": [
+      "GIẢM TỶ TRỌNG ĐÔI GIÀY",
+      "NHƯNG KIM NGẠCH LẬP ĐỈNH"
+    ],
+    "compareImgSrc": "img/pouyuen-xay-nha-tro/scene3-export-news.jpg",
+    "leftTitle": "TỶ TRỌNG SỐ ĐÔI GIẢM",
+    "leftPoints": [
+      "Pou Chen VN: 46% xuống 32% (80,7M đôi)",
+      "Indonesia vọt lên 54% (136,2M đôi)",
+      "Rút dần khỏi hàng cắt may phổ thông"
+    ],
+    "rightTitle": "GIÁ TRỊ USD LẬP ĐỈNH",
+    "rightPoints": [
+      "Xuất khẩu đạt 29 tỷ USD (9T/2026: 21,77 tỷ)",
+      "Số 1 toàn cầu của Nike (52%) & Adidas (41%)",
+      "Đơn giá kỷ lục 21 USD/đôi · Giữ trung tâm R&D"
+    ],
+    "source": "Nguồn: Báo cáo Yue Yuen (252,2M đôi), LEFASO, Stella (52%) & TBS Group"
+  },
+  "asean-shift": {
+    "kind": "globe-network",
+    "kicker": "BÀN CỜ CHUỖI CUNG ỨNG CHÂU Á · PHÂN TẦNG KÉP",
+    "headline": [
+      "GIỮ BỘ NÃO R&D Ở VIỆT NAM",
+      "MỞ RỘNG ĐẠI TRÀ SANG INDONESIA"
+    ],
+    "fromLonLat": [
+      106.63,
+      10.82
+    ],
+    "toLonLat": [
+      110.42,
+      -7
+    ],
+    "pins": [
+      {
+        "at": [
+          106.63,
+          10.82
+        ],
+        "label": "Việt Nam (32% · 29 tỷ USD)",
+        "sub": "R&D · Hàng khó 21$/đôi · 17 FTA",
+        "haloKm": 360
+      },
+      {
+        "at": [
+          110.42,
+          -7
+        ],
+        "label": "Trung Java · Indonesia (54%)",
+        "sub": "Hàng đại trà · Tiết kiệm 18M$/năm",
+        "haloKm": 420
+      },
+      {
+        "at": [
+          80.27,
+          13.08
+        ],
+        "label": "Tamil Nadu · Ấn Độ",
+        "sub": "Vệ tinh mở rộng công suất mới"
+      }
+    ],
+    "statBadge": "10.000 CÔNG NHÂN JAVA TIẾT KIỆM 18 TRIỆU USD/NĂM",
+    "source": "Nguồn: Phân tích chuỗi cung ứng Pou Chen, Feng Tay, Stella & TBS Group"
+  },
+  "sme-lessons": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/pouyuen-xay-nha-tro/tuoitre-dagiay.jpg",
+    "illustrationSrc": "img/pouyuen-xay-nha-tro/scene5-rd-news.jpg",
+    "kicker": "GÓC NHÌN CÁ NHÂN · 3 BÀI HỌC CHO XƯỞNG GIÀY VIỆT",
+    "headline": [
+      "3 LỐI ĐI SỐNG KHỎE CHO",
+      "DOANH NGHIỆP DA GIÀY SME"
+    ],
+    "events": [
+      {
+        "date": "BÀI HỌC 1",
+        "title": "HẠ TẦNG AN CƯ GIỮ THỢ",
+        "detail": "Giảm chi phí sinh hoạt để giữ thợ lành nghề, tự chủ phụ liệu",
+        "stat": "GIỮ THỢ"
+      },
+      {
+        "date": "BÀI HỌC 2",
+        "title": "FDI NẮM 80% KIM NGẠCH",
+        "detail": "Không lấy vốn mỏng đua gia công số lượng lớn với Indonesia",
+        "stat": "BỎ ĐUA RẺ"
+      },
+      {
+        "date": "BÀI HỌC 3",
+        "title": "LÀM CHỦ R&D KHUÔN ĐẾ",
+        "detail": "Nắm khuôn đế ODM/OBM, đi sâu ngách giày chăm sóc bàn chân",
+        "stat": "GIÁ TRỊ CAO",
+        "highlight": true
+      }
+    ],
+    "source": "Góc nhìn Chuyên gia Sản xuất Giày dép & Quản trị SME · duongbirken"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "logoSrc": "img/brand/duong-birken-logo.jpg",
+    "channelKicker": "KÊNH DUONGBIRKEN · GÓC NHÌN SẢN XUẤT",
+    "title": "THEO DÕI DUONGBIRKEN",
+    "subtitle": "Ngoài bài toán nhà ở, đâu là yếu tố quyết định nhất để giữ chân thợ kỹ thuật lành nghề? Cùng bình luận bên dưới!",
+    "tag": "DUONGBIRKEN · DA GIÀY & SME",
+    "badgeText": "duongbirken"
+  }
+}

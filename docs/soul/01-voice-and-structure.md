@@ -1,6 +1,6 @@
 # Voice, structure, pacing, sentences, tension
 
-> Part of [`SOUL.md`](../../SOUL.md). This file holds **§1 · §1b · §2 · §3 · §3b ·
+> Part of [`SOUL.md`](../../SOUL.md). This file holds **§1 · §1b · §1c · §1d · §2 · §3 · §3b ·
 > §3c · §3d**. Section numbers are stable: code, briefs and other docs cite them.
 >
 > Tags: **[measured]** one channel's numbers, re-measure yours · **[default]** taste
@@ -62,13 +62,87 @@ it work comes with it:
 - A video can opt out entirely (grief, victims, mental health): the threshold is a
   maximum, and news or tragedy defaults to zero.
 
+## 1c. Platform FYP & OCR suppression words (`fypSuppressedWords`) [hard on TikTok/Shorts]
+
+Short-video platforms (TikTok For You Feed, YouTube Shorts, Reels) evaluate every upload
+with multimodal AI across **four surfaces** before allowing recommendation traffic:
+
+1. **Cover thumbnail OCR** (`Cover.tsx`) — highest weight; scanned at upload and in the
+   profile grid.
+2. **On-frame visual OCR** (`scene-specs.json` and `.tsx` text, especially the first
+   3–5 seconds of `hook`).
+3. **Speech-to-Text + running captions** (`narration.json`).
+4. **Social title, description and hashtags** (`out/<id>/caption.txt`).
+
+Words denoting **death/fatality, gore, self-harm, violence, illegal substances,
+miracle medical cures, or get-rich-quick/off-platform funnels** (`fypSuppressedWords` in
+`thresholds.json`) routinely trigger silent **For You Feed Ineligibility** (0–2% FYP
+share with no community-guideline strike; see [`for-you-distribution.md`](../lessons/for-you-distribution.md))
+and block TikTok Promote / Spark Ads approval.
+
+**Rule:** `bun run lint <id>` scans all four surfaces against `fypSuppressedWords` and
+fails on any hit. Never use leetspeak/dot-splitting (`t.ử v.ong`, `ch.ết`) — modern OCR
+and captions read right through it and look spammy. Instead, **reframe with accurate,
+calm, institutional wording** that preserves 100% of the verified ledger claim (§9):
+
+| Topic domain | Avoid (`fypSuppressedWords` / high-risk OCR) | Safe, accurate replacement |
+| --- | --- | --- |
+| **Traffic, safety, accidents** | `"tử vong"`, `"chết người"`, `"thảm khốc"`, `"cướp đi sinh mạng"` | `"không qua khỏi"`, `"rủi ro nguy hiểm tính mạng"`, `"ca chấn thương nặng nhất"`, `"ngộ nhận đắt giá"` |
+| **Cover & 3s hook** | Morbid statements (`"60% TỬ VONG GHẾ SAU"`) | Curiosity-gap questions (`"NGỒI GHẾ SAU Ô TÔ / CÓ CẦN CÀI DÂY?"`, `"BỎ QUA THAO TÁC NÀY / ĐẮT GIÁ CỠ NÀO?"`) |
+| **Health, sleep, medicine** | `"chữa khỏi 100%"`, `"trị dứt điểm 100%"`, `"thần dược"`, `"thuốc tiên"` | `"hỗ trợ cải thiện"`, `"giảm X% nguy cơ theo nghiên cứu"`, `"khuyến nghị lâm sàng"` |
+| **Mental health** | `"tự tử"`, `"tự sát"`, `"quyên sinh"`, `"rạch tay"` | `"khủng hoảng tâm lý nghiêm trọng"`, `"tổn thương tinh thần"`, `"cần hỗ trợ chuyên môn"` |
+| **Finance & CTAs** | `"làm giàu nhanh"`, `"x10 tài khoản"`, `"cam kết lợi nhuận"`, `"nhắn tin zalo"`, `"bấm vào link bio"` | `"tỷ suất sinh lời thực chứng"`, `"tối ưu chi phí"`, `"đọc trọn bộ miễn phí tại cẩm nang"` |
+
+## 1d. The 3-Second Razor Hook (`hookFirstSentenceMaxWords`, `hookMaxWords`, `hookMaxSeconds`) [craft + measured]
+
+On TikTok For You and YouTube Shorts, **65–75% of swipe-aways happen between `0.0 s` and
+`3.0 s`**. A hook that spends its first sentence setting the scene (*"Khi bước lên taxi hay
+ngồi hàng ghế sau ô tô, phần lớn hành khách đều..."*) or naming an institution (*"Theo báo
+cáo của..."*) loses the viewer before the conflict even arrives.
+
+### Hard caps enforced by `bun run lint <id>` (`thresholds.json`)
+
+1. **First sentence ≤ `hookFirstSentenceMaxWords` display words (`16`, ~2.0–3.2 s).** The
+   very first breath must deliver the **paradox, shock number, sensory blindspot, or
+   verbatim trap quote**. Zero throat-clearing.
+2. **Whole `hook` scene ≤ `hookMaxWords` display words (`26`, 1–2 tight sentences) and
+   ≤ `hookMaxSeconds` (`6.0 s`).** Once the viewer feels the tension or hears the question,
+   **cut immediately to scene 2** (`pause.scene` + fresh visual). Explaining the context
+   inside `hook` kills visual momentum.
+3. **Zero institutional names or meta-openers in `hook` (`hookOnlyPhrases`).** Never open
+   with *"Theo báo cáo"*, *"Nghiên cứu chỉ ra"*, *"Nhiều người thường nghĩ"*, *"Phần lớn mọi
+   người"*. Put the institution (`NHTSA`, `Cochrane`, `JAMA`, `CDC`) on the frame (`source`
+   label) and let the voice strike straight at the human moment.
+4. **Ask or break belief — never spoil the mechanism (§3c rule 1).** The hook opens a loop
+   that only the body and payoff close.
+
+### Primary Signature Formula for *Cẩm nang Sống Đáng Giá* (`@duongbirken`): 2-Beat "Headline Advice + Twist" (`Phương án A`)
+
+Because each of the 785 entries in *Cẩm nang Sống Đáng Giá* (`duongbirken.deta.vn/cam-nang`) is a direct life-saving or life-improving recommendation, the channel's signature opening uses a **2-beat structure inside 4.5–5.5 seconds**:
+
+1. **Beat 1 (Sentence 1 — `0.0–2.0 s`, `7–12` words):** State the **direct action advice** straight from the Ebook entry's headline (e.g., *"Luôn đội mũ bảo hiểm khi đi xe máy."*, *"Hãy lắp đầu báo khói, báo cháy cho nhà bạn."*). Both the cover and Scene 1's `headline` display this exact recommendation with the entry badge (`MỤC #02 · CẨM NANG SỐNG ĐÁNG GIÁ`).
+2. **Beat 2 (Sentence 2 — `2.0–5.0 s`, `10–15` words):** Immediately pivot with **"Nhưng..."** or **"Vì..."** plus the hidden blindspot, paradox, or fault count (e.g., *"Nhưng đội mũ thời trang hoặc quên cài quai là 3 lỗ hổng đắt giá."*, *"Vì khi cháy đêm, mùi khói không đánh thức bạn dậy như bạn nghĩ."*). This stops the *"I already know this"* swipe reflex in its tracks.
+
+### Five high-retention hook archetypes for `@duongbirken`
+
+Use Archetype #0 (**Headline Advice + Twist**) as the default series signature for *Cẩm nang Sống Đáng Giá*, or rotate the supporting twist across these patterns:
+
+| # | Archetype | Formula (`≤ 16` words first sentence) | Weak / slow (avoid) | Razor hook (`≤ 24` words total, ~4.5 s) |
+| --- | --- | --- | --- | --- |
+| ⭐ | **Headline Advice + Twist (Series Signature)** | `[Direct advice from Ebook title].` + `[Nhưng/Vì + blindspot or shock stat].` | *"Chỉ đọc câu khuyên trần trụi khiến người xem nghĩ biết rồi và vuốt qua."* | *"Luôn đội mũ bảo hiểm khi đi xe máy. Nhưng đội mũ thời trang hoặc quên cài quai là 3 lỗ hổng đắt giá."* (24w · ~5.0 s) |
+| 1 | **Belief Breaker** *(Phá vỡ thói quen tưởng đúng)* | `[Action everyone thinks is safe]` + `[Opposite outcome]?` | *"Khi mất điện mùa nóng, nhiều gia đình hay đem máy phát điện vào nhà rồi mở cửa cho thoáng."* (20w warm-up) | *"Mất điện chạy máy phát trong nhà, mở toang cửa vẫn ngạt khí độc. Vì sao?"* (16w · ~3.3 s) |
+| 2 | **Shock Stat First** *(Đẩy con số trần trụi lên giây đầu)* | `[Raw number]` + `[Everyday moment nobody guards]` | *"Theo thống kê tại Mỹ, trong các vụ cháy nhà nghiêm trọng có tới 41% xảy ra khi ngủ."* (19w, cites source) | *"41% sự cố cháy nhà nặng nhất ập đến đúng lúc cả nhà đang ngủ say."* (16w · ~3.2 s) |
+| 3 | **Sensory Blindspot** *(Điểm mù giác quan)* | `[Direct advice / threat]` + `[Why eyes/nose fail in time]` | *"Khí CO sinh ra khi đốt than không có màu và không có mùi nên rất khó phát hiện."* (19w textbook) | *"Hãy lắp đầu báo khói, báo cháy cho nhà bạn. Vì khi cháy đêm, mùi khói không đánh thức bạn dậy như bạn nghĩ."* (24w · ~5.0 s) |
+| 4 | **Asymmetric ROI** *(Phép tính lệch pha)* | `[Tiny cost skipped]` vs `[Massive risk taken]` | *"Một chiếc mũ bảo hiểm chuẩn chỉ tốn 250 nghìn và mất 5 giây cài quai mỗi sáng."* (18w Spoils payoff) | *"Tiếc 5 giây cài quai mũ, nhưng đánh cược cả vùng đầu trên mặt đường nhựa?"* (16w · ~3.2 s) |
+| 5 | **Everyday Quote Trap** *(Bóc câu cửa miệng — Flow K/M)* | `"[8–10 word verbatim saying]."` + `"[5–7 word fault count]."` | *"Đi gần xíu mà đội đại chiếc mũ thời trang... Câu nói quen thuộc mỗi sáng thực ra chứa 3 lỗ hổng."* (34w · 7.4 s) | *"Đi gần xíu, đội mũ mỏng cho khỏi phạt. Tám chữ đó hở tới 3 lỗi."* (16w total · ~3.4 s) |
+
 ## 2. Structure, and choosing a flow [craft]
 
 Every flow shares a skeleton:
 
 | Block | Job |
 | --- | --- |
-| Hook (~3–10 s) | A question plus one concrete number or image, inside the first 3 seconds. No greeting. |
+| Hook (~3–5.5 s) | One cold-open paradox, shock number or verbatim trap inside the first 3 seconds (`≤ hookMaxWords`). No greeting, no source name. |
 | Body | The flow's beats (see below). |
 | Payoff | Adds one thing not said yet: a consequence, a reversal, or the answer to the hook's question. |
 | Share | One sentence inviting the viewer to send it on. |

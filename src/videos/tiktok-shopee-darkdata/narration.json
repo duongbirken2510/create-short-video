@@ -1,0 +1,90 @@
+{
+  "id": "tiktok-shopee-darkdata",
+  "flow": "D",
+  "visual": [
+    "gif",
+    "news-photo"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "public/voices/exim-ref.wav",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "Shopee": "Sóp pi",
+    "TikTok": "Tích Tốc"
+  },
+  "spelling": {
+    "bảy mươi tư phẩy bốn nghìn tỷ": "74.400 tỷ",
+    "bảy mươi phẩy một nghìn tỷ": "70.100 tỷ",
+    "sáu mươi phần trăm": "60%",
+    "tám phần trăm": "8%",
+    "mười bốn phẩy ba phần trăm": "14,3%",
+    "một phẩy bảy phần trăm": "1,7%",
+    "sáu trên mười": "6/10",
+    "bốn mươi chín phẩy bảy tỷ đô": "49,7 tỷ USD",
+    "ba mươi hai phần trăm": "32%"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Đặt doanh số của Shopee và TikTok Shop lên cùng một bàn cân trong quý ba, cuộc đua song mã nay đã tiến sát vạch cân bằng tuyệt đối.",
+          "fact": "f-0009"
+        }
+      ]
+    },
+    {
+      "id": "gmv-bars",
+      "lines": [
+        {
+          "text": "Shopee dẫn đầu với bảy mươi tư phẩy bốn nghìn tỷ đồng, tăng tám phần trăm, nhưng TikTok Shop đã vọt lên bảy mươi phẩy một nghìn tỷ nhờ mức tăng sáu mươi phần trăm.",
+          "fact": "f-0009"
+        }
+      ]
+    },
+    {
+      "id": "gap-strike",
+      "lines": [
+        {
+          "text": "Con số mười bốn phẩy ba phần trăm chênh lệch thị phần của năm ngoái giờ đã bị xóa sổ, thu hẹp xuống chỉ còn đúng một phẩy bảy phần trăm.",
+          "fact": "f-0010"
+        }
+      ]
+    },
+    {
+      "id": "category-grid",
+      "lines": [
+        {
+          "text": "Nhìn vào mười ngành hàng lớn nhất thị trường, TikTok Shop đã chiếm ưu thế ở sáu trên mười ngành, dẫn đầu tuyệt đối nhóm thời trang và làm đẹp.",
+          "fact": "f-0011"
+        }
+      ]
+    },
+    {
+      "id": "sea-ring",
+      "lines": [
+        {
+          "text": "Đằng sau cú đảo chiều này là làn sóng thương mại nội dung trị giá bốn mươi chín phẩy bảy tỷ đô, hiện chiếm ba mươi hai phần trăm tổng doanh số toàn Đông Nam Á.",
+          "fact": "f-0012"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Theo dõi kênh để giải mã mọi xu hướng kinh tế và thương mại điện tử qua lăng kính dữ liệu trực quan.",
+          "fact": "f-0012"
+        }
+      ]
+    }
+  ]
+}

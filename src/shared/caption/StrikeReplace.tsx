@@ -32,6 +32,7 @@ export const StrikeReplace: React.FC<{
   // Keep moving after the swap (§12): a slow push on the true word.
   const coast = interpolate(frame, [swapAt + 12, swapAt + 120], [1, 1.04], clamp);
   const line = size * 1.05;
+  const isDark = palette.bg.startsWith("#0") || palette.bg.startsWith("#1");
   return (
     <div
       style={{
@@ -89,7 +90,7 @@ export const StrikeReplace: React.FC<{
           color: palette.accent,
           opacity: k,
           transform: `translateY(${(1 - k) * 50}px) scale(${coast})`,
-          textShadow: "0 10px 40px rgba(0,0,0,0.5)",
+          textShadow: isDark ? "0 10px 40px rgba(0,0,0,0.5)" : "0 4px 16px rgba(15,118,110,0.14)",
         }}
       >
         {to}

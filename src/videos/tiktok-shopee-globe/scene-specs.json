@@ -1,0 +1,190 @@
+{
+  "hook": {
+    "kind": "globe-network",
+    "kicker": "STYLE GLOBE 3D · TOÀN CẢNH",
+    "headline": [
+      "CUỘC ĐUA SONG MÃ",
+      "SHOPEE VS TIKTOK SHOP"
+    ],
+    "fromLonLat": [
+      103.82,
+      1.35
+    ],
+    "toLonLat": [
+      105.85,
+      21.03
+    ],
+    "pins": [
+      {
+        "at": [
+          103.82,
+          1.35
+        ],
+        "label": "Singapore",
+        "sub": "Trụ sở Shopee"
+      },
+      {
+        "at": [
+          105.85,
+          21.03
+        ],
+        "label": "Việt Nam",
+        "sub": "Tâm điểm TMĐT",
+        "haloKm": 350
+      }
+    ],
+    "statBadge": "CHÊNH LỆCH CHỈ 4.300 TỶ"
+  },
+  "gmv-bars": {
+    "kind": "globe-network",
+    "kicker": "QUY MÔ GMV VIỆT NAM · QUÝ 3",
+    "headline": [
+      "SHOPEE 74.400 TỶ",
+      "TIKTOK SHOP 70.100 TỶ"
+    ],
+    "fromLonLat": [
+      103.82,
+      1.35
+    ],
+    "toLonLat": [
+      105.85,
+      21.03
+    ],
+    "pins": [
+      {
+        "at": [
+          103.82,
+          1.35
+        ],
+        "label": "Shopee Q3",
+        "sub": "74.400 tỷ (+8%)"
+      },
+      {
+        "at": [
+          105.85,
+          21.03
+        ],
+        "label": "TikTok Shop Q3",
+        "sub": "70.100 tỷ (+60%)",
+        "haloKm": 350
+      }
+    ],
+    "statBadge": "TIKTOK BỨT TỐC +60%"
+  },
+  "gap-strike": {
+    "kind": "globe-network",
+    "kicker": "THU HẸP KHOẢNG CÁCH THỊ PHẦN",
+    "headline": [
+      "TỪ 14,3% RƠI XUỐNG",
+      "CHỈ CÒN 1,7%"
+    ],
+    "fromLonLat": [
+      121.47,
+      31.23
+    ],
+    "toLonLat": [
+      105.85,
+      21.03
+    ],
+    "pins": [
+      {
+        "at": [
+          121.47,
+          31.23
+        ],
+        "label": "Q3/2025",
+        "sub": "Chênh 14,3%"
+      },
+      {
+        "at": [
+          105.85,
+          21.03
+        ],
+        "label": "Q3/2026",
+        "sub": "Chỉ còn 1,7%",
+        "haloKm": 320
+      }
+    ],
+    "statBadge": "THẾ CÂN BẰNG MỚI"
+  },
+  "category-grid": {
+    "kind": "globe-network",
+    "kicker": "10 NGÀNH HÀNG DOANH SỐ LỚN NHẤT",
+    "headline": [
+      "TIKTOK THẮNG 6/10 NGÀNH",
+      "SHOPEE GIỮ 4/10 NGÀNH"
+    ],
+    "fromLonLat": [
+      105.85,
+      21.03
+    ],
+    "toLonLat": [
+      103.82,
+      1.35
+    ],
+    "pins": [
+      {
+        "at": [
+          105.85,
+          21.03
+        ],
+        "label": "TikTok 6/10",
+        "sub": "Thời trang · Làm đẹp",
+        "haloKm": 340
+      },
+      {
+        "at": [
+          103.82,
+          1.35
+        ],
+        "label": "Shopee 4/10",
+        "sub": "Gia dụng · Điện tử"
+      }
+    ],
+    "statBadge": "THỜI TRANG & LÀM ĐẸP LÊN NGÔI"
+  },
+  "sea-ring": {
+    "kind": "globe-network",
+    "kicker": "THƯƠNG MẠI NỘI DUNG ĐÔNG NAM Á",
+    "headline": [
+      "ĐẠT 49,7 TỶ USD",
+      "CHIẾM 32% TỔNG GMV"
+    ],
+    "fromLonLat": [
+      103.82,
+      1.35
+    ],
+    "toLonLat": [
+      105.85,
+      21.03
+    ],
+    "pins": [
+      {
+        "at": [
+          103.82,
+          1.35
+        ],
+        "label": "Đông Nam Á",
+        "sub": "49,7 tỷ USD (32% GMV)"
+      },
+      {
+        "at": [
+          105.85,
+          21.03
+        ],
+        "label": "Việt Nam",
+        "sub": "TikTok +60% YoY",
+        "haloKm": 380
+      }
+    ],
+    "statBadge": "32% GMV ĐÔNG NAM Á"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "GLOBE INSIGHTS",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Khám phá bản đồ thương mại & kinh tế thế giới mỗi ngày",
+    "tag": "GLOBE 3D",
+    "badgeText": "MAP"
+  }
+}

@@ -29,6 +29,7 @@ export const UnitGrid: React.FC<{
   const lightAt = light ?? at + Math.min(30, n) + 8;
   const tone = color ?? palette.warn;
   const lab = interpolate(frame, [lightAt, lightAt + 12], [0, 1], {...clamp, easing: easeOut});
+  const isDark = palette.bg.startsWith("#0") || palette.bg.startsWith("#1");
   return (
     <div style={{position: "absolute", left: PANEL_LEFT, width: PANEL_MAX_W, top, fontFamily: FONT.sans}}>
       <div style={{display: "flex", flexWrap: "wrap"}}>
@@ -60,7 +61,18 @@ export const UnitGrid: React.FC<{
         })}
       </div>
       {label ? (
-        <div style={{marginTop: 26, textAlign: "center", fontSize: 44, fontWeight: 800, color: palette.text, opacity: lab, textShadow: "0 2px 10px rgba(0,0,0,0.7)"}}>
+        <div
+          style={{
+            marginTop: 22,
+            textAlign: "center",
+            fontSize: 34,
+            lineHeight: 1.32,
+            fontWeight: 800,
+            color: palette.text,
+            opacity: lab,
+            textShadow: isDark ? "0 2px 10px rgba(0,0,0,0.7)" : "none",
+          }}
+        >
           {label}
         </div>
       ) : null}

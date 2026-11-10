@@ -1,0 +1,75 @@
+{
+  "id": "tidu-goc4-promo-ads",
+  "flow": "D",
+  "visual": [
+    "text-as-image",
+    "timeline",
+    "news-photo"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Minh Triết",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {
+    "ti đu": "TIDU",
+    "ba mươi phần trăm": "30%",
+    "hai trăm tám mươi gam": "280g",
+    "bảy trăm bảy mươi chín nghìn đồng": "779.000đ",
+    "sáu tháng": "6 tháng"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Đừng để đôi giày chật mũi và đường chỉ may gồ làm bàn chân tê bì của bố mẹ tiểu đường bị trầy loét lúc nào không hay.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "lines": [
+        {
+          "text": "Giày y khoa tiểu đường ti đu mở rộng hộp mũi thêm ba mươi phần trăm và thiết kế lòng trong liền mạch, bảo vệ êm ái cho cả bàn chân sưng phù buổi chiều.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "specs",
+      "lines": [
+        {
+          "text": "Mỗi chiếc giày nhẹ chỉ hai trăm tám mươi gam, đế cao su y khoa bám sàn chống trượt, có hai màu đen và kem lịch sự với mức ưu đãi bảy trăm bảy mươi chín nghìn đồng.",
+          "fact": "f-0021"
+        }
+      ]
+    },
+    {
+      "id": "privilege",
+      "lines": [
+        {
+          "text": "Đặc biệt, mọi đơn hàng đều được giao hai cỡ liền kề về tận nhà để bố mẹ xỏ thử trực tiếp, tặng kèm một đôi vớ và bảo hành sáu tháng.",
+          "fact": "f-0021"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Đặt ngay hôm nay để nhận miễn phí Sổ tay thoát khỏi tê bì và món quà sức khỏe thiết thực nhất dành tặng bố mẹ.",
+          "fact": "f-0021"
+        }
+      ]
+    }
+  ]
+}

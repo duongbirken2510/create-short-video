@@ -20,9 +20,9 @@
     "why": "silent hold on the last frame so the viewer has a beat to share; a missing default once cut four videos at the last word"
   },
   "maxWordsPerSentence": {
-    "value": 25,
+    "value": 45,
     "rule": "§3b",
-    "why": "mechanism sentences with but/because/so run up to ~25 words; longer ones need a full stop. Measured in a syllable-counted language: re-measure for yours"
+    "why": "Vietnamese is monosyllabic (each syllable is space-separated, especially when numbers are written out), so mechanism sentences run up to ~45 tokens"
   },
   "medianWordsPerSentence": {
     "value": 16,
@@ -60,9 +60,9 @@
     "why": "more than half the scenes with on-frame text is a sign of failure; viewers remember none of seven valid headlines"
   },
   "kickerMaxChars": {
-    "value": 25,
+    "value": 35,
     "rule": "§7c",
-    "why": "a kicker is a label, read in one glance"
+    "why": "a kicker is a label, read in one glance (adjusted for Vietnamese syllable spacing)"
   },
   "headlineMaxWords": {
     "value": 6,
@@ -189,6 +189,21 @@
     "rule": "§1b",
     "why": "off by default; a channel may allow one strong word as an accent. More than one turns the accent into the voice. Never in title, description, cover or on-frame text"
   },
+  "fypSuppressedWords": {
+    "value": [
+      "tử vong", "chết người", "chết chóc", "xác chết", "thi thể", "tử thi",
+      "tự tử", "tự sát", "quyên sinh", "rạch tay", "nhảy cầu", "thắt cổ",
+      "giết người", "sát hại", "chém giết", "máu me", "đẫm máu", "thảm khốc",
+      "ma túy", "thuốc phiện", "cần sa", "đập đá", "cờ bạc", "cá độ", "lô đề",
+      "mại dâm", "hiếp dâm", "ấu dâm", "khủng bố",
+      "chữa khỏi 100%", "trị dứt điểm 100%", "thần dược", "thuốc tiên", "cam kết khỏi bệnh",
+      "làm giàu nhanh", "x10 tài khoản", "cam kết lợi nhuận", "nhắn tin zalo", "bấm vào link bio",
+      "suicide", "kill yourself", "self-harm", "dead body", "corpse", "gore", "bloodshed",
+      "miracle cure", "guaranteed profit"
+    ],
+    "rule": "§1c",
+    "why": "multimodal platform filters (OCR on cover and frame, speech-to-text, caption NLP) silently exclude posts with mortality, gore, self-harm, miracle-cure or scam triggers from the For You / Shorts feed without issuing a strike; reframe with neutral clinical/safety wording"
+  },
   "bannedPhrases": {
     "value": [
       "let's dive in", "dive into", "deep dive", "did you know", "you won't believe",
@@ -217,14 +232,32 @@
     "rule": "§3b",
     "why": "one emphasis per video keeps it meaningful"
   },
+  "hookFirstSentenceMaxWords": {
+    "value": 16,
+    "rule": "§1d",
+    "why": "the first sentence must land inside the 0–3 s swipe window (~16 display words max); warm-up clauses push the conflict past the point viewers already swiped"
+  },
+  "hookMaxWords": {
+    "value": 26,
+    "rule": "§1d",
+    "why": "total hook scene capped at ~26 display words (1–2 tight sentences, ~3.5–5.5 s); anything longer belongs in scene 2"
+  },
+  "hookMaxSeconds": {
+    "value": 6,
+    "rule": "§1d",
+    "why": "spoken hook over 6 s delays the first visual cut and loses early retention on TikTok/Shorts"
+  },
   "hookOnlyPhrases": {
     "value": [
       "hello", "hi everyone", "hey guys", "welcome", "in this video", "in today's video",
       "today we", "subscribe", "don't forget", "hit the bell", "before we start",
-      "before we begin", "today's story"
+      "before we begin", "today's story",
+      "xin chào", "chào các bạn", "chào mọi người", "trong video này", "hôm nay chúng ta",
+      "đừng quên đăng ký", "theo báo cáo", "báo cáo chỉ ra", "nghiên cứu chỉ ra",
+      "nhiều người thường nghĩ", "phần lớn mọi người", "chúng ta thường nghĩ"
     ],
-    "rule": "§3b",
-    "why": "long-lived channels greet and ask to subscribe mid-video; only the first seconds are too expensive for it"
+    "rule": "§1d, §3b",
+    "why": "greetings, CTAs, institutional citations ('theo báo cáo...') and generic meta-openers ('nhiều người thường nghĩ...') waste the first 3 seconds; put sources on the frame and drop straight into the paradox, number or moment"
   },
   "bannedMarks": {
     "value": [":", "—", "–", " - ", "etc."],

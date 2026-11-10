@@ -7,9 +7,9 @@ description: Starts a new short by stating the idea in one sentence, picking the
 
 **Announce:** "Using sk-brief for <id>."
 
-Rules: `SOUL.md` three first rules, §1, §2 (`docs/soul/01-voice-and-structure.md`),
-§5 (`docs/soul/03-visuals.md`), §13 (`docs/soul/10-files.md`). The § wins over
-this file.
+Rules: `SOUL.md` three first rules, §1, §1c, §1d, §2 (`docs/soul/01-voice-and-structure.md`),
+§5 (`docs/soul/03-visuals.md`), §10 (`docs/soul/08-cover-and-handoff.md`),
+§13 (`docs/soul/10-files.md`). The § wins over this file.
 
 ## Order (do not swap)
 
@@ -42,7 +42,9 @@ this file.
 - The one-sentence idea and the angle (what the viewer believes now, and the
   turn that negates it).
 - Flow chosen, why, and the shape that was rejected.
-- Visual types and, per scene, what is on screen.
+- Visual types and, per scene, what is on screen (check §1c `fypSuppressedWords`:
+  never plan mortality, gore, miracle-cure or scam trigger words on the cover or
+  on-frame text; frame safety/health stakes as curiosity-gap questions).
 - A fact table that points at **ids** (`f-0001`), not copied numbers or URLs. A
   copied number goes stale silently when the ledger is corrected.
 - Image list with source ids and licences.

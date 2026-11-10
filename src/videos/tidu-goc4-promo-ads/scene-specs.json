@@ -1,0 +1,94 @@
+{
+  "hook": {
+    "kind": "kinetic-type",
+    "mediaSrc": "img/tidu/blog-night.jpg",
+    "kicker": "BẢO VỆ BÀN CHÂN TIỂU ĐƯỜNG",
+    "headline": [
+      "CHẶN ĐỨNG NGUY CƠ",
+      "CỌ XÁT TRẦY LOÉT"
+    ],
+    "mode": "slam",
+    "slamWord": "-95%",
+    "subtitle": "Giảm 95% nguy cơ cọ xát nhờ lòng giày y khoa không đường may gồ",
+    "source": "Thiết kế theo chuẩn Quốc tế IWGDF 2023"
+  },
+  "compare": {
+    "kind": "split-compare",
+    "kicker": "KHÁC BIỆT CHUẨN Y KHOA",
+    "headline": [
+      "MŨI RỘNG +30%",
+      "LÒNG TRONG LIỀN MẠCH"
+    ],
+    "compareImgSrc": "img/tidu/tidu01-wide-toe.jpg",
+    "leftTitle": "GIÀY THƯỜNG",
+    "leftPoints": [
+      "Ép ngón út đỏ rát",
+      "Chỉ may gồ gây trầy da"
+    ],
+    "rightTitle": "GIÀY Y KHOA TIDU01",
+    "rightPoints": [
+      "Mũi rộng +30% thoáng ngón",
+      "Quai dán ôm vừa chân sưng phù"
+    ],
+    "source": "Giải phóng chèn ép dây thần kinh suốt cả ngày"
+  },
+  "specs": {
+    "kind": "product-showcase",
+    "kicker": "DÒNG CHỦ LỰC TIDU01D & TIDU01K",
+    "headline": [
+      "SIÊU NHẸ 280G · CHỐNG TRƯỢT",
+      "ƯU ĐÃI CHỈ 779.000Đ"
+    ],
+    "productImgSrc": "img/tidu/tidu01-pair.png",
+    "productName": "GIÀY Y KHOA TIDU01 (ĐEN / KEM)",
+    "price": "779.000đ",
+    "oldPrice": "1.200.000đ",
+    "features": [
+      "Lòng liền mạch không đường may",
+      "Siêu nhẹ ~280g mỗi chiếc",
+      "Đế cao su y khoa bám sàn ướt",
+      "Lót EVA êm tháo rời linh hoạt"
+    ],
+    "offerBadge": "TIẾT KIỆM NGAY 421.000Đ + TẶNG KÈM 01 ĐÔI VỚ",
+    "source": "Phân phối chính hãng toàn quốc tại giaytieuduong.com"
+  },
+  "privilege": {
+    "kind": "vertical-timeline",
+    "mediaSrc": "img/tidu/blog-5ways.jpg",
+    "kicker": "ĐẶC QUYỀN AN TÂM TUYỆT ĐỐI",
+    "headline": [
+      "3 CAM KẾT VÀNG KHI MUA",
+      "GIÀY TIỂU ĐƯỜNG TIDU"
+    ],
+    "events": [
+      {
+        "date": "ĐẶC QUYỀN 1",
+        "title": "GIAO 2 SIZE LIỀN KỀ",
+        "detail": "Bố mẹ thử tại nhà, chọn 1 đôi vừa nhất",
+        "stat": "THỬ TẠI NHÀ",
+        "highlight": true
+      },
+      {
+        "date": "ĐẶC QUYỀN 2",
+        "title": "MIỄN PHÍ VẬN CHUYỂN",
+        "detail": "Đồng kiểm hàng toàn quốc 2 - 3 ngày",
+        "stat": "FREE SHIP"
+      },
+      {
+        "date": "ĐẶC QUYỀN 3",
+        "title": "BẢO HÀNH & ĐỔI TRẢ",
+        "detail": "Bảo hành 6 tháng · Đổi 1-1 trong 7 ngày",
+        "stat": "6 THÁNG"
+      }
+    ],
+    "source": "Có đủ size từ 36 đến 45 cho cả các cô và các chú"
+  },
+  "cta": {
+    "kind": "outro-follow",
+    "channelKicker": "GIAYTIEUDUONG.COM · ZALO TƯ VẤN 1-1",
+    "title": "ĐẶT NGAY CHO BỐ MẸ",
+    "subtitle": "Nhận miễn phí Sổ Tay Thoát Khỏi Tê Bì + Giao 2 Size thử tận nhà!",
+    "tag": "ƯU ĐÃI 779.000Đ",
+    "logoSrc": "img/tidu/logo.png"
+  }
+}

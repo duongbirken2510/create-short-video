@@ -1,0 +1,88 @@
+{
+  "shots": [
+    {
+      "id": "s01",
+      "line": 0,
+      "lineText": "Thấy bố mẹ tiểu đường tê buốt bàn chân lúc nửa đêm, tuyệt đối đừng đun nước muối gừng thật nóng cho ông bà ngâm.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Thấy bố mẹ tiểu đường tê buốt bàn chân lúc nửa đêm, tuyệt đối đừng đun n...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "cut",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s02",
+      "line": 1,
+      "lineText": "Theo Hiệp hội Đái tháo đường Hoa Kỳ, có tới 50% người bệnh trên 5 năm bị châm chích như kiến bò và mất dần cảm giác nhiệt ở bàn chân.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Theo Hiệp hội Đái tháo đường Hoa Kỳ, có tới 50% người bệnh trên 5 năm bị...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s03",
+      "line": 2,
+      "lineText": "Nước nóng 50°C vốn làm người thường giật mình rút chân ra ngay, nhưng người tiểu đường lại chỉ thấy ấm nhẹ trong khi da đang bị bỏng sâu gây phồng rộp.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Nước nóng 50°C vốn làm người thường giật mình rút chân ra ngay, nhưng ng...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s04",
+      "line": 3,
+      "lineText": "Chuẩn an toàn của Bộ Y tế là chỉ rửa chân nhanh dưới 5 phút bằng nước ấm dưới 37°C, bắt buộc thử nhiệt độ trước bằng cùi chỏ tay.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Chuẩn an toàn của Bộ Y tế là chỉ rửa chân nhanh dưới 5 phút bằng nước ấm...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s05",
+      "line": 4,
+      "lineText": "Ban ngày, bố mẹ cũng cần mang giày y khoa lòng liền mạch và mũi rộng để không ép dây thần kinh hay cọ trầy da lúc đi bộ.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Ban ngày, bố mẹ cũng cần mang giày y khoa lòng liền mạch và mũi rộng để ...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    },
+    {
+      "id": "s06",
+      "line": 5,
+      "lineText": "Anh chị hãy chia sẻ ngay video này cho người thân và nhắn nhận miễn phí Sổ tay thoát khỏi tê bì bản chữ to cho bố mẹ nhé.",
+      "anchor": null,
+      "size": "wide",
+      "camera": "push-in 1.0 -> 1.08",
+      "onScreen": "Anh chị hãy chia sẻ ngay video này cho người thân và nhắn nhận miễn phí ...",
+      "text": null,
+      "visual": "news-photo",
+      "transition": "continuous",
+      "sfx": null,
+      "status": "built"
+    }
+  ]
+}

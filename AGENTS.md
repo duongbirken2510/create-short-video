@@ -2,8 +2,8 @@
 
 A kit for making narrated vertical shorts (TikTok, YouTube Shorts, Reels) with a coding agent and Remotion.
 
-**For any request to make, edit, render or hand off a short, invoke the `sk-pipeline` skill first and follow it. For an ad, TVC or landscape video, invoke `sk-promo` instead.**
-Runtimes without a Skill tool: read `.claude/skills/sk-pipeline/SKILL.md` (also at `.agents/skills/`).
+**For any request to make, edit, render or hand off a short, invoke the `sk-pipeline` skill first and follow it. When the user provides a pre-written article/post + cited source URLs ("bài viết + nguồn"), invoke `sk-article` instead. For an ad, TVC or landscape video, invoke `sk-promo` instead.**
+Runtimes without a Skill tool: read `.claude/skills/sk-pipeline/SKILL.md` or `.claude/skills/sk-article/SKILL.md` (also at `.agents/skills/`).
 
 ## Read first
 
@@ -21,7 +21,10 @@ Open only the `docs/soul/` file for the step you are on. Exact commands per step
 
 | Skill | Use for |
 |---|---|
+| `sk-article` | turning a given article/post + source links ("bài viết + nguồn") into a 6-scene Combo Mix video with real scraped newspaper photos, `duongbirken` top-left logo, and `Exim` voice |
 | `sk-pipeline` | the whole video, in order; start here |
+| `sk-howtolivebetter` | the 785-entry *Cẩm nang Sống Đáng Giá (`#howtolivebetter`)* series (`NNN-cam-nang-<slug>`, Exim voice, Editorial illustrations) |
+| `sk-article` | turning an article/post + cited news URLs into a Combo Mix editorial video |
 | `sk-promo` | an ad, TVC or launch film, vertical or landscape (`docs/promo/`) |
 | `sk-brief` | idea, flow, visual types, licences, `briefs/<id>.md` |
 | `sk-facts` | sourcing, verifying, ledger records, image licences |

@@ -1,0 +1,84 @@
+{
+  "id": "tidu-goc2-5-buoc",
+  "flow": "D",
+  "visual": [
+    "timeline",
+    "archive-plate",
+    "news-photo"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thùy Dung",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {
+    "mười giờ đêm": "10h đêm",
+    "năm bước": "5 bước",
+    "năm phút": "5 phút",
+    "ba mươi bảy độ": "37°C",
+    "ba mươi nhịp": "30 nhịp"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Cứ đặt lưng xuống giường lúc mười giờ đêm là hai bàn chân bố mẹ lại tê rần như kiến bò, đây là năm bước an toàn giúp ông bà êm chân ngủ trọn giấc.",
+          "fact": "f-0017"
+        }
+      ]
+    },
+    {
+      "id": "steps-1-3",
+      "lines": [
+        {
+          "text": "Trước khi ngủ, hãy rửa chân dưới năm phút bằng nước ấm dưới ba mươi bảy độ, tập xoay cổ chân ba mươi nhịp rồi mang một đôi vớ bông trắng cổ rộng.",
+          "fact": "f-0019"
+        }
+      ]
+    },
+    {
+      "id": "step-4-b12",
+      "lines": [
+        {
+          "text": "Thứ tư, người uống thuốc hạ đường huyết lâu năm rất dễ thiếu hụt vitamin nhóm B, nên bổ sung cá biển, trứng gà và rau xanh đậm để nuôi dưỡng bao thần kinh.",
+          "fact": "f-0019"
+        }
+      ]
+    },
+    {
+      "id": "step-5-shoe",
+      "lines": [
+        {
+          "text": "Quan trọng nhất là bước thứ năm, giải phóng chèn ép suốt ban ngày bằng giày y khoa lòng liền mạch để đầu dây thần kinh không bị kích thích bùng phát về đêm.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "self-check",
+      "lines": [
+        {
+          "text": "Mỗi tối anh chị nhớ soi đèn kiểm tra lòng bàn chân bố mẹ, nếu thấy vết hằn đỏ sâu hoặc nốt chai dày thì phải đổi ngay đôi giày đang chật mũi.",
+          "fact": "f-0019"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Hãy lưu lại năm bước chăm sóc chuẩn Bộ Y tế này và theo dõi kênh để bảo vệ đôi chân khỏe mạnh cho bố mẹ mỗi ngày.",
+          "fact": "f-0019"
+        }
+      ]
+    }
+  ]
+}

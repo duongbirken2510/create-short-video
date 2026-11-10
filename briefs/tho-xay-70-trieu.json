@@ -1,0 +1,187 @@
+[
+  {
+    "id": "tho-xay-70-trieu",
+    "title": "Trả 70 Triệu/Tháng Hút Thợ Xây & 3 Bài Học Sống Còn Cho Chủ Doanh Nghiệp SME",
+    "theme": "editorial",
+    "flow": "D",
+    "visual": ["archive-plate", "timeline", "text-as-image"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {},
+    "spelling": {
+      "bảy mươi triệu đồng": "70 triệu đồng",
+      "ba mươi triệu": "30 triệu",
+      "một phẩy bảy mươi lăm triệu tỷ đồng": "1,75 triệu tỷ đồng",
+      "hai nghìn không trăm hai mươi bảy": "2027",
+      "ba trăm năm mươi bảy nghìn đồng": "357.000đ",
+      "một triệu đồng": "1.000.000đ",
+      "tám mươi phần trăm": "80%"
+    },
+    "source": {
+      "id": "s-0010",
+      "title": "Có doanh nghiệp trả 70 triệu đồng/tháng để hút thợ xây & Nghị quyết dự toán ngân sách Nhà nước năm 2027",
+      "url": "https://cafef.vn/co-doanh-nghiep-tra-70-trieu-dong-thang-de-hut-tho-xay-nha-thau-khac-bat-luc-nhin-nguoi-lao-dong-roi-di-188261109105527351.chn",
+      "publisher": "CafeF (Phỏng vấn Chủ tịch VACC Nguyễn Quốc Hiệp) & VnExpress (09/11/2026)",
+      "licence": "Public statistical data / fair news commentary; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0013",
+        "claim": "Theo ông Nguyễn Quốc Hiệp, Chủ tịch Hiệp hội các nhà thầu xây dựng Việt Nam (VACC) trên CafeF (09/11/2026), xuất hiện doanh nghiệp trả 65-70 triệu đồng/tháng để hút thợ lành nghề và vận hành máy, gấp hơn 2 lần mặt bằng 28-30 triệu đồng/tháng.",
+        "value": "Lương hút thợ 65-70 triệu/tháng vs mặt bằng 28-30 triệu/tháng"
+      },
+      {
+        "id": "f-0014",
+        "claim": "Quốc hội thông qua Nghị quyết dự toán ngân sách Nhà nước năm 2027 sáng 09/11/2026 với tổng thu hơn 3,33 triệu tỷ đồng và chi đầu tư phát triển khoảng 1,75 triệu tỷ đồng, trong khi lao động nông nhàn dịch chuyển vào khu công nghiệp.",
+        "value": "Chi đầu tư phát triển năm 2027 đạt 1,75 triệu tỷ đồng"
+      },
+      {
+        "id": "f-0015",
+        "claim": "Nhiều gói thầu vẫn lập dự toán theo định mức nhân công cũ 350.000 - 357.000 đồng/ngày công, trong khi giá thuê thợ kỹ thuật thực tế ngoài thị trường vọt lên 800.000 - 1.000.000 đồng/ngày, cộng thêm chỉ được thanh toán 75-80% theo khối lượng.",
+        "value": "Định mức 350-357k/ngày vs Thực tế 800k-1 triệu/ngày; thanh toán 75-80%"
+      },
+      {
+        "id": "f-0016",
+        "claim": "Ba bài học quản trị cho doanh nghiệp SME và nhà xưởng: (1) Đầu tư máy móc giảm nặng nhọc và ổn định thu nhập quanh năm; (2) Không báo giá B2B theo định mức cũ trên sổ sách; (3) Biết từ chối hợp đồng lỗ định trước.",
+        "value": "3 bài học quản trị cốt lõi cho doanh nghiệp SME trước bão chi phí nhân công"
+      }
+    ],
+    "cover": {
+      "kicker": "GÓC NHÌN QUẢN TRỊ & VĨ MÔ",
+      "headline": ["TRẢ 70 TRIỆU/THÁNG", "ĐỂ HÚT THỢ XÂY"],
+      "stat": "70 TRIỆU",
+      "stamp": "BÀI HỌC CHO CHỦ SME",
+      "mediaSrc": "img/tho-xay-70-trieu/construction-hero.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Trả tới bảy mươi triệu đồng một tháng để hút thợ xây lành nghề, gấp hơn hai lần mặt bằng ba mươi triệu, nhưng nhiều nhà thầu vẫn bất lực nhìn thợ nòng cốt rời đi.",
+            "fact": "f-0013"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tho-xay-70-trieu/construction-hero.png",
+          "kicker": "CAFEF & VACC · 09/11/2026",
+          "headline": ["TRẢ 70 TRIỆU/THÁNG", "ĐỂ HÚT THỢ XÂY LÀNH NGHỀ"],
+          "docTitle": "CHỦ TỊCH VACC NGUYỄN QUỐC HIỆP",
+          "chartSrc": "img/tho-xay-70-trieu/vacc-chart.png",
+          "quote": "Doanh nghiệp sẵn sàng trả 65 - 70 triệu/tháng hút thợ lành nghề, cao gấp đôi mặt bằng 28 - 30 triệu/tháng.",
+          "docSource": "CafeF phỏng vấn Chủ tịch VACC · 09/11/2026",
+          "stampText": "70 TRIỆU"
+        }
+      },
+      {
+        "id": "macro-shift",
+        "lines": [
+          {
+            "text": "Sau một thập kỷ, cán cân đã đảo chiều hoàn toàn, khi một phẩy bảy mươi lăm triệu tỷ đồng vốn đầu tư công năm hai nghìn không trăm hai mươi bảy được bơm ra, việc thì ngập đầu nhưng công trường lại thiếu quân.",
+            "fact": "f-0014"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tho-xay-70-trieu/public-investment.png",
+          "kicker": "ĐẢO CHIỀU CUNG CẦU SAU 1 THẬP KỶ",
+          "headline": ["1,75 TRIỆU TỶ BƠM RA", "VIỆC NGẬP ĐẦU MÀ THIẾU THỢ"],
+          "events": [
+            {"date": "10 NĂM TRƯỚC", "title": "ÍT VIỆC · NHIỀU THẦU", "detail": "Cắn răng bỏ thầu giá thấp để giữ quân", "stat": "ĐUA GIÁ"},
+            {"date": "NGÂN SÁCH 2027", "title": "ĐẠI SÓNG HẠ TẦNG", "detail": "Quốc hội thông qua chi đầu tư phát triển", "stat": "1,75 TRIỆU TỶ", "highlight": true},
+            {"date": "HIỆN TẠI", "title": "LAO ĐỘNG VÀO KCN", "detail": "Việc ngập đầu nhưng nhà thầu không đủ quân", "stat": "KHÁT THỢ"}
+          ],
+          "source": "Nguồn: Nghị quyết Quốc hội (VnExpress 09/11/2026) & VACC"
+        }
+      },
+      {
+        "id": "unit-cost-gap",
+        "lines": [
+          {
+            "text": "Điểm nghẽn chí mạng nằm ở chỗ định mức trên giấy chỉ tính ba trăm năm mươi bảy nghìn đồng một ngày công, trong khi giá thuê thợ thực chiến đã vọt lên một triệu đồng mỗi ngày.",
+            "fact": "f-0015"
+          }
+        ],
+        "visualSpec": {
+          "kind": "compare-bars",
+          "mediaSrc": "img/tho-xay-70-trieu/construction-hero.png",
+          "kicker": "ĐỊNH MỨC TRÊN GIẤY VS CHI PHÍ THỰC CHIẾN",
+          "headline": ["GIÁ NHÂN CÔNG THỰC TẾ", "GẤP GẦN 3 LẦN DỰ TOÁN"],
+          "bars": [
+            {"label": "Định mức dự toán cũ (trên giấy)", "value": 357},
+            {"label": "Giá thuê thợ kỹ thuật thực tế", "value": 1000}
+          ],
+          "unit": "k/ngày",
+          "focus": 1,
+          "source": "Nguồn: Hiệp hội các nhà thầu xây dựng Việt Nam (VACC)"
+        }
+      },
+      {
+        "id": "cashflow-trap",
+        "lines": [
+          {
+            "text": "Đơn giá thực tế gấp ba lần dự toán, lại phải ứng vốn trước mà chỉ được thanh toán tám mươi phần trăm theo khối lượng, khiến việc trúng thầu đồng nghĩa với một khoản lỗ định trước.",
+            "fact": "f-0015"
+          }
+        ],
+        "visualSpec": {
+          "kind": "progress-ring",
+          "mediaSrc": "img/tho-xay-70-trieu/public-investment.png",
+          "kicker": "BẪY DÒNG TIỀN CỦA NHÀ THẦU",
+          "headline": ["VÌ SAO TRÚNG THẦU", "LÀ LỖ ĐỊNH TRƯỚC?"],
+          "value": 80,
+          "decimals": 0,
+          "label": "Tỷ lệ thanh toán tối đa theo khối lượng (nhà thầu phải tự ứng trước 100%)",
+          "source": "Nguồn: Phân tích cơ chế thanh toán & định mức xây dựng (CafeF)"
+        }
+      },
+      {
+        "id": "sme-lessons",
+        "lines": [
+          {
+            "text": "Nhìn rộng ra doanh nghiệp vừa và nhỏ, đây là lúc phải giữ người bằng máy móc và thu nhập ổn định, xóa bỏ ngay định mức báo giá cũ, và bản lĩnh từ chối những đơn hàng lỗ định trước.",
+            "fact": "f-0016"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tho-xay-70-trieu/sme-lessons.png",
+          "kicker": "GÓC NHÌN CÁ NHÂN · 3 BÀI HỌC QUẢN TRỊ",
+          "headline": ["3 NGUYÊN TẮC SỐNG CÒN", "CHO CHỦ XƯỞNG & SME"],
+          "events": [
+            {"date": "BÀI HỌC 1", "title": "KHÉP LẠI THỜI GIÁ RẺ", "detail": "Giữ người bằng máy móc giảm nặng nhọc & thu nhập ổn định", "stat": "GIỮ QUÂN"},
+            {"date": "BÀI HỌC 2", "title": "BỎ ĐỊNH MỨC CŨ", "detail": "Không báo giá B2B theo sổ sách cũ khi chi phí trượt xa", "stat": "GIỮ VỐN", "highlight": true},
+            {"date": "BÀI HỌC 3", "title": "BẢN LĨNH TỪ CHỐI", "detail": "Từ chối đơn hàng lỗ định trước, chọn việc có lãi thực chất", "stat": "LÃI THỰC"}
+          ],
+          "source": "Góc nhìn Quản trị Doanh nghiệp SME & Sản xuất"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Trong ngành của anh em hiện tại, chi phí nhân sự thực tế đã vênh bao nhiêu phần trăm so với định mức cũ, hãy để lại bình luận và theo dõi kênh nhé.",
+            "fact": "f-0016"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "GÓC NHÌN KINH TẾ & QUẢN TRỊ",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Ngành của anh em đang vênh bao nhiêu % chi phí nhân sự? Cùng bình luận bên dưới!",
+          "tag": "QUẢN TRỊ SME",
+          "badgeText": "B2B"
+        }
+      }
+    ],
+    "caption": "Trả 70 triệu/tháng để hút thợ xây: Nghịch lý 1,75 triệu tỷ đầu tư công & 3 bài học sống còn cho chủ doanh nghiệp SME!",
+    "hashtags": ["#quantridoanhnghiep", "#sme", "#kinhte", "#xaydung", "#dautucong", "#cafef"]
+  }
+]
+

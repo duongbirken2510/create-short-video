@@ -1,0 +1,10 @@
+import {FPS} from "../../shared/theme";
+import {sceneTimings, totalFrames, withCaptions, type Voice} from "../../shared/timings";
+import narration from "./narration.json";
+import rawVoice from "./voice.json";
+
+export {FPS};
+export const VOICE: Voice = withCaptions(rawVoice as unknown as Voice, narration);
+export const OUTRO_HOLD = narration.outroHold;
+export const DURATION = totalFrames(VOICE, FPS, OUTRO_HOLD);
+export const TIMINGS = sceneTimings(VOICE, FPS, OUTRO_HOLD);

@@ -1,0 +1,82 @@
+{
+  "hook": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "darkScrim": true,
+    "kicker": "DỮ LIỆU TMĐT · QUÝ 3/2026",
+    "headline": [
+      "CUỘC ĐUA SONG MÃ",
+      "SHOPEE VS TIKTOK SHOP"
+    ],
+    "headlineTone": "light",
+    "stamp": "CHÊNH LỆCH CHỈ 4.300 TỶ"
+  },
+  "gmv-bars": {
+    "kind": "compare-bars",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "SO KÈ DOANH SỐ GMV QUÝ 3",
+    "headline": [
+      "SHOPEE TĂNG 8%",
+      "TIKTOK SHOP BỨT TỐC 60%"
+    ],
+    "bars": [
+      {
+        "label": "Shopee (+8% YoY)",
+        "value": 74.4,
+        "color": "#FFC83D"
+      },
+      {
+        "label": "TikTok Shop (+60% YoY)",
+        "value": 70.1,
+        "color": "#3FD0FF"
+      }
+    ],
+    "unit": "k tỷ",
+    "focus": 1,
+    "source": "Nguồn: Báo cáo YouNet ECI · Quý 3/2026"
+  },
+  "gap-strike": {
+    "kind": "strike-replace",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "CHÊNH LỆCH THỊ PHẦN HAI SÀN",
+    "headline": [
+      "KHOẢNG CÁCH BỊ XÓA BỎ"
+    ],
+    "from": "CHÊNH 14,3%",
+    "to": "CHỈ CÒN 1,7%",
+    "source": "Nguồn: Metric · So sánh Q3/2025 và Q3/2026"
+  },
+  "category-grid": {
+    "kind": "unit-grid",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "10 NGÀNH HÀNG DOANH SỐ LỚN NHẤT",
+    "headline": [
+      "TIKTOK DẪN ĐẦU 6/10 NGÀNH"
+    ],
+    "total": 10,
+    "count": 6,
+    "shape": "dot",
+    "label": "6 ngành TikTok thắng (Thời trang, Làm đẹp) · 4 ngành Shopee giữ",
+    "source": "Nguồn: Metric · Phân tích Top 10 ngành hàng Quý 3/2026"
+  },
+  "sea-ring": {
+    "kind": "progress-ring",
+    "mediaSrc": "img/tiktok-shopee/content-commerce.png",
+    "kicker": "THƯƠNG MẠI NỘI DUNG ĐÔNG NAM Á",
+    "headline": [
+      "LƯỚT VIDEO CHỐT ĐƠN LÊN NGÔI"
+    ],
+    "value": 32,
+    "decimals": 0,
+    "label": "32% tổng GMV khu vực = 49,7 tỷ USD",
+    "source": "Nguồn: Báo cáo Momentum Works (Singapore)"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "DATA INSIGHTS",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Giải mã thị trường bằng biểu đồ dữ liệu trực quan mỗi ngày",
+    "tag": "DATA NEWS",
+    "badgeText": "DATA"
+  }
+}

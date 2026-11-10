@@ -1,0 +1,76 @@
+{
+  "hook": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "HỒ SƠ BÁO CHÍ · VNEXPRESS",
+    "headline": [
+      "TIKTOK SHOP ÁP SÁT",
+      "NGÔI VƯƠNG CỦA SHOPEE"
+    ],
+    "docTitle": "VNEXPRESS KINH DOANH",
+    "quote": "Shopee và TikTok Shop đã đạt thế cân bằng nhau về quy mô thị phần vào quý III/2026.",
+    "docSource": "VnExpress Kinh doanh · 09/11/2026",
+    "stampText": "CÂN BẰNG"
+  },
+  "gmv-bars": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "TRÍCH LỤC BÁO CÁO YOUNET ECI",
+    "headline": [
+      "KHOẢNG CÁCH GMV",
+      "CHỈ CÒN 4.300 TỶ"
+    ],
+    "docTitle": "YOUNET ECI Q3/2026",
+    "quote": "Doanh số Shopee đạt 74.400 tỷ đồng (+8%), trong khi TikTok Shop tăng 60% đạt 70.100 tỷ đồng.",
+    "docSource": "Báo cáo Tăng trưởng TMĐT YouNet ECI",
+    "stampText": "+60% GMV"
+  },
+  "gap-strike": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "TRÍCH LỤC DỮ LIỆU METRIC",
+    "headline": [
+      "CHÊNH LỆCH THỊ PHẦN",
+      "14,3% XUỐNG 1,7%"
+    ],
+    "docTitle": "METRIC ANALYTICS",
+    "quote": "Chênh lệch thị phần thu hẹp mạnh từ 14,3 điểm phần trăm (Q3/2025) xuống chỉ còn 1,7 điểm phần trăm.",
+    "docSource": "Nền tảng dữ liệu Metric · Quý 3/2026",
+    "stampText": "CHỈ 1,7%"
+  },
+  "category-grid": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "BẰNG CHỨNG 10 NGÀNH HÀNG",
+    "headline": [
+      "BIỂU ĐỒ THỊ PHẦN",
+      "THEO NHÓM NGÀNH"
+    ],
+    "docTitle": "TOP 10 NGÀNH HÀNG",
+    "chartSrc": "img/tiktok-shopee/vnexpress-chart.png",
+    "quote": "TikTok Shop nắm 6/10 ngành doanh số cao nhất (thời trang, làm đẹp); Shopee giữ 4 ngành còn lại.",
+    "docSource": "Biểu đồ Metric trên VnExpress",
+    "stampText": "6/10 NGÀNH"
+  },
+  "sea-ring": {
+    "kind": "archive-doc",
+    "mediaSrc": "img/tiktok-shopee/content-commerce.png",
+    "kicker": "BÁO CÁO MOMENTUM WORKS",
+    "headline": [
+      "THƯƠNG MẠI NỘI DUNG",
+      "49,7 TỶ USD ĐÔNG NAM Á"
+    ],
+    "docTitle": "MOMENTUM WORKS SINGAPORE",
+    "quote": "Thương mại dựa trên nội dung đã trở thành trụ cột cốt lõi với 49,7 tỷ USD, chiếm 32% GMV Đông Nam Á.",
+    "docSource": "Momentum Works Report · Singapore",
+    "stampText": "32% GMV"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "HỒ SƠ KINH TẾ",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Bóc tách báo cáo kinh tế & hồ sơ thị trường có kiểm chứng",
+    "tag": "ARCHIVE",
+    "badgeText": "DOC"
+  }
+}

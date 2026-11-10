@@ -1,0 +1,85 @@
+{
+  "hook": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "darkScrim": true,
+    "kicker": "THƯƠNG MẠI ĐIỆN TỬ · QUÝ 3",
+    "headline": [
+      "TIKTOK SHOP ÁP SÁT",
+      "NGÔI VƯƠNG CỦA SHOPEE"
+    ],
+    "headlineTone": "light",
+    "stamp": "CHÊNH LỆCH CHỈ CÒN 1,7%"
+  },
+  "gmv-gap": {
+    "kind": "big-stat",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "TỐC ĐỘ TĂNG TRƯỞNG TIKTOK SHOP",
+    "value": 60,
+    "fromValue": 8,
+    "decimals": 0,
+    "prefix": "+",
+    "suffix": "%",
+    "subtitle": "GMV đạt 70.100 tỷ đồng, chỉ còn kém Shopee đúng 4.300 tỷ",
+    "stamp": "SHOPEE: 74.400 TỶ (+8%)",
+    "polaroid": {
+      "src": "img/tiktok-shopee/vnexpress-chart.png",
+      "caption": "CUỘC ĐUA THỊ PHẦN QUÝ 3",
+      "source": "Nguồn: YouNet ECI & VnExpress"
+    }
+  },
+  "share-shrink": {
+    "kind": "big-stat",
+    "mediaSrc": "img/tiktok-shopee/hero-duel.png",
+    "kicker": "KHOẢNG CÁCH THỊ PHẦN HAI SÀN",
+    "value": 1.7,
+    "fromValue": 14.3,
+    "decimals": 1,
+    "suffix": "%",
+    "subtitle": "Thu hẹp thần tốc từ mức 14,3 điểm phần trăm cùng kỳ năm trước",
+    "stamp": "THẾ CÂN BẰNG LỊCH SỬ"
+  },
+  "category-battle": {
+    "kind": "compare-bars",
+    "mediaSrc": "img/tiktok-shopee/gmv-race.png",
+    "kicker": "BẢN ĐỒ 10 NGÀNH HÀNG LỚN NHẤT",
+    "headline": [
+      "TIKTOK THẮNG THỜI TRANG",
+      "SHOPEE GIỮ ĐIỆN GIA DỤNG"
+    ],
+    "bars": [
+      {
+        "label": "TikTok Shop (Thời trang, Làm đẹp)",
+        "value": 6,
+        "color": "#D94126"
+      },
+      {
+        "label": "Shopee (Gia dụng, Điện tử)",
+        "value": 4,
+        "color": "#141414"
+      }
+    ],
+    "unit": " ngành",
+    "focus": 0,
+    "source": "Nguồn: Metric · Top 10 ngành hàng doanh số cao nhất Q3/2026"
+  },
+  "content-commerce": {
+    "kind": "big-stat",
+    "mediaSrc": "img/tiktok-shopee/content-commerce.png",
+    "kicker": "THƯƠNG MẠI NỘI DUNG ĐÔNG NAM Á",
+    "value": 49.7,
+    "fromValue": 12,
+    "decimals": 1,
+    "suffix": " TỶ USD",
+    "subtitle": "Chiếm 32% tổng doanh số các sàn TMĐT toàn khu vực",
+    "stamp": "MUA SẮM KHÁM PHÁ LÊN NGÔI"
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "BẢN TIN THỊ TRƯỜNG",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Mỗi ngày một câu chuyện kinh doanh & dữ liệu thị trường thật",
+    "tag": "KINH DOANH",
+    "badgeText": "BIZ"
+  }
+}

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "exim-giay-viet",
+    "title": "Vì sao giày Việt vượt Trung Quốc ở Mỹ mà cả nước xuất khẩu giày dép vẫn tăng chậm?",
+    "flow": "L",
+    "visual": ["news-photo", "archive-plate"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "public/voices/exim-ref.wav",
+      "tempo": 1
+    },
+    "pronounce": {
+      "USD": "đô la Mỹ"
+    },
+    "spelling": {},
+    "source": {
+      "id": "s-0008",
+      "title": "Báo cáo Xuất nhập khẩu Giày dép Việt Nam & Thị phần Nhập khẩu Hoa Kỳ 2026",
+      "url": "https://www.tiktok.com/@exim.purchasing/video/7705972161445432596",
+      "publisher": "Cục Thống kê & Hiệp hội Da giày Việt Nam (LEFASO)",
+      "licence": "Public statistical trade data; cited on frame",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0005",
+        "claim": "Trong 3 tháng đầu năm 2026, thị phần giày dép Việt Nam nhập khẩu vào Hoa Kỳ đạt 40,24%, tăng từ mức 33,84% và vượt qua Trung Quốc để trở thành nhà cung cấp lớn nhất.",
+        "value": "40,24% thị phần tại Mỹ (tăng từ 33,84%)"
+      },
+      {
+        "id": "f-0006",
+        "claim": "Cùng kỳ 3 tháng đầu năm 2026, thị phần giày dép Trung Quốc tại thị trường Hoa Kỳ giảm mạnh từ 33,94% xuống còn 18,27%.",
+        "value": "18,27% thị phần Trung Quốc tại Mỹ (giảm từ 33,94%)"
+      },
+      {
+        "id": "f-0007",
+        "claim": "Theo Cục Thống kê, luỹ kế 10 tháng năm 2026, tổng kim ngạch xuất khẩu giày dép cả nước đạt khoảng 20,24 tỷ USD, chỉ tăng 1,8% so với cùng kỳ.",
+        "value": "20,24 tỷ USD sau 10 tháng (+1,8%)"
+      },
+      {
+        "id": "f-0008",
+        "claim": "Theo Hiệp hội Da giày, dù thị trường Mỹ tăng trưởng tốt nhưng sức mua tại các thị trường lớn khác phục hồi chậm, khiến tổng xuất khẩu toàn ngành chỉ nhích nhẹ hơn 1%.",
+        "value": "Một thị trường tăng nhanh chưa kéo cả ngành tăng nhanh"
+      }
+    ],
+    "cover": {
+      "kicker": "GIÀY DÉP · THỊ TRƯỜNG HOA KỲ",
+      "headline": ["GIÀY VIỆT", "VƯỢT TRUNG QUỐC"],
+      "stat": "40,24%",
+      "stamp": "3 THÁNG ĐẦU NĂM 2026",
+      "mediaSrc": "img/exim-giay-viet/port-hook.jpg"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Giày dép Việt Nam vừa vượt Trung Quốc để trở thành nhà cung cấp lớn nhất tại thị trường Hoa Kỳ.",
+            "fact": "f-0005"
+          },
+          {
+            "text": "Thế nhưng xuất khẩu giày dép của cả nước lại tăng rất chậm, chuyện nghịch lý này thực chất là thế nào?",
+            "fact": "f-0007"
+          }
+        ],
+        "visualSpec": {
+          "kind": "hero-headline",
+          "mediaSrc": "img/exim-giay-viet/port-hook.jpg",
+          "darkScrim": true,
+          "kicker": "GIÀY DÉP · THỊ TRƯỜNG HOA KỲ",
+          "headline": ["GIÀY VIỆT", "VƯỢT TRUNG QUỐC"],
+          "headlineTone": "light"
+        }
+      },
+      {
+        "id": "stat-vn",
+        "lines": [
+          {
+            "text": "Trong ba tháng đầu năm 2026, giày dép Việt Nam chiếm bốn mươi phẩy hai mươi bốn phần trăm thị phần nhập khẩu vào Hoa Kỳ, tăng vọt từ mức ba mươi ba phẩy tám mươi bốn phần trăm.",
+            "fact": "f-0005"
+          }
+        ],
+        "visualSpec": {
+          "kind": "big-stat",
+          "kicker": "THỊ PHẦN GIÀY DÉP NHẬP VÀO HOA KỲ",
+          "value": 40.24,
+          "fromValue": 33.84,
+          "decimals": 2,
+          "suffix": "%",
+          "subtitle": "giày dép Việt Nam, từ 33,84%",
+          "stamp": "3 THÁNG ĐẦU NĂM 2026",
+          "polaroid": {
+            "src": "img/exim-giay-viet/shoe-polaroid.jpg",
+            "caption": "ẢNH MINH HOẠ: GIÀY DA",
+            "source": "Nguồn: số liệu nhập khẩu của Hoa Kỳ"
+          }
+        }
+      },
+      {
+        "id": "stat-cn",
+        "lines": [
+          {
+            "text": "Cùng kỳ đó, thị phần của Trung Quốc tại Mỹ rơi mạnh từ ba mươi ba phẩy chín mươi tư phần trăm xuống chỉ còn mười tám phẩy hai mươi bảy phần trăm.",
+            "fact": "f-0006"
+          }
+        ],
+        "visualSpec": {
+          "kind": "big-stat",
+          "kicker": "TRUNG QUỐC, CÙNG KỲ",
+          "value": 18.27,
+          "fromValue": 33.94,
+          "decimals": 2,
+          "suffix": "%",
+          "subtitle": "thị phần, giảm từ 33,94%"
+        }
+      },
+      {
+        "id": "stat-total",
+        "lines": [
+          {
+            "text": "Trong khi đó theo Cục Thống kê, mười tháng năm 2026 cả nước xuất khẩu hơn hai mươi phẩy hai mươi tư tỷ USD giày dép, chỉ tăng một phẩy tám phần trăm.",
+            "fact": "f-0007"
+          }
+        ],
+        "visualSpec": {
+          "kind": "hero-headline",
+          "mediaSrc": "img/exim-giay-viet/containers-yard.jpg",
+          "darkScrim": true,
+          "kicker": "CẢ NƯỚC · 10 THÁNG 2026",
+          "headline": ["20,24 TỶ USD", "CHỈ TĂNG 1,8%"],
+          "headlineTone": "light"
+        }
+      },
+      {
+        "id": "lesson",
+        "lines": [
+          {
+            "text": "Theo Hiệp hội Da giày, một thị trường tăng nhanh chưa chắc kéo cả ngành tăng nhanh, nên đọc số liệu phải nhìn cả thị trường lẫn cả nước.",
+            "fact": "f-0008"
+          }
+        ],
+        "visualSpec": {
+          "kind": "hero-headline",
+          "mediaSrc": "img/exim-giay-viet/bridge-lesson.jpg",
+          "darkScrim": true,
+          "kicker": "BÀI HỌC",
+          "headline": ["ĐỌC CẢ THỊ TRƯỜNG", "LẪN CẢ NƯỚC"],
+          "headlineTone": "light",
+          "stamp": "MỘT THỊ TRƯỜNG CHƯA LÀ TẤT CẢ",
+          "stampTop": 685
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Theo dõi kênh để mỗi ngày đọc một câu chuyện xuất nhập khẩu bằng số liệu thật."
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "CHUYỆN XUẤT KHẨU",
+          "title": "THEO DÕI KÊNH",
+          "subtitle": "Mỗi ngày một câu chuyện xuất nhập khẩu",
+          "tag": "KIẾN THỨC",
+          "badgeText": "XNK"
+        }
+      }
+    ],
+    "caption": "Vì sao giày Việt vượt Trung Quốc ở Mỹ (chiếm 40,24% thị phần) mà cả nước xuất khẩu giày dép 10 tháng vẫn tăng chậm (+1,8%)?",
+    "hashtags": ["#chuyenxnk", "#giaydep", "#xuatnhapkhau", "#thitruongmy", "#kinhte", "#fyp"]
+  }
+]

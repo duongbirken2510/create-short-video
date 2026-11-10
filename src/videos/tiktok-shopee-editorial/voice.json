@@ -1,0 +1,1364 @@
+{
+  "hash": "534b353e128ef2ef",
+  "engine": "vieneu:public/voices/exim-ref.wav",
+  "duration": 56.03,
+  "audio": "audio/tiktok-shopee-editorial/voice.mp3",
+  "words": [
+    {
+      "text": "Ngôi",
+      "start": 0,
+      "end": 0.23,
+      "line": 0
+    },
+    {
+      "text": "vương",
+      "start": 0.25,
+      "end": 0.518,
+      "line": 0
+    },
+    {
+      "text": "thương",
+      "start": 0.541,
+      "end": 0.847,
+      "line": 0
+    },
+    {
+      "text": "mại",
+      "start": 0.874,
+      "end": 1.066,
+      "line": 0
+    },
+    {
+      "text": "điện",
+      "start": 1.082,
+      "end": 1.312,
+      "line": 0
+    },
+    {
+      "text": "tử",
+      "start": 1.332,
+      "end": 1.485,
+      "line": 0
+    },
+    {
+      "text": "của",
+      "start": 1.498,
+      "end": 1.69,
+      "line": 0
+    },
+    {
+      "text": "Shopee",
+      "start": 1.707,
+      "end": 2.013,
+      "line": 0
+    },
+    {
+      "text": "đang",
+      "start": 2.04,
+      "end": 2.269,
+      "line": 0
+    },
+    {
+      "text": "bị",
+      "start": 2.289,
+      "end": 2.442,
+      "line": 0
+    },
+    {
+      "text": "TikTok",
+      "start": 2.456,
+      "end": 2.762,
+      "line": 0
+    },
+    {
+      "text": "Shop",
+      "start": 2.789,
+      "end": 3.019,
+      "line": 0
+    },
+    {
+      "text": "phả",
+      "start": 3.039,
+      "end": 3.23,
+      "line": 0
+    },
+    {
+      "text": "hơi",
+      "start": 3.247,
+      "end": 3.438,
+      "line": 0
+    },
+    {
+      "text": "nóng",
+      "start": 3.455,
+      "end": 3.685,
+      "line": 0
+    },
+    {
+      "text": "sát",
+      "start": 3.704,
+      "end": 3.896,
+      "line": 0
+    },
+    {
+      "text": "gáy",
+      "start": 3.913,
+      "end": 4.104,
+      "line": 0
+    },
+    {
+      "text": "khi",
+      "start": 4.121,
+      "end": 4.312,
+      "line": 0
+    },
+    {
+      "text": "khoảng",
+      "start": 4.329,
+      "end": 4.635,
+      "line": 0
+    },
+    {
+      "text": "cách",
+      "start": 4.662,
+      "end": 4.892,
+      "line": 0
+    },
+    {
+      "text": "thị",
+      "start": 4.912,
+      "end": 5.103,
+      "line": 0
+    },
+    {
+      "text": "phần",
+      "start": 5.12,
+      "end": 5.349,
+      "line": 0
+    },
+    {
+      "text": "giờ",
+      "start": 5.369,
+      "end": 5.561,
+      "line": 0
+    },
+    {
+      "text": "chỉ",
+      "start": 5.578,
+      "end": 5.769,
+      "line": 0
+    },
+    {
+      "text": "còn",
+      "start": 5.786,
+      "end": 5.977,
+      "line": 0
+    },
+    {
+      "text": "1,7%",
+      "start": 5.994,
+      "end": 6.377,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Theo",
+      "start": 7.16,
+      "end": 7.451,
+      "line": 1
+    },
+    {
+      "text": "báo",
+      "start": 7.476,
+      "end": 7.719,
+      "line": 1
+    },
+    {
+      "text": "cáo",
+      "start": 7.74,
+      "end": 7.983,
+      "line": 1
+    },
+    {
+      "text": "mới",
+      "start": 8.004,
+      "end": 8.247,
+      "line": 1
+    },
+    {
+      "text": "nhất",
+      "start": 8.268,
+      "end": 8.559,
+      "line": 1
+    },
+    {
+      "text": "từ",
+      "start": 8.584,
+      "end": 8.778,
+      "line": 1
+    },
+    {
+      "text": "YouNet",
+      "start": 8.795,
+      "end": 9.28,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "doanh",
+      "start": 9.322,
+      "end": 9.662,
+      "line": 1
+    },
+    {
+      "text": "số",
+      "start": 9.692,
+      "end": 9.886,
+      "line": 1
+    },
+    {
+      "text": "quý",
+      "start": 9.903,
+      "end": 10.145,
+      "line": 1
+    },
+    {
+      "text": "ba",
+      "start": 10.166,
+      "end": 10.36,
+      "line": 1
+    },
+    {
+      "text": "của",
+      "start": 10.377,
+      "end": 10.62,
+      "line": 1
+    },
+    {
+      "text": "Shopee",
+      "start": 10.641,
+      "end": 11.029,
+      "line": 1
+    },
+    {
+      "text": "đạt",
+      "start": 11.063,
+      "end": 11.306,
+      "line": 1
+    },
+    {
+      "text": "74.400",
+      "start": 11.327,
+      "end": 11.715,
+      "line": 1
+    },
+    {
+      "text": "tỷ",
+      "start": 11.749,
+      "end": 11.943,
+      "line": 1
+    },
+    {
+      "text": "đồng",
+      "start": 11.96,
+      "end": 12.348,
+      "line": 1,
+      "brk": "clause"
+    },
+    {
+      "text": "tăng",
+      "start": 12.382,
+      "end": 12.673,
+      "line": 1
+    },
+    {
+      "text": "8%",
+      "start": 12.698,
+      "end": 13.086,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "Trong",
+      "start": 13.52,
+      "end": 13.847,
+      "line": 2
+    },
+    {
+      "text": "khi",
+      "start": 13.875,
+      "end": 14.108,
+      "line": 2
+    },
+    {
+      "text": "đó",
+      "start": 14.128,
+      "end": 14.408,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "TikTok",
+      "start": 14.433,
+      "end": 14.806,
+      "line": 2
+    },
+    {
+      "text": "Shop",
+      "start": 14.838,
+      "end": 15.118,
+      "line": 2
+    },
+    {
+      "text": "bứt",
+      "start": 15.143,
+      "end": 15.376,
+      "line": 2
+    },
+    {
+      "text": "tốc",
+      "start": 15.396,
+      "end": 15.629,
+      "line": 2
+    },
+    {
+      "text": "tới",
+      "start": 15.65,
+      "end": 15.883,
+      "line": 2
+    },
+    {
+      "text": "60%",
+      "start": 15.903,
+      "end": 16.23,
+      "line": 2,
+      "brk": "clause"
+    },
+    {
+      "text": "cán",
+      "start": 16.258,
+      "end": 16.491,
+      "line": 2
+    },
+    {
+      "text": "mốc",
+      "start": 16.512,
+      "end": 16.745,
+      "line": 2
+    },
+    {
+      "text": "70.100",
+      "start": 16.765,
+      "end": 17.138,
+      "line": 2
+    },
+    {
+      "text": "tỷ",
+      "start": 17.171,
+      "end": 17.357,
+      "line": 2
+    },
+    {
+      "text": "và",
+      "start": 17.374,
+      "end": 17.56,
+      "line": 2
+    },
+    {
+      "text": "thu",
+      "start": 17.576,
+      "end": 17.81,
+      "line": 2
+    },
+    {
+      "text": "hẹp",
+      "start": 17.83,
+      "end": 18.063,
+      "line": 2
+    },
+    {
+      "text": "khoảng",
+      "start": 18.083,
+      "end": 18.457,
+      "line": 2
+    },
+    {
+      "text": "cách",
+      "start": 18.489,
+      "end": 18.769,
+      "line": 2
+    },
+    {
+      "text": "xuống",
+      "start": 18.793,
+      "end": 19.12,
+      "line": 2
+    },
+    {
+      "text": "chỉ",
+      "start": 19.148,
+      "end": 19.381,
+      "line": 2
+    },
+    {
+      "text": "còn",
+      "start": 19.402,
+      "end": 19.635,
+      "line": 2
+    },
+    {
+      "text": "4.300",
+      "start": 19.655,
+      "end": 19.982,
+      "line": 2
+    },
+    {
+      "text": "tỷ",
+      "start": 20.01,
+      "end": 20.197,
+      "line": 2
+    },
+    {
+      "text": "đồng",
+      "start": 20.213,
+      "end": 20.679,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "Dữ",
+      "start": 21.47,
+      "end": 21.652,
+      "line": 3
+    },
+    {
+      "text": "liệu",
+      "start": 21.668,
+      "end": 21.941,
+      "line": 3
+    },
+    {
+      "text": "từ",
+      "start": 21.964,
+      "end": 22.146,
+      "line": 3
+    },
+    {
+      "text": "Metric",
+      "start": 22.162,
+      "end": 22.526,
+      "line": 3
+    },
+    {
+      "text": "cho",
+      "start": 22.558,
+      "end": 22.785,
+      "line": 3
+    },
+    {
+      "text": "thấy",
+      "start": 22.805,
+      "end": 23.078,
+      "line": 3
+    },
+    {
+      "text": "chênh",
+      "start": 23.102,
+      "end": 23.42,
+      "line": 3
+    },
+    {
+      "text": "lệch",
+      "start": 23.448,
+      "end": 23.721,
+      "line": 3
+    },
+    {
+      "text": "thị",
+      "start": 23.745,
+      "end": 23.972,
+      "line": 3
+    },
+    {
+      "text": "phần",
+      "start": 23.992,
+      "end": 24.265,
+      "line": 3
+    },
+    {
+      "text": "giữa",
+      "start": 24.289,
+      "end": 24.562,
+      "line": 3
+    },
+    {
+      "text": "hai",
+      "start": 24.585,
+      "end": 24.813,
+      "line": 3
+    },
+    {
+      "text": "sàn",
+      "start": 24.832,
+      "end": 25.06,
+      "line": 3
+    },
+    {
+      "text": "đã",
+      "start": 25.08,
+      "end": 25.262,
+      "line": 3
+    },
+    {
+      "text": "rơi",
+      "start": 25.278,
+      "end": 25.505,
+      "line": 3
+    },
+    {
+      "text": "thẳng",
+      "start": 25.525,
+      "end": 25.843,
+      "line": 3
+    },
+    {
+      "text": "đứng",
+      "start": 25.871,
+      "end": 26.144,
+      "line": 3
+    },
+    {
+      "text": "từ",
+      "start": 26.168,
+      "end": 26.35,
+      "line": 3
+    },
+    {
+      "text": "14,3%",
+      "start": 26.365,
+      "end": 26.684,
+      "line": 3
+    },
+    {
+      "text": "năm",
+      "start": 26.712,
+      "end": 26.939,
+      "line": 3
+    },
+    {
+      "text": "ngoái",
+      "start": 26.959,
+      "end": 27.277,
+      "line": 3
+    },
+    {
+      "text": "xuống",
+      "start": 27.305,
+      "end": 27.623,
+      "line": 3
+    },
+    {
+      "text": "chỉ",
+      "start": 27.651,
+      "end": 27.878,
+      "line": 3
+    },
+    {
+      "text": "còn",
+      "start": 27.898,
+      "end": 28.126,
+      "line": 3
+    },
+    {
+      "text": "1,7%",
+      "start": 28.146,
+      "end": 28.6,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "Nhờ",
+      "start": 29.39,
+      "end": 29.57,
+      "line": 4
+    },
+    {
+      "text": "đâu",
+      "start": 29.586,
+      "end": 29.765,
+      "line": 4
+    },
+    {
+      "text": "TikTok",
+      "start": 29.781,
+      "end": 30.069,
+      "line": 4
+    },
+    {
+      "text": "Shop",
+      "start": 30.094,
+      "end": 30.31,
+      "line": 4
+    },
+    {
+      "text": "tăng",
+      "start": 30.329,
+      "end": 30.545,
+      "line": 4
+    },
+    {
+      "text": "tốc",
+      "start": 30.563,
+      "end": 30.743,
+      "line": 4
+    },
+    {
+      "text": "nhanh",
+      "start": 30.759,
+      "end": 31.011,
+      "line": 4
+    },
+    {
+      "text": "đến",
+      "start": 31.033,
+      "end": 31.213,
+      "line": 4
+    },
+    {
+      "text": "vậy",
+      "start": 31.228,
+      "end": 31.552,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Nền",
+      "start": 31.58,
+      "end": 31.76,
+      "line": 4
+    },
+    {
+      "text": "tảng",
+      "start": 31.776,
+      "end": 31.992,
+      "line": 4
+    },
+    {
+      "text": "này",
+      "start": 32.01,
+      "end": 32.19,
+      "line": 4
+    },
+    {
+      "text": "đã",
+      "start": 32.206,
+      "end": 32.35,
+      "line": 4
+    },
+    {
+      "text": "thâu",
+      "start": 32.362,
+      "end": 32.578,
+      "line": 4
+    },
+    {
+      "text": "tóm",
+      "start": 32.597,
+      "end": 32.777,
+      "line": 4
+    },
+    {
+      "text": "6/10",
+      "start": 32.793,
+      "end": 33.009,
+      "line": 4
+    },
+    {
+      "text": "ngành",
+      "start": 33.027,
+      "end": 33.279,
+      "line": 4
+    },
+    {
+      "text": "hàng",
+      "start": 33.301,
+      "end": 33.517,
+      "line": 4
+    },
+    {
+      "text": "có",
+      "start": 33.536,
+      "end": 33.68,
+      "line": 4
+    },
+    {
+      "text": "doanh",
+      "start": 33.692,
+      "end": 33.944,
+      "line": 4
+    },
+    {
+      "text": "số",
+      "start": 33.966,
+      "end": 34.11,
+      "line": 4
+    },
+    {
+      "text": "lớn",
+      "start": 34.122,
+      "end": 34.302,
+      "line": 4
+    },
+    {
+      "text": "nhất",
+      "start": 34.318,
+      "end": 34.606,
+      "line": 4,
+      "brk": "clause"
+    },
+    {
+      "text": "đặc",
+      "start": 34.631,
+      "end": 34.811,
+      "line": 4
+    },
+    {
+      "text": "biệt",
+      "start": 34.826,
+      "end": 35.042,
+      "line": 4
+    },
+    {
+      "text": "là",
+      "start": 35.061,
+      "end": 35.205,
+      "line": 4
+    },
+    {
+      "text": "thời",
+      "start": 35.218,
+      "end": 35.433,
+      "line": 4
+    },
+    {
+      "text": "trang",
+      "start": 35.452,
+      "end": 35.704,
+      "line": 4
+    },
+    {
+      "text": "và",
+      "start": 35.726,
+      "end": 35.87,
+      "line": 4
+    },
+    {
+      "text": "làm",
+      "start": 35.882,
+      "end": 36.062,
+      "line": 4
+    },
+    {
+      "text": "đẹp",
+      "start": 36.078,
+      "end": 36.402,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Ngược",
+      "start": 36.83,
+      "end": 37.074,
+      "line": 5
+    },
+    {
+      "text": "lại",
+      "start": 37.095,
+      "end": 37.339,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "Shopee",
+      "start": 37.36,
+      "end": 37.639,
+      "line": 5
+    },
+    {
+      "text": "vẫn",
+      "start": 37.663,
+      "end": 37.837,
+      "line": 5
+    },
+    {
+      "text": "giữ",
+      "start": 37.853,
+      "end": 38.027,
+      "line": 5
+    },
+    {
+      "text": "pháo",
+      "start": 38.042,
+      "end": 38.251,
+      "line": 5
+    },
+    {
+      "text": "đài",
+      "start": 38.269,
+      "end": 38.443,
+      "line": 5
+    },
+    {
+      "text": "ở",
+      "start": 38.458,
+      "end": 38.563,
+      "line": 5
+    },
+    {
+      "text": "bốn",
+      "start": 38.572,
+      "end": 38.746,
+      "line": 5
+    },
+    {
+      "text": "ngành",
+      "start": 38.761,
+      "end": 39.005,
+      "line": 5
+    },
+    {
+      "text": "hàng",
+      "start": 39.027,
+      "end": 39.236,
+      "line": 5
+    },
+    {
+      "text": "giá",
+      "start": 39.254,
+      "end": 39.428,
+      "line": 5
+    },
+    {
+      "text": "trị",
+      "start": 39.443,
+      "end": 39.617,
+      "line": 5
+    },
+    {
+      "text": "cao",
+      "start": 39.632,
+      "end": 39.807,
+      "line": 5
+    },
+    {
+      "text": "như",
+      "start": 39.822,
+      "end": 39.996,
+      "line": 5
+    },
+    {
+      "text": "điện",
+      "start": 40.011,
+      "end": 40.22,
+      "line": 5
+    },
+    {
+      "text": "thoại",
+      "start": 40.238,
+      "end": 40.552,
+      "line": 5,
+      "brk": "clause"
+    },
+    {
+      "text": "điện",
+      "start": 40.579,
+      "end": 40.788,
+      "line": 5
+    },
+    {
+      "text": "gia",
+      "start": 40.806,
+      "end": 40.981,
+      "line": 5
+    },
+    {
+      "text": "dụng",
+      "start": 40.996,
+      "end": 41.205,
+      "line": 5
+    },
+    {
+      "text": "và",
+      "start": 41.223,
+      "end": 41.362,
+      "line": 5
+    },
+    {
+      "text": "nhóm",
+      "start": 41.375,
+      "end": 41.584,
+      "line": 5
+    },
+    {
+      "text": "hàng",
+      "start": 41.602,
+      "end": 41.811,
+      "line": 5
+    },
+    {
+      "text": "tiêu",
+      "start": 41.829,
+      "end": 42.038,
+      "line": 5
+    },
+    {
+      "text": "dùng",
+      "start": 42.056,
+      "end": 42.265,
+      "line": 5
+    },
+    {
+      "text": "nhanh",
+      "start": 42.283,
+      "end": 42.667,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Động",
+      "start": 43.45,
+      "end": 43.669,
+      "line": 6
+    },
+    {
+      "text": "lực",
+      "start": 43.688,
+      "end": 43.871,
+      "line": 6
+    },
+    {
+      "text": "cốt",
+      "start": 43.887,
+      "end": 44.07,
+      "line": 6
+    },
+    {
+      "text": "lõi",
+      "start": 44.086,
+      "end": 44.269,
+      "line": 6
+    },
+    {
+      "text": "nằm",
+      "start": 44.285,
+      "end": 44.467,
+      "line": 6
+    },
+    {
+      "text": "ở",
+      "start": 44.483,
+      "end": 44.593,
+      "line": 6
+    },
+    {
+      "text": "xu",
+      "start": 44.602,
+      "end": 44.749,
+      "line": 6
+    },
+    {
+      "text": "hướng",
+      "start": 44.761,
+      "end": 45.017,
+      "line": 6
+    },
+    {
+      "text": "thương",
+      "start": 45.04,
+      "end": 45.332,
+      "line": 6
+    },
+    {
+      "text": "mại",
+      "start": 45.358,
+      "end": 45.54,
+      "line": 6
+    },
+    {
+      "text": "nội",
+      "start": 45.556,
+      "end": 45.739,
+      "line": 6
+    },
+    {
+      "text": "dung",
+      "start": 45.755,
+      "end": 46.047,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "nơi",
+      "start": 46.073,
+      "end": 46.256,
+      "line": 6
+    },
+    {
+      "text": "người",
+      "start": 46.272,
+      "end": 46.528,
+      "line": 6
+    },
+    {
+      "text": "dùng",
+      "start": 46.55,
+      "end": 46.769,
+      "line": 6
+    },
+    {
+      "text": "lướt",
+      "start": 46.788,
+      "end": 47.008,
+      "line": 6
+    },
+    {
+      "text": "xem",
+      "start": 47.027,
+      "end": 47.209,
+      "line": 6
+    },
+    {
+      "text": "video",
+      "start": 47.225,
+      "end": 47.481,
+      "line": 6
+    },
+    {
+      "text": "rồi",
+      "start": 47.504,
+      "end": 47.686,
+      "line": 6
+    },
+    {
+      "text": "nảy",
+      "start": 47.702,
+      "end": 47.885,
+      "line": 6
+    },
+    {
+      "text": "sinh",
+      "start": 47.901,
+      "end": 48.12,
+      "line": 6
+    },
+    {
+      "text": "nhu",
+      "start": 48.139,
+      "end": 48.322,
+      "line": 6
+    },
+    {
+      "text": "cầu",
+      "start": 48.338,
+      "end": 48.521,
+      "line": 6
+    },
+    {
+      "text": "mua",
+      "start": 48.537,
+      "end": 48.72,
+      "line": 6
+    },
+    {
+      "text": "sắm",
+      "start": 48.736,
+      "end": 48.991,
+      "line": 6,
+      "brk": "clause"
+    },
+    {
+      "text": "hiện",
+      "start": 49.014,
+      "end": 49.233,
+      "line": 6
+    },
+    {
+      "text": "đã",
+      "start": 49.252,
+      "end": 49.398,
+      "line": 6
+    },
+    {
+      "text": "đạt",
+      "start": 49.411,
+      "end": 49.594,
+      "line": 6
+    },
+    {
+      "text": "49,7",
+      "start": 49.61,
+      "end": 49.829,
+      "line": 6
+    },
+    {
+      "text": "tỷ",
+      "start": 49.848,
+      "end": 49.995,
+      "line": 6
+    },
+    {
+      "text": "USD",
+      "start": 50.007,
+      "end": 50.19,
+      "line": 6
+    },
+    {
+      "text": "tại",
+      "start": 50.206,
+      "end": 50.389,
+      "line": 6
+    },
+    {
+      "text": "Đông",
+      "start": 50.405,
+      "end": 50.624,
+      "line": 6
+    },
+    {
+      "text": "Nam",
+      "start": 50.643,
+      "end": 50.826,
+      "line": 6
+    },
+    {
+      "text": "Á",
+      "start": 50.842,
+      "end": 51.098,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "Theo",
+      "start": 51.87,
+      "end": 52.051,
+      "line": 7
+    },
+    {
+      "text": "dõi",
+      "start": 52.067,
+      "end": 52.217,
+      "line": 7
+    },
+    {
+      "text": "kênh",
+      "start": 52.23,
+      "end": 52.411,
+      "line": 7
+    },
+    {
+      "text": "để",
+      "start": 52.427,
+      "end": 52.547,
+      "line": 7
+    },
+    {
+      "text": "cập",
+      "start": 52.558,
+      "end": 52.709,
+      "line": 7
+    },
+    {
+      "text": "nhật",
+      "start": 52.722,
+      "end": 52.902,
+      "line": 7
+    },
+    {
+      "text": "những",
+      "start": 52.918,
+      "end": 53.129,
+      "line": 7
+    },
+    {
+      "text": "phân",
+      "start": 53.147,
+      "end": 53.328,
+      "line": 7
+    },
+    {
+      "text": "tích",
+      "start": 53.344,
+      "end": 53.525,
+      "line": 7
+    },
+    {
+      "text": "dữ",
+      "start": 53.541,
+      "end": 53.661,
+      "line": 7
+    },
+    {
+      "text": "liệu",
+      "start": 53.672,
+      "end": 53.852,
+      "line": 7
+    },
+    {
+      "text": "thị",
+      "start": 53.868,
+      "end": 54.019,
+      "line": 7
+    },
+    {
+      "text": "trường",
+      "start": 54.032,
+      "end": 54.273,
+      "line": 7
+    },
+    {
+      "text": "và",
+      "start": 54.294,
+      "end": 54.414,
+      "line": 7
+    },
+    {
+      "text": "thương",
+      "start": 54.425,
+      "end": 54.666,
+      "line": 7
+    },
+    {
+      "text": "mại",
+      "start": 54.687,
+      "end": 54.838,
+      "line": 7
+    },
+    {
+      "text": "điện",
+      "start": 54.851,
+      "end": 55.032,
+      "line": 7
+    },
+    {
+      "text": "tử",
+      "start": 55.047,
+      "end": 55.168,
+      "line": 7
+    },
+    {
+      "text": "mới",
+      "start": 55.178,
+      "end": 55.329,
+      "line": 7
+    },
+    {
+      "text": "nhất",
+      "start": 55.342,
+      "end": 55.523,
+      "line": 7
+    },
+    {
+      "text": "mỗi",
+      "start": 55.539,
+      "end": 55.689,
+      "line": 7
+    },
+    {
+      "text": "ngày",
+      "start": 55.702,
+      "end": 56.004,
+      "line": 7,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "Ngôi vương thương mại điện tử của Shopee đang bị TikTok Shop phả hơi nóng sát gáy khi khoảng cách thị phần giờ chỉ còn 1,7%.",
+      "start": 0,
+      "end": 6.41
+    },
+    {
+      "scene": "gmv-gap",
+      "index": 0,
+      "text": "Theo báo cáo mới nhất từ YouNet, doanh số quý ba của Shopee đạt 74.400 tỷ đồng, tăng 8%.",
+      "start": 7.16,
+      "end": 13.12
+    },
+    {
+      "scene": "gmv-gap",
+      "index": 1,
+      "text": "Trong khi đó, TikTok Shop bứt tốc tới 60%, cán mốc 70.100 tỷ và thu hẹp khoảng cách xuống chỉ còn 4.300 tỷ đồng.",
+      "start": 13.52,
+      "end": 20.72
+    },
+    {
+      "scene": "share-shrink",
+      "index": 0,
+      "text": "Dữ liệu từ Metric cho thấy chênh lệch thị phần giữa hai sàn đã rơi thẳng đứng từ 14,3% năm ngoái xuống chỉ còn 1,7%.",
+      "start": 21.47,
+      "end": 28.64
+    },
+    {
+      "scene": "category-battle",
+      "index": 0,
+      "text": "Nhờ đâu TikTok Shop tăng tốc nhanh đến vậy? Nền tảng này đã thâu tóm 6/10 ngành hàng có doanh số lớn nhất, đặc biệt là thời trang và làm đẹp.",
+      "start": 29.39,
+      "end": 36.43
+    },
+    {
+      "scene": "category-battle",
+      "index": 1,
+      "text": "Ngược lại, Shopee vẫn giữ pháo đài ở bốn ngành hàng giá trị cao như điện thoại, điện gia dụng và nhóm hàng tiêu dùng nhanh.",
+      "start": 36.83,
+      "end": 42.7
+    },
+    {
+      "scene": "content-commerce",
+      "index": 0,
+      "text": "Động lực cốt lõi nằm ở xu hướng thương mại nội dung, nơi người dùng lướt xem video rồi nảy sinh nhu cầu mua sắm, hiện đã đạt 49,7 tỷ USD tại Đông Nam Á.",
+      "start": 43.45,
+      "end": 51.12
+    },
+    {
+      "scene": "share",
+      "index": 0,
+      "text": "Theo dõi kênh để cập nhật những phân tích dữ liệu thị trường và thương mại điện tử mới nhất mỗi ngày.",
+      "start": 51.87,
+      "end": 56.03
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 6.41
+    },
+    {
+      "id": "gmv-gap",
+      "start": 7.16,
+      "end": 20.72
+    },
+    {
+      "id": "share-shrink",
+      "start": 21.47,
+      "end": 28.64
+    },
+    {
+      "id": "category-battle",
+      "start": 29.39,
+      "end": 42.7
+    },
+    {
+      "id": "content-commerce",
+      "start": 43.45,
+      "end": 51.12
+    },
+    {
+      "id": "share",
+      "start": 51.87,
+      "end": 56.03
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "003-cam-nang-bao-khoi-khi-co",
+  "flow": "H",
+  "visual": [
+    "text-as-image",
+    "archive-plate"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {
+    "Carolina": "ca rô li na",
+    "CO": "xê ô"
+  },
+  "spelling": {
+    "bốn mươi mốt phần trăm": "41%",
+    "hai nghìn không trăm hai mươi lăm": "2025",
+    "ba nghìn một trăm năm mươi mốt vụ": "3.151 vụ",
+    "sáu mươi phần trăm": "60%",
+    "hai trăm năm mươi nghìn đồng": "250.000đ",
+    "một lần": "1 lần"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Hãy lắp đầu báo khói, báo cháy cho nhà bạn.",
+          "fact": "f-0032"
+        },
+        {
+          "text": "Vì khi cháy đêm, mùi khói không đánh thức bạn dậy như bạn nghĩ.",
+          "fact": "f-0033"
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "lines": [
+        {
+          "text": "Dữ liệu hỏa hoạn nhà ở tại Mỹ ghi nhận bốn mươi mốt phần trăm sự cố nghiêm trọng nhất xảy ra đúng lúc nạn nhân đang ngủ.",
+          "fact": "f-0033"
+        },
+        {
+          "text": "Riêng tại Việt Nam năm hai nghìn không trăm hai mươi lăm đã xảy ra ba nghìn một trăm năm mươi mốt vụ cháy trên cả nước.",
+          "fact": "f-0034"
+        }
+      ]
+    },
+    {
+      "id": "layer1",
+      "lines": [
+        {
+          "text": "Đối chiếu từng ngôi nhà gặp hỏa hoạn tại Bắc Carolina cho thấy chỉ một đầu báo khói đang hoạt động đã giúp giảm khoảng sáu mươi phần trăm nguy cơ không qua khỏi.",
+          "fact": "f-0032"
+        }
+      ]
+    },
+    {
+      "id": "layer2",
+      "lines": [
+        {
+          "text": "Vào mùa lạnh hay ngày mất điện, Trung tâm Chống độc Bệnh viện Bạch Mai liên tục tiếp nhận các ca ngộ độc khí CO do đốt than củi sưởi ấm trong phòng kín.",
+          "fact": "f-0035"
+        },
+        {
+          "text": "Loại khí này không màu, không mùi và không vị nên cơ thể lịm dần mà không hề có phản xạ cảnh báo.",
+          "fact": "f-0035"
+        }
+      ]
+    },
+    {
+      "id": "hardest",
+      "lines": [
+        {
+          "text": "Sai lầm nguy hiểm nhất là tưởng mở cửa nhà để xe hoặc gắn thêm đầu báo khí CO thì vẫn chạy máy phát điện trong nhà an toàn.",
+          "fact": "f-0036"
+        },
+        {
+          "text": "Cơ quan Phòng ngừa Dịch bệnh Mỹ khẳng định đầu báo chỉ để hú còi cảnh báo, còn máy phát bắt buộc phải đặt hẳn ngoài trời, cách xa cửa.",
+          "fact": "f-0036"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "lines": [
+        {
+          "text": "Từ hai trăm năm mươi nghìn đồng cho một đầu báo khói độc lập và mỗi năm thay pin một lần, bạn giao việc canh giấc ngủ cho cảm biến thay vì đánh cược vào khứu giác.",
+          "fact": "f-0037"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Gửi ngay đoạn clip này cho gia đình đang trữ máy phát điện dự phòng hoặc đốt than sưởi ấm mùa lạnh.",
+          "fact": "f-0036"
+        }
+      ]
+    }
+  ]
+}

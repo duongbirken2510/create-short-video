@@ -1,0 +1,84 @@
+{
+  "id": "tidu-goc3-chuyen-co-lan",
+  "flow": "D",
+  "visual": [
+    "archive-plate",
+    "timeline",
+    "news-photo"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Thiện Minh",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.75
+  },
+  "outroHold": 3,
+  "pronounce": {},
+  "spelling": {
+    "sáu mươi tư tuổi": "64 tuổi",
+    "bốn năm": "4 năm",
+    "ti đu": "TIDU",
+    "chín mươi lăm phần trăm": "95%",
+    "ba mươi phần trăm": "30%"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Nhiều người con thương bố mẹ bị tiểu đường nên mua giày thể thao thật êm, nhưng không ngờ phom mũi hẹp lại chính là thủ phạm làm chân ông bà tê buốt hơn.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "story-lan",
+      "lines": [
+        {
+          "text": "Như câu chuyện của cô Lan sáu mươi tư tuổi tại Bình Thạnh, bị tê bì chân bốn năm, cứ đi bộ sáng về là ngón út đỏ rát vì chiều tối chân sưng bè lệch nhau nửa cỡ.",
+          "fact": "f-0021"
+        }
+      ]
+    },
+    {
+      "id": "vs-sneaker",
+      "lines": [
+        {
+          "text": "Khi bàn chân đã giảm cảm giác đau, đường chỉ may gồ bên trong giày thường rất dễ cọ trầy da âm thầm, còn giày y khoa ti đu không đường may giúp giảm chín mươi lăm phần trăm cọ xát.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "wide-toe-bars",
+      "lines": [
+        {
+          "text": "Thiết kế hộp mũi mở rộng thêm ba mươi phần trăm cùng quai dán linh hoạt giúp các đầu dây thần kinh ngón chân được giải phóng hoàn toàn khỏi áp lực chèn ép.",
+          "fact": "f-0020"
+        }
+      ]
+    },
+    {
+      "id": "two-size-offer",
+      "lines": [
+        {
+          "text": "Nhờ đặc quyền giao hai cỡ giày liền kề về tận nhà thử miễn phí và chỉ thanh toán một đôi vừa nhất, cô Lan đã chọn được đúng đôi êm chân giúp tối ngủ ngon hơn hẳn.",
+          "fact": "f-0021"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "lines": [
+        {
+          "text": "Anh chị đang tìm giày y khoa chuẩn quốc tế cho bố mẹ hãy nhấn theo dõi kênh và nhắn ngay để được gửi hai cỡ thử tận nhà nhé.",
+          "fact": "f-0021"
+        }
+      ]
+    }
+  ]
+}

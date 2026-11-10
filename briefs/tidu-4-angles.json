@@ -1,0 +1,713 @@
+[
+  {
+    "id": "tidu-goc1-canh-bao",
+    "title": "Góc độ 1 (Viral Cảnh Báo Y Khoa): Tuyệt đối đừng ngâm chân nước muối gừng nóng khi tiểu đường tê bì!",
+    "theme": "medical",
+    "flow": "D",
+    "visual": ["news-photo", "archive-plate", "text-as-image"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Mai Anh",
+      "tempo": 1
+    },
+    "pronounce": {},
+    "spelling": {
+      "năm mươi phần trăm": "50%",
+      "năm năm": "5 năm",
+      "năm mươi độ": "50°C",
+      "năm phút": "5 phút",
+      "ba mươi bảy độ": "37°C"
+    },
+    "source": {
+      "id": "s-0011",
+      "title": "Tê Bì Chân Ở Người Tiểu Đường Về Đêm: 5 Cách Giảm Châm Chích (Tham chiếu ADA 2024, IWGDF 2023 & QĐ 5481/QĐ-BYT)",
+      "url": "https://giaytieuduong.com/blog/te-bi-chan-tieu-duong",
+      "publisher": "Giày Tiểu Đường TIDU — Ban Biên Tập Y Khoa (ADA 2024, IWGDF 2023, Bộ Y tế)",
+      "licence": "First-party brand medical guide (giaytieuduong.com)",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0017",
+        "claim": "Theo Hiệp hội Đái tháo đường Hoa Kỳ (ADA 2024), khoảng 50% người bệnh tiểu đường trên 5 năm gặp tình trạng tê bì, châm chích như kiến bò và nóng rát bàn chân về đêm do biến chứng thần kinh ngoại biên.",
+        "value": "50% người tiểu đường trên 5 năm bị tê bì chân về đêm (ADA 2024)"
+      },
+      {
+        "id": "f-0018",
+        "claim": "Do mất cảm giác bảo vệ nhiệt độ (LOPS), ngâm chân nước muối gừng nóng 45-50°C dễ gây bỏng sâu phồng rộp Wagner Độ 1-2; chuẩn Bộ Y tế (QĐ 5481/QĐ-BYT) là rửa nhanh dưới 5 phút bằng nước ấm dưới 37°C thử bằng khuỷu tay.",
+        "value": "Không ngâm nước nóng 45-50°C; chỉ rửa < 5 phút dưới 37°C"
+      },
+      {
+        "id": "f-0019",
+        "claim": "5 bước giảm tê bì chân tiểu đường về đêm an toàn: (1) Rửa chân < 5 phút nước < 37°C; (2) Bơm cổ chân 30 nhịp & vuốt ấm 5 phút; (3) Mang vớ bông trắng cổ rộng; (4) Bổ sung Vitamin B1, B6, B12; (5) Soi đèn kiểm tra chân & bảo vệ khỏi ma sát ban ngày.",
+        "value": "5 bước giảm tê bì chân về đêm theo Bộ Y tế & WHO"
+      },
+      {
+        "id": "f-0020",
+        "claim": "Theo chuẩn giảm áp lực cơ học IWGDF 2023, Giày Y Khoa TIDU01 thiết kế lòng giày liền mạch không đường may gồ (giảm 95% nguy cơ cọ xát gây loét), hộp mũi siêu rộng +30%, trọng lượng ~280g/chiếc và đế cao su chống trượt.",
+        "value": "Giày TIDU01: Lòng liền mạch (-95% cọ xát), mũi rộng +30%, nặng ~280g"
+      },
+      {
+        "id": "f-0021",
+        "claim": "Giày Tiểu Đường TIDU cung cấp TIDU01D (Đen) và TIDU01K (Kem) giá niêm yết 779.000đ (gốc 1.200.000đ), tặng 01 đôi vớ, bảo hành 6 tháng và đặc quyền Giao 2 size liền kề thử tại nhà - chọn 1 đôi vừa nhất (thực tế tư vấn cô Lan 64 tuổi tại Bình Thạnh).",
+        "value": "TIDU01 giá 779.000đ, tặng vớ, bảo hành 6 tháng, giao 2 size thử tại nhà"
+      }
+    ],
+    "cover": {
+      "kicker": "CẢNH BÁO BÀN CHÂN TIỂU ĐƯỜNG",
+      "headline": ["TUYỆT ĐỐI ĐỪNG NGÂM", "NƯỚC MUỐI GỪNG NÓNG!"],
+      "stat": "< 37°C",
+      "stamp": "CHUẨN BỘ Y TẾ & ADA",
+      "mediaSrc": "img/tidu/blog-night.jpg"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Thấy bố mẹ tiểu đường tê buốt bàn chân lúc nửa đêm, tuyệt đối đừng đun nước muối gừng thật nóng cho ông bà ngâm.",
+            "fact": "f-0018"
+          }
+        ],
+        "visualSpec": {
+          "kind": "hero-headline",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "darkScrim": true,
+          "kicker": "CẢNH BÁO Y KHOA · BÀN CHÂN TIỂU ĐƯỜNG",
+          "headline": ["ĐỪNG NGÂM CHÂN BỐ MẸ", "BẰNG NƯỚC GỪNG NÓNG!"],
+          "headlineTone": "light",
+          "stamp": "NGUY CƠ BỎNG SÂU CẤP CỨU"
+        }
+      },
+      {
+        "id": "ada-stat",
+        "lines": [
+          {
+            "text": "Theo Hiệp hội Đái tháo đường Hoa Kỳ, có tới năm mươi phần trăm người bệnh trên năm năm bị châm chích như kiến bò và mất dần cảm giác nhiệt ở bàn chân.",
+            "fact": "f-0017"
+          }
+        ],
+        "visualSpec": {
+          "kind": "unit-grid",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "kicker": "THỐNG KÊ ADA HOA KỲ 2024",
+          "headline": ["50% NGƯỜI BỆNH TRÊN 5 NĂM", "MẤT DẦN CẢM GIÁC NHIỆT"],
+          "total": 10,
+          "count": 5,
+          "shape": "person",
+          "label": "5/10 cô chú tiểu đường lâu năm bị tê bì & suy giảm nhận biết nóng lạnh (hội chứng LOPS)",
+          "source": "Nguồn: Hiệp hội Đái tháo đường Hoa Kỳ (ADA 2024)"
+        }
+      },
+      {
+        "id": "burn-mechanism",
+        "lines": [
+          {
+            "text": "Nước nóng năm mươi độ vốn làm người thường giật mình rút chân ra ngay, nhưng người tiểu đường lại chỉ thấy ấm nhẹ trong khi da đang bị bỏng sâu gây phồng rộp.",
+            "fact": "f-0018"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "kicker": "CƠ CHẾ GÂY BỎNG WAGNER ĐỘ 1 - ĐỘ 2",
+          "headline": ["THẤY ẤM DỄ CHỊU", "NHƯNG DA ĐANG BỊ BỎNG"],
+          "docTitle": "CẢNH BÁO CHUYÊN KHOA NỘI TIẾT",
+          "chartSrc": "img/tidu/water-temp-chart.png",
+          "quote": "Nước 45 - 50°C làm người mất cảm giác bảo vệ (LOPS) bị phồng rộp Wagner Độ 1 - 2 mà không hề thấy rát.",
+          "docSource": "Tham chiếu ADA 2024 & IWGDF 2023 · giaytieuduong.com",
+          "stampText": "CẤM > 40°C"
+        }
+      },
+      {
+        "id": "safe-rule",
+        "lines": [
+          {
+            "text": "Chuẩn an toàn của Bộ Y tế là chỉ rửa chân nhanh dưới năm phút bằng nước ấm dưới ba mươi bảy độ, bắt buộc thử nhiệt độ trước bằng cùi chỏ tay.",
+            "fact": "f-0018"
+          }
+        ],
+        "visualSpec": {
+          "kind": "strike-replace",
+          "mediaSrc": "img/tidu/blog-5ways.jpg",
+          "kicker": "QUY TẮC VÀNG CỦA BỘ Y TẾ (QĐ 5481)",
+          "headline": ["THAY THÓI QUEN NGÂM NÓNG", "BẰNG RỬA ẤM AN TOÀN"],
+          "from": "NGÂM NÓNG 50°C",
+          "to": "DƯỚI 37°C (<5 PHÚT)",
+          "source": "Bắt buộc thử nước bằng khuỷu tay (cùi chỏ) & thấm khô kẽ ngón bằng khăn trắng"
+        }
+      },
+      {
+        "id": "day-protection",
+        "lines": [
+          {
+            "text": "Ban ngày, bố mẹ cũng cần mang giày y khoa lòng liền mạch và mũi rộng để không ép dây thần kinh hay cọ trầy da lúc đi bộ.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "kicker": "BẢO VỆ CHÂN TÊ BÌ SUỐT BAN NGÀY",
+          "headline": ["GIẢI PHÓNG CHÈN ÉP", "ĐỂ ĐÊM KHÔNG ĐAU RÁT"],
+          "compareImgSrc": "img/tidu/tidu01-wide-toe.jpg",
+          "leftTitle": "GIÀY MŨI HẸP",
+          "leftPoints": [
+            "Ép chặt dây thần kinh ngón út",
+            "Chỉ may gồ cọ trầy da âm thầm"
+          ],
+          "rightTitle": "GIÀY Y KHOA TIDU01",
+          "rightPoints": [
+            "Hộp mũi rộng +30% thoáng ngón",
+            "Lòng liền mạch giảm 95% cọ xát"
+          ],
+          "source": "Tham chiếu tiêu chuẩn giảm áp lực cơ học IWGDF 2023"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Anh chị hãy chia sẻ ngay video này cho người thân và nhắn nhận miễn phí Sổ tay thoát khỏi tê bì bản chữ to cho bố mẹ nhé.",
+            "fact": "f-0018"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "CẨM NANG Y KHOA · GIAYTIEUDUONG.COM",
+          "title": "CHIA SẺ CHO GIA ĐÌNH",
+          "subtitle": "Nhắn nhận miễn phí Sổ Tay Thoát Khỏi Tê Bì (bản chữ to cho bố mẹ)!",
+          "tag": "GIÀY Y KHOA TIDU",
+          "logoSrc": "img/tidu/logo.png"
+        }
+      }
+    ],
+    "caption": "Cảnh báo: Thấy bố mẹ tiểu đường tê buốt chân lúc nửa đêm, tuyệt đối ĐỪNG đun nước muối gừng nóng già cho ông bà ngâm!",
+    "hashtags": ["#tieuduong", "#tebichan", "#chamsochametieuduong", "#giaytieuduong", "#tidu"]
+  },
+  {
+    "id": "tidu-goc2-5-buoc",
+    "title": "Góc độ 2 (Cẩm Nang 5 Bước Thực Hành): 5 cách giảm tê bì, kiến bò bàn chân về đêm giúp bố mẹ ngủ ngon",
+    "theme": "medical",
+    "flow": "D",
+    "visual": ["timeline", "archive-plate", "news-photo"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Thùy Dung",
+      "tempo": 1
+    },
+    "pronounce": {},
+    "spelling": {
+      "mười giờ đêm": "10h đêm",
+      "năm bước": "5 bước",
+      "năm phút": "5 phút",
+      "ba mươi bảy độ": "37°C",
+      "ba mươi nhịp": "30 nhịp"
+    },
+    "source": {
+      "id": "s-0011",
+      "title": "Tê Bì Chân Ở Người Tiểu Đường Về Đêm: 5 Cách Giảm Châm Chích (Tham chiếu ADA 2024, IWGDF 2023 & QĐ 5481/QĐ-BYT)",
+      "url": "https://giaytieuduong.com/blog/te-bi-chan-tieu-duong",
+      "publisher": "Giày Tiểu Đường TIDU — Ban Biên Tập Y Khoa (ADA 2024, IWGDF 2023, Bộ Y tế)",
+      "licence": "First-party brand medical guide (giaytieuduong.com)",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0017",
+        "claim": "Theo Hiệp hội Đái tháo đường Hoa Kỳ (ADA 2024), khoảng 50% người bệnh tiểu đường trên 5 năm gặp tình trạng tê bì, châm chích như kiến bò và nóng rát bàn chân về đêm do biến chứng thần kinh ngoại biên.",
+        "value": "50% người tiểu đường trên 5 năm bị tê bì chân về đêm (ADA 2024)"
+      },
+      {
+        "id": "f-0019",
+        "claim": "5 bước giảm tê bì chân tiểu đường về đêm an toàn: (1) Rửa chân < 5 phút nước < 37°C; (2) Bơm cổ chân 30 nhịp & vuốt ấm 5 phút; (3) Mang vớ bông trắng cổ rộng; (4) Bổ sung Vitamin B1, B6, B12; (5) Soi đèn kiểm tra chân & bảo vệ khỏi ma sát ban ngày.",
+        "value": "5 bước giảm tê bì chân về đêm theo Bộ Y tế & WHO"
+      },
+      {
+        "id": "f-0020",
+        "claim": "Theo chuẩn giảm áp lực cơ học IWGDF 2023, Giày Y Khoa TIDU01 thiết kế lòng giày liền mạch không đường may gồ (giảm 95% nguy cơ cọ xát gây loét), hộp mũi siêu rộng +30%, trọng lượng ~280g/chiếc và đế cao su chống trượt.",
+        "value": "Giày TIDU01: Lòng liền mạch (-95% cọ xát), mũi rộng +30%, nặng ~280g"
+      }
+    ],
+    "cover": {
+      "kicker": "PHÁC ĐỒ CHĂM SÓC TẠI NHÀ",
+      "headline": ["5 CÁCH GIẢM TÊ BÌ CHÂN", "TIỂU ĐƯỜNG VỀ ĐÊM"],
+      "stat": "5 BƯỚC",
+      "stamp": "NGỦ NGON TRỌN GIẤC",
+      "mediaSrc": "img/tidu/blog-5ways.jpg"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Cứ đặt lưng xuống giường lúc mười giờ đêm là hai bàn chân bố mẹ lại tê rần như kiến bò, đây là năm bước an toàn giúp ông bà êm chân ngủ trọn giấc.",
+            "fact": "f-0017"
+          }
+        ],
+        "visualSpec": {
+          "kind": "hero-headline",
+          "mediaSrc": "img/tidu/blog-5ways.jpg",
+          "darkScrim": true,
+          "kicker": "PHÁC ĐỒ BỘ Y TẾ & WHO TẠI NHÀ",
+          "headline": ["5 BƯỚC DỊU CƠN KIẾN BÒ", "GIÚP BỐ MẸ NGỦ NGON"],
+          "headlineTone": "light",
+          "stamp": "DỄ LÀM TRƯỚC GIỜ NGỦ"
+        }
+      },
+      {
+        "id": "steps-1-3",
+        "lines": [
+          {
+            "text": "Trước khi ngủ, hãy rửa chân dưới năm phút bằng nước ấm dưới ba mươi bảy độ, tập xoay cổ chân ba mươi nhịp rồi mang một đôi vớ bông trắng cổ rộng.",
+            "fact": "f-0019"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tidu/blog-5ways.jpg",
+          "kicker": "3 BƯỚC LÀM ẤM MẠCH MÁU BUỔI TỐI",
+          "headline": ["KÍCH THÍCH TUẦN HOÀN", "KHÔNG GÂY BỎNG DA"],
+          "events": [
+            {"date": "BƯỚC 1", "title": "RỬA NHANH DƯỚI 37°C", "detail": "Dưới 5 phút · Thử nước bằng khuỷu tay", "stat": "< 37°C"},
+            {"date": "BƯỚC 2", "title": "BƠM CỔ CHÂN & VUỐT ẤM", "detail": "Gập duỗi 30 nhịp giúp máu nuôi ngón chân", "stat": "30 NHỊP", "highlight": true},
+            {"date": "BƯỚC 3", "title": "VỚ BÔNG TRẮNG CỔ RỘNG", "detail": "Giữ ấm khi nằm máy lạnh, không lằn cổ chân", "stat": "ÊM CHÂN"}
+          ],
+          "source": "Nguồn: Hướng dẫn chăm sóc bàn chân Bộ Y tế (QĐ 5481/QĐ-BYT)"
+        }
+      },
+      {
+        "id": "step-4-b12",
+        "lines": [
+          {
+            "text": "Thứ tư, người uống thuốc hạ đường huyết lâu năm rất dễ thiếu hụt vitamin nhóm B, nên bổ sung cá biển, trứng gà và rau xanh đậm để nuôi dưỡng bao thần kinh.",
+            "fact": "f-0019"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "kicker": "BƯỚC 4 · DINH DƯỠNG BAO THẦN KINH",
+          "headline": ["BÙ ĐẮP VITAMIN NHÓM B", "CHO NGƯỜI UỐNG THUỐC LÂU NĂM"],
+          "docTitle": "DINH DƯỠNG PHỤC HỒI DÂY THẦN KINH",
+          "chartSrc": "img/tidu/blog-5ways.jpg",
+          "quote": "Dùng Metformin kéo dài làm giảm hấp thu Vitamin B12; cần ưu tiên cá biển, trứng gà, đậu đen & rau xanh đậm.",
+          "docSource": "Cẩm nang Y khoa · giaytieuduong.com",
+          "stampText": "B1 · B6 · B12"
+        }
+      },
+      {
+        "id": "step-5-shoe",
+        "lines": [
+          {
+            "text": "Quan trọng nhất là bước thứ năm, giải phóng chèn ép suốt ban ngày bằng giày y khoa lòng liền mạch để đầu dây thần kinh không bị kích thích bùng phát về đêm.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "product-showcase",
+          "kicker": "BƯỚC 5 · GIẢI PHÓNG ÁP LỰC BAN NGÀY",
+          "headline": ["BẢO VỆ ĐẦU NGÓN CHÂN", "VỚI GIÀY Y KHOA TIDU01"],
+          "productImgSrc": "img/tidu/tidu01-main.jpg",
+          "productName": "GIÀY Y KHOA TIỂU ĐƯỜNG TIDU01",
+          "price": "779.000đ",
+          "oldPrice": "1.200.000đ",
+          "features": [
+            "Lòng liền mạch -95% cọ xát",
+            "Mũi rộng +30% không ép ngón",
+            "Siêu nhẹ ~280g · Chống trượt",
+            "Đen & Kem lịch sự dễ mang"
+          ],
+          "offerBadge": "GIAO 2 SIZE THỬ TẠI NHÀ — CHỌN 1 ĐÔI VỪA NHẤT",
+          "source": "Thiết kế theo chuẩn giảm áp lực cơ học IWGDF 2023"
+        }
+      },
+      {
+        "id": "self-check",
+        "lines": [
+          {
+            "text": "Mỗi tối anh chị nhớ soi đèn kiểm tra lòng bàn chân bố mẹ, nếu thấy vết hằn đỏ sâu hoặc nốt chai dày thì phải đổi ngay đôi giày đang chật mũi.",
+            "fact": "f-0019"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "kicker": "CHECKLIST 5 GIÂY SOI ĐÈN MỖI TỐI",
+          "headline": ["3 DẤU HIỆU CẦN ĐỔI GIÀY", "NGAY CHO BỐ MẸ"],
+          "events": [
+            {"date": "MỨC SỚM", "title": "KIẾN BÒ LÚC NẰM YÊN", "detail": "Châm chích nhẹ buổi tối, đi lại thì giảm", "stat": "CHÚ Ý"},
+            {"date": "MỨC LOPS", "title": "TÊ NHƯ ĐI TRÊN BÔNG", "detail": "Chạm nhẹ đầu ngón không rõ, mất cảm giác", "stat": "BẢO VỆ", "highlight": true},
+            {"date": "TIỀN LOÉT", "title": "HẰN ĐỎ & NỐT CHAI DÀY", "detail": "Giày mũi hẹp đang ép mạch máu bàn chân", "stat": "ĐỔI GIÀY"}
+          ],
+          "source": "Lưu ý: Nếu có vết trầy rỉ dịch cần khám chuyên khoa Nội tiết ngay"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Hãy lưu lại năm bước chăm sóc chuẩn Bộ Y tế này và theo dõi kênh để bảo vệ đôi chân khỏe mạnh cho bố mẹ mỗi ngày.",
+            "fact": "f-0019"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "GIÀY TIỂU ĐƯỜNG TIDU · DETA HEALTH",
+          "title": "LƯU LẠI & THEO DÕI",
+          "subtitle": "Đồng hành chăm sóc đôi chân khỏe mạnh cho bố mẹ tiểu đường mỗi ngày",
+          "tag": "5 BƯỚC AN TOÀN",
+          "logoSrc": "img/tidu/logo.png"
+        }
+      }
+    ],
+    "caption": "5 bước giảm tê bì, kiến bò bàn chân tiểu đường lúc 10h đêm giúp bố mẹ êm chân ngủ trọn giấc (Chuẩn Bộ Y Tế)!",
+    "hashtags": ["#giaytieuduong", "#tebichanvedem", "#tidu", "#suckhoenguoigia", "#tieuduong"]
+  },
+  {
+    "id": "tidu-goc3-chuyen-co-lan",
+    "title": "Góc độ 3 (Storytelling & So Sánh Chốt Đơn): Vì sao mua giày thể thao êm mà chân bố mẹ vẫn tê đỏ?",
+    "theme": "editorial",
+    "flow": "D",
+    "visual": ["archive-plate", "timeline", "news-photo"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Thiện Minh",
+      "tempo": 1
+    },
+    "pronounce": {},
+    "spelling": {
+      "sáu mươi tư tuổi": "64 tuổi",
+      "bốn năm": "4 năm",
+      "ti đu": "TIDU",
+      "chín mươi lăm phần trăm": "95%",
+      "ba mươi phần trăm": "30%"
+    },
+    "source": {
+      "id": "s-0011",
+      "title": "Tê Bì Chân Ở Người Tiểu Đường Về Đêm: 5 Cách Giảm Châm Chích (Tham chiếu ADA 2024, IWGDF 2023 & QĐ 5481/QĐ-BYT)",
+      "url": "https://giaytieuduong.com/blog/te-bi-chan-tieu-duong",
+      "publisher": "Giày Tiểu Đường TIDU — Ban Biên Tập Y Khoa (ADA 2024, IWGDF 2023, Bộ Y tế)",
+      "licence": "First-party brand medical guide (giaytieuduong.com)",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0020",
+        "claim": "Theo chuẩn giảm áp lực cơ học IWGDF 2023, Giày Y Khoa TIDU01 thiết kế lòng giày liền mạch không đường may gồ (giảm 95% nguy cơ cọ xát gây loét), hộp mũi siêu rộng +30%, trọng lượng ~280g/chiếc và đế cao su chống trượt.",
+        "value": "Giày TIDU01: Lòng liền mạch (-95% cọ xát), mũi rộng +30%, nặng ~280g"
+      },
+      {
+        "id": "f-0021",
+        "claim": "Giày Tiểu Đường TIDU cung cấp TIDU01D (Đen) và TIDU01K (Kem) giá niêm yết 779.000đ (gốc 1.200.000đ), tặng 01 đôi vớ, bảo hành 6 tháng và đặc quyền Giao 2 size liền kề thử tại nhà - chọn 1 đôi vừa nhất (thực tế tư vấn cô Lan 64 tuổi tại Bình Thạnh).",
+        "value": "TIDU01 giá 779.000đ, tặng vớ, bảo hành 6 tháng, giao 2 size thử tại nhà"
+      }
+    ],
+    "cover": {
+      "kicker": "CHỌN GIÀY CHO BỐ MẸ TIỂU ĐƯỜNG",
+      "headline": ["MUA GIÀY ÊM MÀ CHÂN", "BỐ MẸ VẪN TÊ ĐỎ?"],
+      "stat": "+30% RỘNG",
+      "stamp": "GIAO 2 SIZE THỬ TẠI NHÀ",
+      "mediaSrc": "img/tidu/tidu01-main.jpg"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Nhiều người con thương bố mẹ bị tiểu đường nên mua giày thể thao thật êm, nhưng không ngờ phom mũi hẹp lại chính là thủ phạm làm chân ông bà tê buốt hơn.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "hero-headline",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "darkScrim": true,
+          "kicker": "SAI LẦM KHI MUA GIÀY TẶNG BỐ MẸ",
+          "headline": ["VÌ SAO MANG GIÀY ÊM", "ĐÊM VỀ VẪN TÊ BUỐT?"],
+          "headlineTone": "light",
+          "stamp": "THỦ PHẠM TỪ PHOM MŨI HẸP"
+        }
+      },
+      {
+        "id": "story-lan",
+        "lines": [
+          {
+            "text": "Như câu chuyện của cô Lan sáu mươi tư tuổi tại Bình Thạnh, bị tê bì chân bốn năm, cứ đi bộ sáng về là ngón út đỏ rát vì chiều tối chân sưng bè lệch nhau nửa cỡ.",
+            "fact": "f-0021"
+          }
+        ],
+        "visualSpec": {
+          "kind": "archive-doc",
+          "mediaSrc": "img/tidu/blog-5ways.jpg",
+          "kicker": "HỒ SƠ TƯ VẤN THỰC TẾ · TP.HCM",
+          "headline": ["CHÂN SƯNG PHÙ BUỔI CHIỀU", "LỆCH NHAU NỬA SIZE"],
+          "docTitle": "CÔ LAN · 64 TUỔI · BÌNH THẠNH",
+          "chartSrc": "img/tidu/tidu01-wide-toe.jpg",
+          "quote": "Tiểu đường 4 năm, mang giày vải mềm đi bộ sáng về đầu ngón út vẫn đỏ rát; đo chân lúc 16h30 phát hiện chân phải bè hơn nửa size.",
+          "docSource": "Thực tế đo chân trên giấy A4 tại Giày Tiểu Đường TIDU",
+          "stampText": "LỆCH 0,5 SIZE"
+        }
+      },
+      {
+        "id": "vs-sneaker",
+        "lines": [
+          {
+            "text": "Khi bàn chân đã giảm cảm giác đau, đường chỉ may gồ bên trong giày thường rất dễ cọ trầy da âm thầm, còn giày y khoa ti đu không đường may giúp giảm chín mươi lăm phần trăm cọ xát.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "kicker": "ĐỐI CHIẾU CHUẨN Y KHOA IWGDF 2023",
+          "headline": ["GIÀY THỂ THAO THƯỜNG", "VS GIÀY Y KHOA TIDU01"],
+          "compareImgSrc": "img/tidu/tidu01-wide-toe.jpg",
+          "leftTitle": "GIÀY THỂ THAO THƯỜNG",
+          "leftPoints": [
+            "Mũi thuôn hẹp bó chặt 5 ngón",
+            "Đường may gồ cọ xước không biết đau",
+            "Cổ giày cứng khó xỏ khi sưng phù"
+          ],
+          "rightTitle": "GIÀY Y KHOA TIDU01",
+          "rightPoints": [
+            "Lòng liền mạch giảm 95% cọ xát",
+            "Hộp mũi siêu rộng +30% thoáng ngón",
+            "Quai dán điều chỉnh theo độ sưng"
+          ],
+          "source": "Theo Hướng dẫn Quốc tế về Bàn chân Đái tháo đường (IWGDF 2023)"
+        }
+      },
+      {
+        "id": "wide-toe-bars",
+        "lines": [
+          {
+            "text": "Thiết kế hộp mũi mở rộng thêm ba mươi phần trăm cùng quai dán linh hoạt giúp các đầu dây thần kinh ngón chân được giải phóng hoàn toàn khỏi áp lực chèn ép.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "compare-bars",
+          "mediaSrc": "img/tidu/tidu01-main.jpg",
+          "kicker": "GIẢM ÁP LỰC CƠ HỌC (OFFLOADING)",
+          "headline": ["MỞ RỘNG KHÔNG GIAN", "GIẢI PHÓNG DÂY THẦN KINH"],
+          "bars": [
+            {"label": "Phom mũi giày thường ngoài thị trường", "value": 100},
+            {"label": "Hộp mũi rộng Giày Y Khoa TIDU01", "value": 130}
+          ],
+          "unit": "%",
+          "focus": 1,
+          "source": "Trọng lượng siêu nhẹ ~280g/chiếc · Đế cao su y khoa bám sàn ướt"
+        }
+      },
+      {
+        "id": "two-size-offer",
+        "lines": [
+          {
+            "text": "Nhờ đặc quyền giao hai cỡ giày liền kề về tận nhà thử miễn phí và chỉ thanh toán một đôi vừa nhất, cô Lan đã chọn được đúng đôi êm chân giúp tối ngủ ngon hơn hẳn.",
+            "fact": "f-0021"
+          }
+        ],
+        "visualSpec": {
+          "kind": "product-showcase",
+          "kicker": "GIẢI PHÁP MUA ONLINE KHÔNG SỢ CHẬT",
+          "headline": ["THỬ 2 SIZE TẠI NHÀ", "CHỌN 1 ĐÔI VỪA NHẤT"],
+          "productImgSrc": "img/tidu/tidu01-main.jpg",
+          "productName": "TIDU01K (KEM) & TIDU01D (ĐEN)",
+          "price": "779.000đ",
+          "oldPrice": "1.200.000đ",
+          "features": [
+            "Gửi 2 size liền kề thử tại nhà",
+            "Tặng kèm 01 đôi vớ êm chân",
+            "Miễn phí vận chuyển toàn quốc",
+            "Bảo hành 6 tháng · Đổi 1-1 7 ngày"
+          ],
+          "offerBadge": "ĐỒNG KIỂM & XỎ THỬ TRƯỚC KHI THANH TOÁN",
+          "source": "Website chính thức: giaytieuduong.com · Hỗ trợ đo chân giấy A4"
+        }
+      },
+      {
+        "id": "share",
+        "lines": [
+          {
+            "text": "Anh chị đang tìm giày y khoa chuẩn quốc tế cho bố mẹ hãy nhấn theo dõi kênh và nhắn ngay để được gửi hai cỡ thử tận nhà nhé.",
+            "fact": "f-0021"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "GIÀY Y KHOA TIỂU ĐƯỜNG TIDU",
+          "title": "ĐẶT THỬ 2 SIZE TẠI NHÀ",
+          "subtitle": "Món quà hiếu thảo bảo vệ từng bước chân an toàn cho bố mẹ!",
+          "tag": "GIAYTIEUDUONG.COM",
+          "logoSrc": "img/tidu/logo.png"
+        }
+      }
+    ],
+    "caption": "Vì sao mua giày thể thao đắt tiền cho bố mẹ tiểu đường mà đi bộ về ngón chân vẫn đỏ rát, đêm vẫn tê buốt?",
+    "hashtags": ["#giaytieuduong", "#tidu01", "#quatangbome", "#banChantieuduong", "#tidu"]
+  },
+  {
+    "id": "tidu-goc4-promo-ads",
+    "title": "Góc độ 4 (Product Promo 35s Chạy Ads): Giày Y Khoa Tiểu Đường TIDU01 — Giao 2 Size Thử Tại Nhà",
+    "theme": "medical",
+    "flow": "D",
+    "visual": ["text-as-image", "timeline", "news-photo"],
+    "language": "vi",
+    "voice": {
+      "engine": "vieneu",
+      "voice": "Minh Triết",
+      "tempo": 1
+    },
+    "pronounce": {},
+    "spelling": {
+      "ti đu": "TIDU",
+      "ba mươi phần trăm": "30%",
+      "hai trăm tám mươi gam": "280g",
+      "bảy trăm bảy mươi chín nghìn đồng": "779.000đ",
+      "sáu tháng": "6 tháng"
+    },
+    "source": {
+      "id": "s-0011",
+      "title": "Tê Bì Chân Ở Người Tiểu Đường Về Đêm: 5 Cách Giảm Châm Chích (Tham chiếu ADA 2024, IWGDF 2023 & QĐ 5481/QĐ-BYT)",
+      "url": "https://giaytieuduong.com/blog/te-bi-chan-tieu-duong",
+      "publisher": "Giày Tiểu Đường TIDU — Ban Biên Tập Y Khoa (ADA 2024, IWGDF 2023, Bộ Y tế)",
+      "licence": "First-party brand medical guide (giaytieuduong.com)",
+      "accessed": "2026-11-09"
+    },
+    "facts": [
+      {
+        "id": "f-0020",
+        "claim": "Theo chuẩn giảm áp lực cơ học IWGDF 2023, Giày Y Khoa TIDU01 thiết kế lòng giày liền mạch không đường may gồ (giảm 95% nguy cơ cọ xát gây loét), hộp mũi siêu rộng +30%, trọng lượng ~280g/chiếc và đế cao su chống trượt.",
+        "value": "Giày TIDU01: Lòng liền mạch (-95% cọ xát), mũi rộng +30%, nặng ~280g"
+      },
+      {
+        "id": "f-0021",
+        "claim": "Giày Tiểu Đường TIDU cung cấp TIDU01D (Đen) và TIDU01K (Kem) giá niêm yết 779.000đ (gốc 1.200.000đ), tặng 01 đôi vớ, bảo hành 6 tháng và đặc quyền Giao 2 size liền kề thử tại nhà - chọn 1 đôi vừa nhất (thực tế tư vấn cô Lan 64 tuổi tại Bình Thạnh).",
+        "value": "TIDU01 giá 779.000đ, tặng vớ, bảo hành 6 tháng, giao 2 size thử tại nhà"
+      }
+    ],
+    "cover": {
+      "kicker": "GIÀY Y KHOA TIỂU ĐƯỜNG TIDU01",
+      "headline": ["LÒNG LIỀN MẠCH ÊM CHÂN", "GIAO 2 SIZE THỬ TẠI NHÀ"],
+      "stat": "779K",
+      "stamp": "TẶNG VỚ · FREE SHIP",
+      "mediaSrc": "img/tidu/tidu01-pair.png"
+    },
+    "scenes": [
+      {
+        "id": "hook",
+        "lines": [
+          {
+            "text": "Đừng để đôi giày chật mũi và đường chỉ may gồ làm bàn chân tê bì của bố mẹ tiểu đường bị trầy loét lúc nào không hay.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "kinetic-type",
+          "mediaSrc": "img/tidu/blog-night.jpg",
+          "kicker": "BẢO VỆ BÀN CHÂN TIỂU ĐƯỜNG",
+          "headline": ["CHẶN ĐỨNG NGUY CƠ", "CỌ XÁT TRẦY LOÉT"],
+          "mode": "slam",
+          "slamWord": "-95%",
+          "subtitle": "Giảm 95% nguy cơ cọ xát nhờ lòng giày y khoa không đường may gồ",
+          "source": "Thiết kế theo chuẩn Quốc tế IWGDF 2023"
+        }
+      },
+      {
+        "id": "compare",
+        "lines": [
+          {
+            "text": "Giày y khoa tiểu đường ti đu mở rộng hộp mũi thêm ba mươi phần trăm và thiết kế lòng trong liền mạch, bảo vệ êm ái cho cả bàn chân sưng phù buổi chiều.",
+            "fact": "f-0020"
+          }
+        ],
+        "visualSpec": {
+          "kind": "split-compare",
+          "kicker": "KHÁC BIỆT CHUẨN Y KHOA",
+          "headline": ["MŨI RỘNG +30%", "LÒNG TRONG LIỀN MẠCH"],
+          "compareImgSrc": "img/tidu/tidu01-wide-toe.jpg",
+          "leftTitle": "GIÀY THƯỜNG",
+          "leftPoints": [
+            "Ép ngón út đỏ rát",
+            "Chỉ may gồ gây trầy da"
+          ],
+          "rightTitle": "GIÀY Y KHOA TIDU01",
+          "rightPoints": [
+            "Mũi rộng +30% thoáng ngón",
+            "Quai dán ôm vừa chân sưng phù"
+          ],
+          "source": "Giải phóng chèn ép dây thần kinh suốt cả ngày"
+        }
+      },
+      {
+        "id": "specs",
+        "lines": [
+          {
+            "text": "Mỗi chiếc giày nhẹ chỉ hai trăm tám mươi gam, đế cao su y khoa bám sàn chống trượt, có hai màu đen và kem lịch sự với mức ưu đãi bảy trăm bảy mươi chín nghìn đồng.",
+            "fact": "f-0021"
+          }
+        ],
+        "visualSpec": {
+          "kind": "product-showcase",
+          "kicker": "DÒNG CHỦ LỰC TIDU01D & TIDU01K",
+          "headline": ["SIÊU NHẸ 280G · CHỐNG TRƯỢT", "ƯU ĐÃI CHỈ 779.000Đ"],
+          "productImgSrc": "img/tidu/tidu01-pair.png",
+          "productName": "GIÀY Y KHOA TIDU01 (ĐEN / KEM)",
+          "price": "779.000đ",
+          "oldPrice": "1.200.000đ",
+          "features": [
+            "Lòng liền mạch không đường may",
+            "Siêu nhẹ ~280g mỗi chiếc",
+            "Đế cao su y khoa bám sàn ướt",
+            "Lót EVA êm tháo rời linh hoạt"
+          ],
+          "offerBadge": "TIẾT KIỆM NGAY 421.000Đ + TẶNG KÈM 01 ĐÔI VỚ",
+          "source": "Phân phối chính hãng toàn quốc tại giaytieuduong.com"
+        }
+      },
+      {
+        "id": "privilege",
+        "lines": [
+          {
+            "text": "Đặc biệt, mọi đơn hàng đều được giao hai cỡ liền kề về tận nhà để bố mẹ xỏ thử trực tiếp, tặng kèm một đôi vớ và bảo hành sáu tháng.",
+            "fact": "f-0021"
+          }
+        ],
+        "visualSpec": {
+          "kind": "vertical-timeline",
+          "mediaSrc": "img/tidu/blog-5ways.jpg",
+          "kicker": "ĐẶC QUYỀN AN TÂM TUYỆT ĐỐI",
+          "headline": ["3 CAM KẾT VÀNG KHI MUA", "GIÀY TIỂU ĐƯỜNG TIDU"],
+          "events": [
+            {"date": "ĐẶC QUYỀN 1", "title": "GIAO 2 SIZE LIỀN KỀ", "detail": "Bố mẹ thử tại nhà, chọn 1 đôi vừa nhất", "stat": "THỬ TẠI NHÀ", "highlight": true},
+            {"date": "ĐẶC QUYỀN 2", "title": "MIỄN PHÍ VẬN CHUYỂN", "detail": "Đồng kiểm hàng toàn quốc 2 - 3 ngày", "stat": "FREE SHIP"},
+            {"date": "ĐẶC QUYỀN 3", "title": "BẢO HÀNH & ĐỔI TRẢ", "detail": "Bảo hành 6 tháng · Đổi 1-1 trong 7 ngày", "stat": "6 THÁNG"}
+          ],
+          "source": "Có đủ size từ 36 đến 45 cho cả các cô và các chú"
+        }
+      },
+      {
+        "id": "cta",
+        "lines": [
+          {
+            "text": "Đặt ngay hôm nay để nhận miễn phí Sổ tay thoát khỏi tê bì và món quà sức khỏe thiết thực nhất dành tặng bố mẹ.",
+            "fact": "f-0021"
+          }
+        ],
+        "visualSpec": {
+          "kind": "outro-follow",
+          "channelKicker": "GIAYTIEUDUONG.COM · ZALO TƯ VẤN 1-1",
+          "title": "ĐẶT NGAY CHO BỐ MẸ",
+          "subtitle": "Nhận miễn phí Sổ Tay Thoát Khỏi Tê Bì + Giao 2 Size thử tận nhà!",
+          "tag": "ƯU ĐÃI 779.000Đ",
+          "logoSrc": "img/tidu/logo.png"
+        }
+      }
+    ],
+    "caption": "Giày Y Khoa Tiểu Đường TIDU01: Lòng liền mạch không đường may (-95% cọ xát), mũi rộng +30%, Giao 2 Size thử tại nhà!",
+    "hashtags": ["#giaytieuduong", "#tidu01", "#giayykhoa", "#quatangbome", "#tidu"]
+  }
+]
+

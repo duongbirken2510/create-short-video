@@ -35,6 +35,7 @@ export const CompareBars: React.FC<{
   const fmt = format ?? ((n: number) => Math.round(n).toLocaleString("en-US"));
   const valueW = 220;
   const trackW = PANEL_MAX_W - valueW;
+  const isDark = palette.bg.startsWith("#0") || palette.bg.startsWith("#1");
   return (
     <div style={{position: "absolute", left: PANEL_LEFT, width: PANEL_MAX_W, top, fontFamily: FONT.sans}}>
       {bars.map((b, i) => {
@@ -45,7 +46,17 @@ export const CompareBars: React.FC<{
         const tone = b.color ?? (focus === undefined || focus === i ? palette.accent : palette.muted);
         return (
           <div key={b.label} style={{marginBottom: 34, opacity: show}}>
-            <div style={{fontSize: 38, fontWeight: 700, color: palette.text, marginBottom: 10, textShadow: "0 2px 10px rgba(0,0,0,0.6)"}}>{b.label}</div>
+            <div
+              style={{
+                fontSize: 36,
+                fontWeight: 800,
+                color: palette.text,
+                marginBottom: 10,
+                textShadow: isDark ? "0 2px 10px rgba(0,0,0,0.6)" : "none",
+              }}
+            >
+              {b.label}
+            </div>
             <div style={{display: "flex", alignItems: "center"}}>
               <div style={{width: trackW, height: barH, position: "relative"}}>
                 <div style={{position: "absolute", inset: 0, borderRadius: 12, background: `${palette.surface}AA`}} />

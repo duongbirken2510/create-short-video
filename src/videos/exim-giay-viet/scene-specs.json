@@ -1,0 +1,69 @@
+{
+  "hook": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/exim-giay-viet/port-hook.jpg",
+    "darkScrim": true,
+    "kicker": "GIÀY DÉP · THỊ TRƯỜNG HOA KỲ",
+    "headline": [
+      "GIÀY VIỆT",
+      "VƯỢT TRUNG QUỐC"
+    ],
+    "headlineTone": "light"
+  },
+  "stat-vn": {
+    "kind": "big-stat",
+    "kicker": "THỊ PHẦN GIÀY DÉP NHẬP VÀO HOA KỲ",
+    "value": 40.24,
+    "fromValue": 33.84,
+    "decimals": 2,
+    "suffix": "%",
+    "subtitle": "giày dép Việt Nam, từ 33,84%",
+    "stamp": "3 THÁNG ĐẦU NĂM 2026",
+    "polaroid": {
+      "src": "img/exim-giay-viet/shoe-polaroid.jpg",
+      "caption": "ẢNH MINH HOẠ: GIÀY DA",
+      "source": "Nguồn: số liệu nhập khẩu của Hoa Kỳ"
+    }
+  },
+  "stat-cn": {
+    "kind": "big-stat",
+    "kicker": "TRUNG QUỐC, CÙNG KỲ",
+    "value": 18.27,
+    "fromValue": 33.94,
+    "decimals": 2,
+    "suffix": "%",
+    "subtitle": "thị phần, giảm từ 33,94%"
+  },
+  "stat-total": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/exim-giay-viet/containers-yard.jpg",
+    "darkScrim": true,
+    "kicker": "CẢ NƯỚC · 10 THÁNG 2026",
+    "headline": [
+      "20,24 TỶ USD",
+      "CHỈ TĂNG 1,8%"
+    ],
+    "headlineTone": "light"
+  },
+  "lesson": {
+    "kind": "hero-headline",
+    "mediaSrc": "img/exim-giay-viet/bridge-lesson.jpg",
+    "darkScrim": true,
+    "kicker": "BÀI HỌC",
+    "headline": [
+      "ĐỌC CẢ THỊ TRƯỜNG",
+      "LẪN CẢ NƯỚC"
+    ],
+    "headlineTone": "light",
+    "stamp": "MỘT THỊ TRƯỜNG CHƯA LÀ TẤT CẢ",
+    "stampTop": 685
+  },
+  "share": {
+    "kind": "outro-follow",
+    "channelKicker": "CHUYỆN XUẤT KHẨU",
+    "title": "THEO DÕI KÊNH",
+    "subtitle": "Mỗi ngày một câu chuyện xuất nhập khẩu",
+    "tag": "KIẾN THỨC",
+    "badgeText": "XNK"
+  }
+}
