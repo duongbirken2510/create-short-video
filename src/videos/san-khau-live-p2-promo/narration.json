@@ -1,0 +1,105 @@
+{
+  "id": "san-khau-live-p2-promo",
+  "flow": "D",
+  "visual": [
+    "text-as-image",
+    "archive-plate",
+    "timeline"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.35,
+    "scene": 0.65
+  },
+  "outroHold": 3.2,
+  "pronounce": {
+    "live": "lai",
+    "Windows": "Uyn đâu",
+    "MacBook": "Mác búc"
+  },
+  "spelling": {
+    "một nghìn": "1.000",
+    "một phút": "1 phút"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Muốn đủ một nghìn lượt theo dõi mở giỏ hàng mà ngại lên hình?",
+          "fact": "f-0109"
+        },
+        {
+          "text": "Bật ngay kho game tương tác tự động trên Sân Khấu Live!",
+          "fact": "f-0109"
+        }
+      ]
+    },
+    {
+      "id": "montage-hot",
+      "lines": [
+        {
+          "text": "Không cần ngồi trước ống kính, bạn mở ngay câu cá săn trùm, đua siêu xe hay chuyến bay quốc tế.",
+          "fact": "f-0109"
+        },
+        {
+          "text": "Người xem hào hứng ngồi ghế vẽ chân dung trực tiếp hoặc ném món vui nhộn vào nồi lẩu sôi.",
+          "fact": "f-0109"
+        }
+      ]
+    },
+    {
+      "id": "montage-keep",
+      "lines": [
+        {
+          "text": "Tối mở đố vui thành phố, ghép chữ Việt kéo tương tác, khuya bật kể chuyện đêm giữ phòng sáng đèn.",
+          "fact": "f-0109"
+        },
+        {
+          "text": "Kho trò chơi liên tục ra mắt thêm nhiều sân chơi mới giúp kênh mới xây lên xu hướng đều đặn.",
+          "fact": "f-0109"
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "lines": [
+        {
+          "text": "Khách lướt qua tò mò bình luận, thả tim hay chia sẻ là ảnh đại diện bước ngay lên sân khấu.",
+          "fact": "f-0109"
+        },
+        {
+          "text": "Người dẫn chuyện tự động đọc tên vinh danh và nhắc khán giả mới bấm theo dõi để kênh nhanh mở giỏ hàng.",
+          "fact": "f-0109"
+        }
+      ]
+    },
+    {
+      "id": "any-device",
+      "lines": [
+        {
+          "text": "Hay nhất là kênh mới chưa đủ một nghìn lượt theo dõi chỉ cần đúng một chiếc điện thoại vẫn phát trực tiếp mượt mà.",
+          "fact": "f-0109"
+        },
+        {
+          "text": "Dùng điện thoại hay máy tính Windows, MacBook đều chỉ điền tên kênh trong một phút với nhạc tự tạo sạch bản quyền.",
+          "fact": "f-0109"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Trải nghiệm ngay loạt trò chơi miễn phí và dùng thử toàn bộ kho game hôm nay trên trang Sân Khấu Live.",
+          "fact": "f-0109"
+        }
+      ]
+    }
+  ]
+}

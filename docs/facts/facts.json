@@ -1090,5 +1090,163 @@
         ]
       }
     ]
+  },
+  {
+    "id": "f-0106",
+    "claim": "Vua Từ Vựng Pro (duongbirken.deta.vn/vua-tu-vung) là ứng dụng sân khấu đố từ vựng song ngữ Việt - Anh tự động trên TikTok LIVE với kho 1.289 từ thuộc 8 chủ đề thực tế, tự động mở chữ cái gợi ý vàng, nhận đáp án không dấu và báo khi nhầm 1 chữ, lật đáp án kèm phát âm chuẩn Anh - Mỹ, phiên âm, câu ví dụ và hơn 90 lời dẫn MC vinh danh người thắng, có giao diện ban đêm, đảo chiều Anh - Việt, thả tim nhân đôi điểm, chia sẻ mở chữ gợi ý, lưu bảng xếp hạng tuần, chạy trên máy tính hoặc độc lập trên một điện thoại và cho phép dùng thử miễn phí.",
+    "value": "Kho 1.289 từ 8 chủ đề · Tự mở gợi ý vàng · Phát âm Anh-Mỹ kèm phiên âm & câu ví dụ · MC tự động · Đảo chiều Anh-Việt · Dùng thử miễn phí trên máy tính hoặc điện thoại",
+    "status": "verified",
+    "sources": [
+      "s-0102"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "vua-tu-vung-promo",
+        "scenes": [
+          "hook",
+          "gameplay",
+          "reveal",
+          "engagement",
+          "convenience",
+          "cta"
+        ]
+      },
+      {
+        "video": "vua-tu-vung-youtube",
+        "scenes": [
+          "hook",
+          "gameplay",
+          "reveal",
+          "engagement",
+          "convenience",
+          "cta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0107",
+    "claim": "Kỳ Tài Chữ Việt Pro (duongbirken.deta.vn/live-chu-viet) là sân chơi đố tiếng Việt tự động trên TikTok LIVE với hơn 1.000 câu đố chính tả, tục ngữ ca dao, xếp câu thành ngữ cùng vòng Đại Chiến Soạn Từ 2.600 từ ghép theo 130 chủ đề mở 10 ô kho báu, giữ chân người xem 15-45 phút, tích hợp đua điểm Ba Miền (Bắc - Trung - Nam), thả tim mở chữ gợi ý đúng chính sách, cho phép chủ shop đổi bảng hoành phi thành tên gian hàng, có 25 giọng MC tự nhắc bấm theo dõi kênh và đọc thông báo trực tiếp, dùng nhạc ngũ cung an toàn bản quyền, hẹn giờ tự động chào kết thúc live, phù hợp chạy mồi 45 phút trước ca bán trên máy tính hoặc một chiếc điện thoại và cho phép trải nghiệm miễn phí.",
+    "value": "1.000+ câu đố chính tả & ca dao · 4 vòng thi & 10 ô từ ghép kho báu · Đua điểm Ba Miền · Đổi Hoành phi thành Tên Shop · 25 giọng MC · Chạy mồi 45 phút trước ca bán · Dùng thử miễn phí",
+    "status": "verified",
+    "sources": [
+      "s-0103"
+    ],
+    "checkedAt": "2026-12-05",
+    "usedIn": [
+      {
+        "video": "ky-tai-chu-viet-promo",
+        "scenes": [
+          "hook",
+          "bait-comment",
+          "four-rounds",
+          "seller-brand",
+          "safe-hang",
+          "cta"
+        ]
+      },
+      {
+        "video": "ky-tai-chu-viet-youtube",
+        "scenes": [
+          "hook",
+          "bait-comment",
+          "four-rounds",
+          "seller-brand",
+          "safe-hang",
+          "cta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0108",
+    "claim": "Thành Phố Tri Thức 3D Pro (duongbirken.deta.vn/thanh-pho-tri-thuc) là sân chơi đố vui A · B · C · D tự động trên TikTok LIVE với kho 2.011 câu đố chữ lớn thuộc 9 chủ đề gần gũi, vòng quay chọn chủ đề đầu mỗi chặng, thả tim mở quyền trợ giúp 50/50 loại hai đáp án sai, cơ chế ai trả lời đúng đều được cộng điểm kèm lời giải thích Giải mã tri thức, cả phòng hợp sức nâng cấp Đô Thị từ Cấp 1 lên Cấp 5 và đua danh hiệu Thị Trưởng, tích hợp 4 bối cảnh lễ hội (Tết, Xuân, Đô Thị Sáng, Giáng Sinh), 25 giọng đọc và chế độ Song ca MC tung hứng hơn 140 câu thoại hài hước, vận hành trên máy tính hoặc độc lập trên một chiếc điện thoại và cho phép dùng thử miễn phí.",
+    "value": "Kho 2.011 câu đố 9 chủ đề · Gõ A·B·C·D ai đúng cũng có điểm · Thả tim mở 50/50 · Nâng cấp Đô Thị Cấp 5 · 4 bối cảnh lễ hội & Song ca MC · Dùng thử miễn phí trên máy tính hoặc điện thoại",
+    "status": "verified",
+    "sources": [
+      "s-0104"
+    ],
+    "checkedAt": "2026-12-06",
+    "usedIn": [
+      {
+        "video": "thanh-pho-tri-thuc-promo",
+        "scenes": [
+          "hook",
+          "easy-play",
+          "fair-score",
+          "seasons-mc",
+          "any-device",
+          "cta"
+        ]
+      },
+      {
+        "video": "thanh-pho-tri-thuc-youtube",
+        "scenes": [
+          "hook",
+          "easy-play",
+          "fair-score",
+          "seasons-mc",
+          "any-device",
+          "cta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f-0109",
+    "claim": "Sân Khấu Live (duongbirken.deta.vn/san-khau-live) quy tụ kho phần mềm game tương tác livestream TikTok mở rộng liên tục (hiện gồm các bản Pro và loạt bản Cộng đồng miễn phí trọn đời, hỗ trợ chạy trực tiếp trên một chiếc điện thoại Android bên cạnh máy tính Windows và MacBook), bao phủ đủ nhóm khung giờ vàng giải trí (Đại Hội Câu Cá 3D, Đấu Trường Siêu Xe, Sân Bay Quốc Tế, Lẩu Siêu To tự thêm món riêng của shop, MC Lém Lỉnh, Vẽ Tranh Avatar LIVE), nhóm đố vui giữ chân khách săn đơn (Thành Phố Tri Thức, Vua Từ Vựng Tiếng Anh, Kỳ Tài Chữ Việt, Đại Sứ Tỉnh Thành, Ai Là Trạng Nguyên) và nhóm treo máy xuyên đêm giữ mắt xem 24/7 (Đêm Kể Chuyện Ma 3D, Quả Địa Cầu Vệ Tinh 3D, Quán Phở Cô Ba 3D), tích hợp giọng MC xướng tên tự động và cảm ơn khách bấm theo dõi, kết nối chỉ bằng @username công khai không cần đăng nhập tài khoản, nhạc nền tổng hợp an toàn bản quyền và cho phép dùng thử miễn phí.",
+    "value": "Kho game tương tác mở rộng liên tục (có sẵn loạt bản Miễn phí & bản Điện thoại Android + Windows/MacBook) · Giờ vàng, Đố vui giữ khách & Treo ca đêm 24/7 · MC tự xướng tên · Chỉ nhập @username · Dùng thử miễn phí",
+    "status": "verified",
+    "sources": [
+      "s-0105"
+    ],
+    "checkedAt": "2026-12-06",
+    "usedIn": [
+      {
+        "video": "san-khau-live-p1-promo",
+        "scenes": [
+          "hook",
+          "montage-hot",
+          "montage-keep",
+          "how-it-works",
+          "any-device",
+          "cta"
+        ]
+      },
+      {
+        "video": "san-khau-live-p1-youtube",
+        "scenes": [
+          "hook",
+          "montage-hot",
+          "montage-keep",
+          "how-it-works",
+          "any-device",
+          "cta"
+        ]
+      },
+      {
+        "video": "san-khau-live-p2-promo",
+        "scenes": [
+          "hook",
+          "montage-hot",
+          "montage-keep",
+          "how-it-works",
+          "any-device",
+          "cta"
+        ]
+      },
+      {
+        "video": "san-khau-live-p2-youtube",
+        "scenes": [
+          "hook",
+          "montage-hot",
+          "montage-keep",
+          "how-it-works",
+          "any-device",
+          "cta"
+        ]
+      }
+    ]
   }
 ]

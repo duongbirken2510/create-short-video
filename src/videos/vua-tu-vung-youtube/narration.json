@@ -1,0 +1,106 @@
+{
+  "id": "vua-tu-vung-youtube",
+  "flow": "D",
+  "visual": [
+    "text-as-image",
+    "archive-plate",
+    "timeline"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.7
+  },
+  "outroHold": 3.2,
+  "pronounce": {
+    "TikTok": "Tích Tóc",
+    "live": "lai"
+  },
+  "spelling": {
+    "một nghìn hai trăm": "1.200",
+    "tám chủ đề": "8 chủ đề",
+    "một chữ": "1 chữ",
+    "nhân đôi": "x2"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Xây kênh TikTok tiếng Anh mà lên live giảng bài cứ vắng bình luận?",
+          "fact": "f-0106"
+        },
+        {
+          "text": "Vua Từ Vựng giúp bạn mở sân chơi đố từ sôi động.",
+          "fact": "f-0106"
+        }
+      ]
+    },
+    {
+      "id": "gameplay",
+      "lines": [
+        {
+          "text": "Kho hơn một nghìn hai trăm từ vựng chia thành tám chủ đề gần gũi từ đời sống đến công sở.",
+          "fact": "f-0106"
+        },
+        {
+          "text": "Ô chữ tự mở gợi ý dần nên học viên gõ thiếu dấu hay nhầm một chữ vẫn được báo ngay để đoán lại.",
+          "fact": "f-0106"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "lines": [
+        {
+          "text": "Mỗi câu lật đáp án đều đọc vang phát âm chuẩn Anh Mỹ kèm phiên âm và câu ví dụ.",
+          "fact": "f-0106"
+        },
+        {
+          "text": "Giọng dẫn chương trình tự động khen tên người trả lời nhanh nhất mà thầy cô không cần nói khản cổ.",
+          "fact": "f-0106"
+        }
+      ]
+    },
+    {
+      "id": "engagement",
+      "lines": [
+        {
+          "text": "Buổi tối có sẵn giao diện trầm dịu mắt và chế độ đảo chiều đoán nghĩa từ Anh sang Việt.",
+          "fact": "f-0106"
+        },
+        {
+          "text": "Cả lớp cùng thả tim để nhân đôi điểm số hoặc chia sẻ buổi live để mở thêm chữ cái gợi ý.",
+          "fact": "f-0106"
+        }
+      ]
+    },
+    {
+      "id": "convenience",
+      "lines": [
+        {
+          "text": "Giáo viên xây kênh cá nhân hay trung tâm tiếng Anh muốn giữ lịch lên sóng đều đặn đều vận hành tự động rất nhàn.",
+          "fact": "f-0106"
+        },
+        {
+          "text": "Bạn mở sân chơi ngay trên máy tính hoặc chỉ bằng một chiếc điện thoại.",
+          "fact": "f-0106"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Dùng thử miễn phí Vua Từ Vựng ngay hôm nay để biến kênh tiếng Anh của bạn thành lớp học đông vui mỗi tối.",
+          "fact": "f-0106"
+        }
+      ]
+    }
+  ]
+}

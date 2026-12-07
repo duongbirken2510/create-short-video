@@ -1,0 +1,110 @@
+{
+  "id": "ky-tai-chu-viet-youtube",
+  "flow": "D",
+  "visual": [
+    "text-as-image",
+    "archive-plate",
+    "timeline"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.7
+  },
+  "outroHold": 3.2,
+  "pronounce": {
+    "affiliate": "ờ phi li ết",
+    "live": "lai",
+    "shop": "sóp"
+  },
+  "spelling": {
+    "một nghìn": "1.000",
+    "mười lăm đến bốn mươi lăm phút": "15-45 phút",
+    "bốn vòng": "4 vòng",
+    "mười ô": "10 ô",
+    "Hai mươi lăm giọng": "25 giọng",
+    "bốn mươi lăm phút": "45 phút",
+    "một chiếc": "1 chiếc"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Làm affiliate hay xây kênh bán hàng mà mở live cứ vắng bình luận?",
+          "fact": "f-0107"
+        },
+        {
+          "text": "Kỳ Tài Chữ Việt giúp giữ nhiệt phòng live tự động.",
+          "fact": "f-0107"
+        }
+      ]
+    },
+    {
+      "id": "bait-comment",
+      "lines": [
+        {
+          "text": "Thay vì chỉ ngồi đọc giá một chiều thì hơn một nghìn câu đố chính tả và ca dao khiến ai đi ngang cũng muốn thử sức.",
+          "fact": "f-0107"
+        },
+        {
+          "text": "Người lạ lướt qua sẽ dừng lại gõ đáp án sôi nổi suốt mười lăm đến bốn mươi lăm phút.",
+          "fact": "f-0107"
+        }
+      ]
+    },
+    {
+      "id": "four-rounds",
+      "lines": [
+        {
+          "text": "Sân khấu tự xoay tua bốn vòng thi từ xếp câu thành ngữ đến mở mười ô từ ghép kho báu.",
+          "fact": "f-0107"
+        },
+        {
+          "text": "Khách vào phòng còn rủ nhau gõ Bắc Trung Nam để đua điểm vùng miền và thả tim mở chữ gợi ý.",
+          "fact": "f-0107"
+        }
+      ]
+    },
+    {
+      "id": "seller-brand",
+      "lines": [
+        {
+          "text": "Chủ shop đổi được ngay tấm hoành phi trên đầu sân khấu thành tên gian hàng của riêng mình.",
+          "fact": "f-0107"
+        },
+        {
+          "text": "Hai mươi lăm giọng dẫn chương trình tự nhắc khách bấm theo dõi kênh và đọc vang câu thông báo ưu đãi bất cứ lúc nào.",
+          "fact": "f-0107"
+        }
+      ]
+    },
+    {
+      "id": "safe-hang",
+      "lines": [
+        {
+          "text": "Bạn có thể mở mồi tương tác bốn mươi lăm phút trước ca chốt đơn hoặc hẹn giờ tự chào kết thúc rất lịch sự.",
+          "fact": "f-0107"
+        },
+        {
+          "text": "Ứng dụng dùng nhạc ngũ cung an toàn bản quyền và mở gọn trên máy tính hay một chiếc điện thoại.",
+          "fact": "f-0107"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Trải nghiệm miễn phí Kỳ Tài Chữ Việt từ tối nay để biến phòng live thành điểm hẹn đông vui và bứt tốc kênh bán hàng.",
+          "fact": "f-0107"
+        }
+      ]
+    }
+  ]
+}

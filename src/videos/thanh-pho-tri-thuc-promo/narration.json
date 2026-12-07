@@ -1,0 +1,108 @@
+{
+  "id": "thanh-pho-tri-thuc-promo",
+  "flow": "D",
+  "visual": [
+    "text-as-image",
+    "archive-plate",
+    "timeline"
+  ],
+  "language": "vi",
+  "voice": {
+    "engine": "vieneu",
+    "voice": "Exim",
+    "tempo": 1
+  },
+  "pause": {
+    "line": 0.4,
+    "scene": 0.7
+  },
+  "outroHold": 3.2,
+  "pronounce": {
+    "live": "lai"
+  },
+  "spelling": {
+    "chín chủ đề": "9 chủ đề",
+    "hai nghìn": "2.000",
+    "chữ a hay bê xê đê": "A · B · C · D",
+    "hai đáp án": "2 đáp án",
+    "cấp năm": "Cấp 5",
+    "bốn khung cảnh": "4 khung cảnh",
+    "một trăm bốn mươi": "140+"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "lines": [
+        {
+          "text": "Muốn xây kênh kéo tương tác phòng live mà ngại lên hình nói chuyện?",
+          "fact": "f-0108"
+        },
+        {
+          "text": "Thành Phố Tri Thức mở ngay sân đố vui tự động.",
+          "fact": "f-0108"
+        }
+      ]
+    },
+    {
+      "id": "easy-play",
+      "lines": [
+        {
+          "text": "Vòng quay tự chọn chín chủ đề gần gũi từ ẩm thực phim Việt đến đố mẹo với hơn hai nghìn câu hỏi chữ lớn.",
+          "fact": "f-0108"
+        },
+        {
+          "text": "Khán giả chỉ cần gõ chữ a hay bê xê đê và cùng thả tim để mở quyền loại hai đáp án sai.",
+          "fact": "f-0108"
+        }
+      ]
+    },
+    {
+      "id": "fair-score",
+      "lines": [
+        {
+          "text": "Hay nhất là ai chọn đúng đều được cộng điểm nên người vào muộn vẫn hào hứng đua ngôi Thị Trưởng.",
+          "fact": "f-0108"
+        },
+        {
+          "text": "Mỗi câu lật mở đều hiện lời giải thích thú vị và cả phòng cùng góp sức nâng cấp thành phố lên cấp năm.",
+          "fact": "f-0108"
+        }
+      ]
+    },
+    {
+      "id": "seasons-mc",
+      "lines": [
+        {
+          "text": "Bạn đổi được ngay bốn khung cảnh phố phường từ Tết cổ truyền mùa xuân đến Giáng Sinh tuyết rơi.",
+          "fact": "f-0108"
+        },
+        {
+          "text": "Cặp đôi dẫn chuyện tự động tung hứng hài hước hơn một trăm bốn mươi câu thoại và cảm ơn người mới bấm theo dõi.",
+          "fact": "f-0108"
+        }
+      ]
+    },
+    {
+      "id": "any-device",
+      "lines": [
+        {
+          "text": "Dù mở bằng máy tính hay phát trực tiếp ngay trên điện thoại thì kênh mới lập chưa lộ mặt vẫn lên sóng rất nhàn.",
+          "fact": "f-0108"
+        },
+        {
+          "text": "Bảng vàng cư dân hàng tuần cũng được tự động lưu lại để giữ chân khách quen quay về mỗi tối.",
+          "fact": "f-0108"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        {
+          "text": "Dùng thử miễn phí Thành Phố Tri Thức vào tối nay để khuấy động phòng live và kéo mưa bình luận cho kênh của bạn.",
+          "fact": "f-0108"
+        }
+      ]
+    }
+  ]
+}

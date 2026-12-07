@@ -1,0 +1,1498 @@
+{
+  "hash": "b081adf3032fc639",
+  "engine": "vieneu:Exim",
+  "duration": 52.99,
+  "audio": "audio/thanh-pho-tri-thuc-promo/voice.mp3",
+  "words": [
+    {
+      "text": "Muốn",
+      "start": 0,
+      "end": 0.191,
+      "line": 0
+    },
+    {
+      "text": "xây",
+      "start": 0.208,
+      "end": 0.367,
+      "line": 0
+    },
+    {
+      "text": "kênh",
+      "start": 0.38,
+      "end": 0.571,
+      "line": 0
+    },
+    {
+      "text": "kéo",
+      "start": 0.588,
+      "end": 0.747,
+      "line": 0
+    },
+    {
+      "text": "tương",
+      "start": 0.761,
+      "end": 0.984,
+      "line": 0
+    },
+    {
+      "text": "tác",
+      "start": 1.003,
+      "end": 1.162,
+      "line": 0
+    },
+    {
+      "text": "phòng",
+      "start": 1.176,
+      "end": 1.399,
+      "line": 0
+    },
+    {
+      "text": "live",
+      "start": 1.418,
+      "end": 1.609,
+      "line": 0
+    },
+    {
+      "text": "mà",
+      "start": 1.626,
+      "end": 1.753,
+      "line": 0
+    },
+    {
+      "text": "ngại",
+      "start": 1.764,
+      "end": 1.955,
+      "line": 0
+    },
+    {
+      "text": "lên",
+      "start": 1.972,
+      "end": 2.131,
+      "line": 0
+    },
+    {
+      "text": "hình",
+      "start": 2.144,
+      "end": 2.335,
+      "line": 0
+    },
+    {
+      "text": "nói",
+      "start": 2.352,
+      "end": 2.511,
+      "line": 0
+    },
+    {
+      "text": "chuyện",
+      "start": 2.525,
+      "end": 2.907,
+      "line": 0,
+      "brk": "sentence"
+    },
+    {
+      "text": "Thành",
+      "start": 3.34,
+      "end": 3.567,
+      "line": 1
+    },
+    {
+      "text": "Phố",
+      "start": 3.587,
+      "end": 3.749,
+      "line": 1
+    },
+    {
+      "text": "Tri",
+      "start": 3.763,
+      "end": 3.925,
+      "line": 1
+    },
+    {
+      "text": "Thức",
+      "start": 3.939,
+      "end": 4.134,
+      "line": 1
+    },
+    {
+      "text": "mở",
+      "start": 4.151,
+      "end": 4.28,
+      "line": 1
+    },
+    {
+      "text": "ngay",
+      "start": 4.292,
+      "end": 4.486,
+      "line": 1
+    },
+    {
+      "text": "sân",
+      "start": 4.503,
+      "end": 4.665,
+      "line": 1
+    },
+    {
+      "text": "đố",
+      "start": 4.679,
+      "end": 4.809,
+      "line": 1
+    },
+    {
+      "text": "vui",
+      "start": 4.82,
+      "end": 4.982,
+      "line": 1
+    },
+    {
+      "text": "tự",
+      "start": 4.997,
+      "end": 5.126,
+      "line": 1
+    },
+    {
+      "text": "động",
+      "start": 5.138,
+      "end": 5.462,
+      "line": 1,
+      "brk": "sentence"
+    },
+    {
+      "text": "Vòng",
+      "start": 6.19,
+      "end": 6.419,
+      "line": 2
+    },
+    {
+      "text": "quay",
+      "start": 6.439,
+      "end": 6.667,
+      "line": 2
+    },
+    {
+      "text": "tự",
+      "start": 6.687,
+      "end": 6.84,
+      "line": 2
+    },
+    {
+      "text": "chọn",
+      "start": 6.853,
+      "end": 7.082,
+      "line": 2
+    },
+    {
+      "text": "9",
+      "start": 7.102,
+      "end": 7.216,
+      "line": 2
+    },
+    {
+      "text": "chủ",
+      "start": 7.226,
+      "end": 7.417,
+      "line": 2
+    },
+    {
+      "text": "đề",
+      "start": 7.433,
+      "end": 7.586,
+      "line": 2
+    },
+    {
+      "text": "gần",
+      "start": 7.599,
+      "end": 7.79,
+      "line": 2
+    },
+    {
+      "text": "gũi",
+      "start": 7.806,
+      "end": 7.997,
+      "line": 2
+    },
+    {
+      "text": "từ",
+      "start": 8.013,
+      "end": 8.166,
+      "line": 2
+    },
+    {
+      "text": "ẩm",
+      "start": 8.179,
+      "end": 8.332,
+      "line": 2
+    },
+    {
+      "text": "thực",
+      "start": 8.345,
+      "end": 8.574,
+      "line": 2
+    },
+    {
+      "text": "phim",
+      "start": 8.594,
+      "end": 8.822,
+      "line": 2
+    },
+    {
+      "text": "Việt",
+      "start": 8.842,
+      "end": 9.071,
+      "line": 2
+    },
+    {
+      "text": "đến",
+      "start": 9.091,
+      "end": 9.281,
+      "line": 2
+    },
+    {
+      "text": "đố",
+      "start": 9.298,
+      "end": 9.45,
+      "line": 2
+    },
+    {
+      "text": "mẹo",
+      "start": 9.464,
+      "end": 9.654,
+      "line": 2
+    },
+    {
+      "text": "với",
+      "start": 9.671,
+      "end": 9.862,
+      "line": 2
+    },
+    {
+      "text": "hơn",
+      "start": 9.878,
+      "end": 10.069,
+      "line": 2
+    },
+    {
+      "text": "2.000",
+      "start": 10.085,
+      "end": 10.352,
+      "line": 2
+    },
+    {
+      "text": "câu",
+      "start": 10.375,
+      "end": 10.566,
+      "line": 2
+    },
+    {
+      "text": "hỏi",
+      "start": 10.583,
+      "end": 10.773,
+      "line": 2
+    },
+    {
+      "text": "chữ",
+      "start": 10.79,
+      "end": 10.98,
+      "line": 2
+    },
+    {
+      "text": "lớn",
+      "start": 10.997,
+      "end": 11.34,
+      "line": 2,
+      "brk": "sentence"
+    },
+    {
+      "text": "Khán",
+      "start": 11.77,
+      "end": 12.029,
+      "line": 3
+    },
+    {
+      "text": "giả",
+      "start": 12.051,
+      "end": 12.267,
+      "line": 3
+    },
+    {
+      "text": "chỉ",
+      "start": 12.286,
+      "end": 12.501,
+      "line": 3
+    },
+    {
+      "text": "cần",
+      "start": 12.52,
+      "end": 12.735,
+      "line": 3
+    },
+    {
+      "text": "gõ",
+      "start": 12.754,
+      "end": 12.927,
+      "line": 3
+    },
+    {
+      "text": "A",
+      "start": 12.942,
+      "end": 13.071,
+      "line": 3
+    },
+    {
+      "text": "B",
+      "start": 13.082,
+      "end": 13.212,
+      "line": 3
+    },
+    {
+      "text": "C",
+      "start": 13.223,
+      "end": 13.352,
+      "line": 3
+    },
+    {
+      "text": "D",
+      "start": 13.364,
+      "end": 13.493,
+      "line": 3
+    },
+    {
+      "text": "và",
+      "start": 13.504,
+      "end": 13.677,
+      "line": 3
+    },
+    {
+      "text": "cùng",
+      "start": 13.692,
+      "end": 13.95,
+      "line": 3
+    },
+    {
+      "text": "thả",
+      "start": 13.973,
+      "end": 14.188,
+      "line": 3
+    },
+    {
+      "text": "tim",
+      "start": 14.207,
+      "end": 14.423,
+      "line": 3
+    },
+    {
+      "text": "để",
+      "start": 14.442,
+      "end": 14.614,
+      "line": 3
+    },
+    {
+      "text": "mở",
+      "start": 14.629,
+      "end": 14.801,
+      "line": 3
+    },
+    {
+      "text": "quyền",
+      "start": 14.816,
+      "end": 15.118,
+      "line": 3
+    },
+    {
+      "text": "loại",
+      "start": 15.145,
+      "end": 15.403,
+      "line": 3
+    },
+    {
+      "text": "2",
+      "start": 15.426,
+      "end": 15.555,
+      "line": 3
+    },
+    {
+      "text": "đáp",
+      "start": 15.566,
+      "end": 15.782,
+      "line": 3
+    },
+    {
+      "text": "án",
+      "start": 15.801,
+      "end": 15.973,
+      "line": 3
+    },
+    {
+      "text": "sai",
+      "start": 15.988,
+      "end": 16.376,
+      "line": 3,
+      "brk": "sentence"
+    },
+    {
+      "text": "Hay",
+      "start": 17.11,
+      "end": 17.268,
+      "line": 4
+    },
+    {
+      "text": "nhất",
+      "start": 17.281,
+      "end": 17.471,
+      "line": 4
+    },
+    {
+      "text": "là",
+      "start": 17.487,
+      "end": 17.613,
+      "line": 4
+    },
+    {
+      "text": "ai",
+      "start": 17.624,
+      "end": 17.751,
+      "line": 4
+    },
+    {
+      "text": "chọn",
+      "start": 17.762,
+      "end": 17.951,
+      "line": 4
+    },
+    {
+      "text": "đúng",
+      "start": 17.967,
+      "end": 18.157,
+      "line": 4
+    },
+    {
+      "text": "đều",
+      "start": 18.173,
+      "end": 18.331,
+      "line": 4
+    },
+    {
+      "text": "được",
+      "start": 18.345,
+      "end": 18.534,
+      "line": 4
+    },
+    {
+      "text": "cộng",
+      "start": 18.55,
+      "end": 18.74,
+      "line": 4
+    },
+    {
+      "text": "điểm",
+      "start": 18.756,
+      "end": 18.946,
+      "line": 4
+    },
+    {
+      "text": "nên",
+      "start": 18.962,
+      "end": 19.12,
+      "line": 4
+    },
+    {
+      "text": "người",
+      "start": 19.134,
+      "end": 19.354,
+      "line": 4
+    },
+    {
+      "text": "vào",
+      "start": 19.374,
+      "end": 19.531,
+      "line": 4
+    },
+    {
+      "text": "muộn",
+      "start": 19.545,
+      "end": 19.734,
+      "line": 4
+    },
+    {
+      "text": "vẫn",
+      "start": 19.751,
+      "end": 19.909,
+      "line": 4
+    },
+    {
+      "text": "hào",
+      "start": 19.922,
+      "end": 20.08,
+      "line": 4
+    },
+    {
+      "text": "hứng",
+      "start": 20.094,
+      "end": 20.283,
+      "line": 4
+    },
+    {
+      "text": "đua",
+      "start": 20.3,
+      "end": 20.457,
+      "line": 4
+    },
+    {
+      "text": "ngôi",
+      "start": 20.471,
+      "end": 20.66,
+      "line": 4
+    },
+    {
+      "text": "Thị",
+      "start": 20.677,
+      "end": 20.835,
+      "line": 4
+    },
+    {
+      "text": "Trưởng",
+      "start": 20.848,
+      "end": 21.227,
+      "line": 4,
+      "brk": "sentence"
+    },
+    {
+      "text": "Mỗi",
+      "start": 21.66,
+      "end": 21.824,
+      "line": 5
+    },
+    {
+      "text": "câu",
+      "start": 21.839,
+      "end": 22.003,
+      "line": 5
+    },
+    {
+      "text": "lật",
+      "start": 22.017,
+      "end": 22.181,
+      "line": 5
+    },
+    {
+      "text": "mở",
+      "start": 22.196,
+      "end": 22.327,
+      "line": 5
+    },
+    {
+      "text": "đều",
+      "start": 22.338,
+      "end": 22.503,
+      "line": 5
+    },
+    {
+      "text": "hiện",
+      "start": 22.517,
+      "end": 22.714,
+      "line": 5
+    },
+    {
+      "text": "lời",
+      "start": 22.731,
+      "end": 22.895,
+      "line": 5
+    },
+    {
+      "text": "giải",
+      "start": 22.91,
+      "end": 23.107,
+      "line": 5
+    },
+    {
+      "text": "thích",
+      "start": 23.124,
+      "end": 23.354,
+      "line": 5
+    },
+    {
+      "text": "thú",
+      "start": 23.374,
+      "end": 23.538,
+      "line": 5
+    },
+    {
+      "text": "vị",
+      "start": 23.552,
+      "end": 23.684,
+      "line": 5
+    },
+    {
+      "text": "và",
+      "start": 23.695,
+      "end": 23.826,
+      "line": 5
+    },
+    {
+      "text": "cả",
+      "start": 23.838,
+      "end": 23.969,
+      "line": 5
+    },
+    {
+      "text": "phòng",
+      "start": 23.981,
+      "end": 24.211,
+      "line": 5
+    },
+    {
+      "text": "cùng",
+      "start": 24.231,
+      "end": 24.428,
+      "line": 5
+    },
+    {
+      "text": "góp",
+      "start": 24.445,
+      "end": 24.609,
+      "line": 5
+    },
+    {
+      "text": "sức",
+      "start": 24.623,
+      "end": 24.788,
+      "line": 5
+    },
+    {
+      "text": "nâng",
+      "start": 24.802,
+      "end": 24.999,
+      "line": 5
+    },
+    {
+      "text": "cấp",
+      "start": 25.016,
+      "end": 25.18,
+      "line": 5
+    },
+    {
+      "text": "thành",
+      "start": 25.195,
+      "end": 25.425,
+      "line": 5
+    },
+    {
+      "text": "phố",
+      "start": 25.445,
+      "end": 25.609,
+      "line": 5
+    },
+    {
+      "text": "lên",
+      "start": 25.623,
+      "end": 25.787,
+      "line": 5
+    },
+    {
+      "text": "Cấp",
+      "start": 25.802,
+      "end": 25.966,
+      "line": 5
+    },
+    {
+      "text": "5",
+      "start": 25.98,
+      "end": 26.21,
+      "line": 5,
+      "brk": "sentence"
+    },
+    {
+      "text": "Bạn",
+      "start": 26.93,
+      "end": 27.096,
+      "line": 6
+    },
+    {
+      "text": "đổi",
+      "start": 27.11,
+      "end": 27.276,
+      "line": 6
+    },
+    {
+      "text": "được",
+      "start": 27.291,
+      "end": 27.49,
+      "line": 6
+    },
+    {
+      "text": "ngay",
+      "start": 27.507,
+      "end": 27.706,
+      "line": 6
+    },
+    {
+      "text": "4",
+      "start": 27.724,
+      "end": 27.823,
+      "line": 6
+    },
+    {
+      "text": "khung",
+      "start": 27.832,
+      "end": 28.064,
+      "line": 6
+    },
+    {
+      "text": "cảnh",
+      "start": 28.084,
+      "end": 28.283,
+      "line": 6
+    },
+    {
+      "text": "phố",
+      "start": 28.301,
+      "end": 28.467,
+      "line": 6
+    },
+    {
+      "text": "phường",
+      "start": 28.481,
+      "end": 28.746,
+      "line": 6
+    },
+    {
+      "text": "từ",
+      "start": 28.769,
+      "end": 28.902,
+      "line": 6
+    },
+    {
+      "text": "Tết",
+      "start": 28.914,
+      "end": 29.08,
+      "line": 6
+    },
+    {
+      "text": "cổ",
+      "start": 29.094,
+      "end": 29.227,
+      "line": 6
+    },
+    {
+      "text": "truyền",
+      "start": 29.238,
+      "end": 29.504,
+      "line": 6
+    },
+    {
+      "text": "mùa",
+      "start": 29.527,
+      "end": 29.693,
+      "line": 6
+    },
+    {
+      "text": "xuân",
+      "start": 29.707,
+      "end": 29.906,
+      "line": 6
+    },
+    {
+      "text": "đến",
+      "start": 29.924,
+      "end": 30.09,
+      "line": 6
+    },
+    {
+      "text": "Giáng",
+      "start": 30.104,
+      "end": 30.336,
+      "line": 6
+    },
+    {
+      "text": "Sinh",
+      "start": 30.356,
+      "end": 30.556,
+      "line": 6
+    },
+    {
+      "text": "tuyết",
+      "start": 30.573,
+      "end": 30.805,
+      "line": 6
+    },
+    {
+      "text": "rơi",
+      "start": 30.825,
+      "end": 31.124,
+      "line": 6,
+      "brk": "sentence"
+    },
+    {
+      "text": "Cặp",
+      "start": 31.55,
+      "end": 31.747,
+      "line": 7
+    },
+    {
+      "text": "đôi",
+      "start": 31.764,
+      "end": 31.96,
+      "line": 7
+    },
+    {
+      "text": "dẫn",
+      "start": 31.977,
+      "end": 32.174,
+      "line": 7
+    },
+    {
+      "text": "chuyện",
+      "start": 32.191,
+      "end": 32.506,
+      "line": 7
+    },
+    {
+      "text": "tự",
+      "start": 32.533,
+      "end": 32.69,
+      "line": 7
+    },
+    {
+      "text": "động",
+      "start": 32.704,
+      "end": 32.94,
+      "line": 7
+    },
+    {
+      "text": "tung",
+      "start": 32.96,
+      "end": 33.196,
+      "line": 7
+    },
+    {
+      "text": "hứng",
+      "start": 33.217,
+      "end": 33.453,
+      "line": 7
+    },
+    {
+      "text": "hài",
+      "start": 33.473,
+      "end": 33.67,
+      "line": 7
+    },
+    {
+      "text": "hước",
+      "start": 33.687,
+      "end": 33.923,
+      "line": 7
+    },
+    {
+      "text": "hơn",
+      "start": 33.944,
+      "end": 34.14,
+      "line": 7
+    },
+    {
+      "text": "140+",
+      "start": 34.157,
+      "end": 34.393,
+      "line": 7
+    },
+    {
+      "text": "câu",
+      "start": 34.414,
+      "end": 34.61,
+      "line": 7
+    },
+    {
+      "text": "thoại",
+      "start": 34.627,
+      "end": 34.903,
+      "line": 7
+    },
+    {
+      "text": "và",
+      "start": 34.927,
+      "end": 35.084,
+      "line": 7
+    },
+    {
+      "text": "cảm",
+      "start": 35.098,
+      "end": 35.294,
+      "line": 7
+    },
+    {
+      "text": "ơn",
+      "start": 35.311,
+      "end": 35.469,
+      "line": 7
+    },
+    {
+      "text": "người",
+      "start": 35.482,
+      "end": 35.758,
+      "line": 7
+    },
+    {
+      "text": "mới",
+      "start": 35.781,
+      "end": 35.978,
+      "line": 7
+    },
+    {
+      "text": "bấm",
+      "start": 35.995,
+      "end": 36.192,
+      "line": 7
+    },
+    {
+      "text": "theo",
+      "start": 36.209,
+      "end": 36.445,
+      "line": 7
+    },
+    {
+      "text": "dõi",
+      "start": 36.465,
+      "end": 36.819,
+      "line": 7,
+      "brk": "sentence"
+    },
+    {
+      "text": "Dù",
+      "start": 37.55,
+      "end": 37.687,
+      "line": 8
+    },
+    {
+      "text": "mở",
+      "start": 37.699,
+      "end": 37.836,
+      "line": 8
+    },
+    {
+      "text": "bằng",
+      "start": 37.848,
+      "end": 38.053,
+      "line": 8
+    },
+    {
+      "text": "máy",
+      "start": 38.071,
+      "end": 38.242,
+      "line": 8
+    },
+    {
+      "text": "tính",
+      "start": 38.257,
+      "end": 38.462,
+      "line": 8
+    },
+    {
+      "text": "hay",
+      "start": 38.48,
+      "end": 38.652,
+      "line": 8
+    },
+    {
+      "text": "phát",
+      "start": 38.666,
+      "end": 38.872,
+      "line": 8
+    },
+    {
+      "text": "trực",
+      "start": 38.89,
+      "end": 39.095,
+      "line": 8
+    },
+    {
+      "text": "tiếp",
+      "start": 39.113,
+      "end": 39.318,
+      "line": 8
+    },
+    {
+      "text": "ngay",
+      "start": 39.336,
+      "end": 39.542,
+      "line": 8
+    },
+    {
+      "text": "trên",
+      "start": 39.56,
+      "end": 39.765,
+      "line": 8
+    },
+    {
+      "text": "điện",
+      "start": 39.783,
+      "end": 39.988,
+      "line": 8
+    },
+    {
+      "text": "thoại",
+      "start": 40.006,
+      "end": 40.246,
+      "line": 8
+    },
+    {
+      "text": "thì",
+      "start": 40.267,
+      "end": 40.438,
+      "line": 8
+    },
+    {
+      "text": "kênh",
+      "start": 40.453,
+      "end": 40.658,
+      "line": 8
+    },
+    {
+      "text": "mới",
+      "start": 40.676,
+      "end": 40.847,
+      "line": 8
+    },
+    {
+      "text": "lập",
+      "start": 40.862,
+      "end": 41.033,
+      "line": 8
+    },
+    {
+      "text": "chưa",
+      "start": 41.048,
+      "end": 41.254,
+      "line": 8
+    },
+    {
+      "text": "lộ",
+      "start": 41.271,
+      "end": 41.408,
+      "line": 8
+    },
+    {
+      "text": "mặt",
+      "start": 41.42,
+      "end": 41.591,
+      "line": 8
+    },
+    {
+      "text": "vẫn",
+      "start": 41.606,
+      "end": 41.778,
+      "line": 8
+    },
+    {
+      "text": "lên",
+      "start": 41.792,
+      "end": 41.964,
+      "line": 8
+    },
+    {
+      "text": "sóng",
+      "start": 41.979,
+      "end": 42.184,
+      "line": 8
+    },
+    {
+      "text": "rất",
+      "start": 42.202,
+      "end": 42.373,
+      "line": 8
+    },
+    {
+      "text": "nhàn",
+      "start": 42.388,
+      "end": 42.73,
+      "line": 8,
+      "brk": "sentence"
+    },
+    {
+      "text": "Bảng",
+      "start": 43.16,
+      "end": 43.354,
+      "line": 9
+    },
+    {
+      "text": "vàng",
+      "start": 43.371,
+      "end": 43.566,
+      "line": 9
+    },
+    {
+      "text": "cư",
+      "start": 43.583,
+      "end": 43.712,
+      "line": 9
+    },
+    {
+      "text": "dân",
+      "start": 43.723,
+      "end": 43.885,
+      "line": 9
+    },
+    {
+      "text": "hàng",
+      "start": 43.899,
+      "end": 44.094,
+      "line": 9
+    },
+    {
+      "text": "tuần",
+      "start": 44.111,
+      "end": 44.305,
+      "line": 9
+    },
+    {
+      "text": "cũng",
+      "start": 44.322,
+      "end": 44.516,
+      "line": 9
+    },
+    {
+      "text": "được",
+      "start": 44.533,
+      "end": 44.728,
+      "line": 9
+    },
+    {
+      "text": "tự",
+      "start": 44.745,
+      "end": 44.874,
+      "line": 9
+    },
+    {
+      "text": "động",
+      "start": 44.885,
+      "end": 45.08,
+      "line": 9
+    },
+    {
+      "text": "lưu",
+      "start": 45.097,
+      "end": 45.259,
+      "line": 9
+    },
+    {
+      "text": "lại",
+      "start": 45.273,
+      "end": 45.435,
+      "line": 9
+    },
+    {
+      "text": "để",
+      "start": 45.449,
+      "end": 45.578,
+      "line": 9
+    },
+    {
+      "text": "giữ",
+      "start": 45.59,
+      "end": 45.752,
+      "line": 9
+    },
+    {
+      "text": "chân",
+      "start": 45.766,
+      "end": 45.96,
+      "line": 9
+    },
+    {
+      "text": "khách",
+      "start": 45.977,
+      "end": 46.204,
+      "line": 9
+    },
+    {
+      "text": "quen",
+      "start": 46.224,
+      "end": 46.418,
+      "line": 9
+    },
+    {
+      "text": "quay",
+      "start": 46.435,
+      "end": 46.629,
+      "line": 9
+    },
+    {
+      "text": "về",
+      "start": 46.646,
+      "end": 46.776,
+      "line": 9
+    },
+    {
+      "text": "mỗi",
+      "start": 46.787,
+      "end": 46.949,
+      "line": 9
+    },
+    {
+      "text": "tối",
+      "start": 46.963,
+      "end": 47.255,
+      "line": 9,
+      "brk": "sentence"
+    },
+    {
+      "text": "Dùng",
+      "start": 47.98,
+      "end": 48.176,
+      "line": 10
+    },
+    {
+      "text": "thử",
+      "start": 48.193,
+      "end": 48.357,
+      "line": 10
+    },
+    {
+      "text": "miễn",
+      "start": 48.371,
+      "end": 48.567,
+      "line": 10
+    },
+    {
+      "text": "phí",
+      "start": 48.584,
+      "end": 48.747,
+      "line": 10
+    },
+    {
+      "text": "Thành",
+      "start": 48.762,
+      "end": 48.991,
+      "line": 10
+    },
+    {
+      "text": "Phố",
+      "start": 49.01,
+      "end": 49.174,
+      "line": 10
+    },
+    {
+      "text": "Tri",
+      "start": 49.188,
+      "end": 49.352,
+      "line": 10
+    },
+    {
+      "text": "Thức",
+      "start": 49.366,
+      "end": 49.562,
+      "line": 10
+    },
+    {
+      "text": "vào",
+      "start": 49.579,
+      "end": 49.742,
+      "line": 10
+    },
+    {
+      "text": "tối",
+      "start": 49.757,
+      "end": 49.92,
+      "line": 10
+    },
+    {
+      "text": "nay",
+      "start": 49.934,
+      "end": 50.098,
+      "line": 10
+    },
+    {
+      "text": "để",
+      "start": 50.112,
+      "end": 50.243,
+      "line": 10
+    },
+    {
+      "text": "khuấy",
+      "start": 50.254,
+      "end": 50.483,
+      "line": 10
+    },
+    {
+      "text": "động",
+      "start": 50.503,
+      "end": 50.699,
+      "line": 10
+    },
+    {
+      "text": "phòng",
+      "start": 50.716,
+      "end": 50.945,
+      "line": 10
+    },
+    {
+      "text": "live",
+      "start": 50.965,
+      "end": 51.161,
+      "line": 10
+    },
+    {
+      "text": "và",
+      "start": 51.178,
+      "end": 51.309,
+      "line": 10
+    },
+    {
+      "text": "kéo",
+      "start": 51.32,
+      "end": 51.483,
+      "line": 10
+    },
+    {
+      "text": "mưa",
+      "start": 51.498,
+      "end": 51.661,
+      "line": 10
+    },
+    {
+      "text": "bình",
+      "start": 51.675,
+      "end": 51.871,
+      "line": 10
+    },
+    {
+      "text": "luận",
+      "start": 51.889,
+      "end": 52.085,
+      "line": 10
+    },
+    {
+      "text": "cho",
+      "start": 52.102,
+      "end": 52.265,
+      "line": 10
+    },
+    {
+      "text": "kênh",
+      "start": 52.279,
+      "end": 52.475,
+      "line": 10
+    },
+    {
+      "text": "của",
+      "start": 52.493,
+      "end": 52.656,
+      "line": 10
+    },
+    {
+      "text": "bạn",
+      "start": 52.67,
+      "end": 52.964,
+      "line": 10,
+      "brk": "sentence"
+    }
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "index": 0,
+      "text": "Muốn xây kênh kéo tương tác phòng live mà ngại lên hình nói chuyện?",
+      "start": 0,
+      "end": 2.94
+    },
+    {
+      "scene": "hook",
+      "index": 1,
+      "text": "Thành Phố Tri Thức mở ngay sân đố vui tự động.",
+      "start": 3.34,
+      "end": 5.49
+    },
+    {
+      "scene": "easy-play",
+      "index": 0,
+      "text": "Vòng quay tự chọn 9 chủ đề gần gũi từ ẩm thực phim Việt đến đố mẹo với hơn 2.000 câu hỏi chữ lớn.",
+      "start": 6.19,
+      "end": 11.37
+    },
+    {
+      "scene": "easy-play",
+      "index": 1,
+      "text": "Khán giả chỉ cần gõ A · B · C · D và cùng thả tim để mở quyền loại 2 đáp án sai.",
+      "start": 11.77,
+      "end": 16.41
+    },
+    {
+      "scene": "fair-score",
+      "index": 0,
+      "text": "Hay nhất là ai chọn đúng đều được cộng điểm nên người vào muộn vẫn hào hứng đua ngôi Thị Trưởng.",
+      "start": 17.11,
+      "end": 21.26
+    },
+    {
+      "scene": "fair-score",
+      "index": 1,
+      "text": "Mỗi câu lật mở đều hiện lời giải thích thú vị và cả phòng cùng góp sức nâng cấp thành phố lên Cấp 5.",
+      "start": 21.66,
+      "end": 26.23
+    },
+    {
+      "scene": "seasons-mc",
+      "index": 0,
+      "text": "Bạn đổi được ngay 4 khung cảnh phố phường từ Tết cổ truyền mùa xuân đến Giáng Sinh tuyết rơi.",
+      "start": 26.93,
+      "end": 31.15
+    },
+    {
+      "scene": "seasons-mc",
+      "index": 1,
+      "text": "Cặp đôi dẫn chuyện tự động tung hứng hài hước hơn 140+ câu thoại và cảm ơn người mới bấm theo dõi.",
+      "start": 31.55,
+      "end": 36.85
+    },
+    {
+      "scene": "any-device",
+      "index": 0,
+      "text": "Dù mở bằng máy tính hay phát trực tiếp ngay trên điện thoại thì kênh mới lập chưa lộ mặt vẫn lên sóng rất nhàn.",
+      "start": 37.55,
+      "end": 42.76
+    },
+    {
+      "scene": "any-device",
+      "index": 1,
+      "text": "Bảng vàng cư dân hàng tuần cũng được tự động lưu lại để giữ chân khách quen quay về mỗi tối.",
+      "start": 43.16,
+      "end": 47.28
+    },
+    {
+      "scene": "cta",
+      "index": 0,
+      "text": "Dùng thử miễn phí Thành Phố Tri Thức vào tối nay để khuấy động phòng live và kéo mưa bình luận cho kênh của bạn.",
+      "start": 47.98,
+      "end": 52.99
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 5.49
+    },
+    {
+      "id": "easy-play",
+      "start": 6.19,
+      "end": 16.41
+    },
+    {
+      "id": "fair-score",
+      "start": 17.11,
+      "end": 26.23
+    },
+    {
+      "id": "seasons-mc",
+      "start": 26.93,
+      "end": 36.85
+    },
+    {
+      "id": "any-device",
+      "start": 37.55,
+      "end": 47.28
+    },
+    {
+      "id": "cta",
+      "start": 47.98,
+      "end": 52.99
+    }
+  ]
+}
